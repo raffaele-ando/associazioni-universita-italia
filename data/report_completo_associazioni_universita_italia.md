@@ -3,8 +3,8 @@
 - **Data di riferimento analisi:** `2026-11-27`
 - **Sessione Instagram utilizzata per la verifica:** verifica autenticata in sola lettura degli ultimi 10 post cronologici
 - **Copertura:** `31` atenei italiani (privati e pubblici), `1455` realtà censite (`810` associazioni/team/media/cooperative + `645` liste di rappresentanza)
-- **Siti web o link esterni rilevati:** `649` / `1455` (`44.6%`)
-- **Profili Instagram verificati:** `649` / `1455` (`44.6%`)
+- **Siti web o link esterni rilevati:** `623` / `1455` (`42.8%`)
+- **Profili Instagram verificati:** `589` / `1455` (`40.5%`)
 
 ## Criteri Oggettivi di Classificazione Attività (Data di Riferimento: 27/11/2026)
 
@@ -12,48 +12,48 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 
 | Stato Attività | Definizione Temporale | Conteggio | Quota % |
 | :--- | :--- | ---: | ---: |
-| `ATTIVA` | Ultimo post pubblicato entro 90 giorni (dal 29/08/2026 al 27/11/2026) | 539 | 37.0% |
-| `MODERATAMENTE_ATTIVA` | Ultimo post pubblicato tra 91 e 180 giorni (maggio–agosto 2026) | 15 | 1.0% |
-| `POCO_ATTIVA` | Ultimo post pubblicato tra 181 e 365 giorni (novembre 2025–maggio 2026) | 28 | 1.9% |
-| `INATTIVA` | Ultimo post pubblicato da oltre 365 giorni (prima del 27/11/2025) | 48 | 3.3% |
-| `NESSUN_POST` | Profilo Instagram pubblico esistente ma con 0 post | 15 | 1.0% |
-| `PRIVATA_NON_VERIFICABILE` | Profilo Instagram esistente con privacy chiusa (post non visibili senza follow) | 4 | 0.3% |
-| `NON_TROVATA_SU_IG` | Nessun profilo Instagram ufficiale individuato tramite albo, sito web o ricerca | 806 | 55.4% |
+| `ATTIVA` | Ultimo post pubblicato entro 90 giorni (dal 29/08/2026 al 27/11/2026) | 500 | 34.4% |
+| `MODERATAMENTE_ATTIVA` | Ultimo post pubblicato tra 91 e 180 giorni (maggio–agosto 2026) | 13 | 0.9% |
+| `POCO_ATTIVA` | Ultimo post pubblicato tra 181 e 365 giorni (novembre 2025–maggio 2026) | 27 | 1.9% |
+| `INATTIVA` | Ultimo post pubblicato da oltre 365 giorni (prima del 27/11/2025) | 42 | 2.9% |
+| `NESSUN_POST` | Profilo Instagram pubblico esistente ma con 0 post | 5 | 0.3% |
+| `PRIVATA_NON_VERIFICABILE` | Profilo Instagram esistente con privacy chiusa (post non visibili senza follow) | 2 | 0.1% |
+| `NON_TROVATA_SU_IG` | Nessun profilo Instagram ufficiale individuato tramite albo, sito web o ricerca | 866 | 59.5% |
 
 ## Quadro Riepilogativo per Ateneo
 
 | # | Ateneo | Tipo | Città | Totale | Associazioni/Altro | Liste | Con Sito | Su IG | Attive (≤90g) | Mod. (91-180g) | Poco (181-365g) | Inattive (>365g) | Private/0 Post | Non su IG |
 | ---: | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | [Università Commerciale Luigi Bocconi](#bocconi) | PRIVATA | Milano | 128 | 125 | 3 | 110 | 112 | 102 | 1 | 4 | 3 | 2 | 16 |
-| 2 | [LUISS Guido Carli](#luiss) | PRIVATA | Roma | 68 | 47 | 21 | 42 | 47 | 35 | 4 | 4 | 2 | 2 | 21 |
-| 3 | [Università Cattolica del Sacro Cuore](#cattolica) | PRIVATA | Milano | 55 | 31 | 24 | 23 | 24 | 19 | 0 | 3 | 1 | 1 | 31 |
-| 4 | [Università Campus Bio-Medico di Roma](#ucbm) | PRIVATA | Roma | 25 | 8 | 17 | 7 | 8 | 6 | 0 | 0 | 2 | 0 | 17 |
-| 5 | [Libera Università Maria Ss. Assunta (LUMSA)](#lumsa) | PRIVATA | Roma | 22 | 17 | 5 | 18 | 7 | 4 | 0 | 0 | 3 | 0 | 15 |
+| 1 | [Università Commerciale Luigi Bocconi](#bocconi) | PRIVATA | Milano | 128 | 125 | 3 | 107 | 108 | 100 | 1 | 4 | 2 | 1 | 20 |
+| 2 | [LUISS Guido Carli](#luiss) | PRIVATA | Roma | 68 | 47 | 21 | 42 | 44 | 35 | 3 | 3 | 2 | 1 | 24 |
+| 3 | [Università Cattolica del Sacro Cuore](#cattolica) | PRIVATA | Milano | 55 | 31 | 24 | 23 | 23 | 19 | 0 | 3 | 1 | 0 | 32 |
+| 4 | [Università Campus Bio-Medico di Roma](#ucbm) | PRIVATA | Roma | 25 | 8 | 17 | 6 | 1 | 1 | 0 | 0 | 0 | 0 | 24 |
+| 5 | [Libera Università Maria Ss. Assunta (LUMSA)](#lumsa) | PRIVATA | Roma | 22 | 17 | 5 | 18 | 6 | 3 | 0 | 0 | 3 | 0 | 16 |
 | 6 | [Università Carlo Cattaneo - LIUC](#liuc) | PRIVATA | Castellanza | 15 | 13 | 2 | 7 | 9 | 7 | 1 | 0 | 1 | 0 | 6 |
-| 7 | [Università Vita-Salute San Raffaele](#unisr) | PRIVATA | Milano | 15 | 9 | 6 | 7 | 9 | 8 | 0 | 1 | 0 | 0 | 6 |
-| 8 | [Humanitas University](#hunimed) | PRIVATA | Pieve Emanuele | 4 | 3 | 1 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 2 |
+| 7 | [Università Vita-Salute San Raffaele](#unisr) | PRIVATA | Milano | 15 | 9 | 6 | 6 | 8 | 7 | 0 | 1 | 0 | 0 | 7 |
+| 8 | [Humanitas University](#hunimed) | PRIVATA | Pieve Emanuele | 4 | 3 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 3 |
 | 9 | [Libera Università di Lingue e Comunicazione IULM](#iulm) | PRIVATA | Milano | 3 | 2 | 1 | 3 | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 10 | [Università degli Studi di Catania](#unict) | PUBBLICA | Catania | 116 | 19 | 97 | 8 | 11 | 5 | 1 | 0 | 3 | 2 | 105 |
-| 11 | [Università di Bologna (Alma Mater Studiorum)](#unibo) | PUBBLICA | Bologna | 115 | 36 | 79 | 32 | 38 | 29 | 0 | 1 | 8 | 0 | 77 |
-| 12 | [Università degli Studi di Torino](#unito) | PUBBLICA | Torino | 97 | 50 | 47 | 15 | 15 | 14 | 0 | 0 | 0 | 1 | 82 |
-| 13 | [Università degli Studi di Padova](#unipd) | PUBBLICA | Padova | 89 | 67 | 22 | 44 | 38 | 32 | 1 | 3 | 2 | 0 | 51 |
-| 14 | [Politecnico di Torino](#polito) | PUBBLICA | Torino | 78 | 73 | 5 | 65 | 45 | 39 | 1 | 2 | 2 | 1 | 33 |
-| 15 | [Università degli Studi di Salerno](#unisa) | PUBBLICA | Fisciano (SA) | 71 | 17 | 54 | 3 | 4 | 3 | 1 | 0 | 0 | 0 | 67 |
-| 16 | [Università degli Studi di Milano - La Statale](#unimi) | PUBBLICA | Milano | 66 | 53 | 13 | 15 | 16 | 13 | 0 | 2 | 1 | 0 | 50 |
-| 17 | [Università degli Studi di Palermo](#unipa) | PUBBLICA | Palermo | 63 | 26 | 37 | 38 | 40 | 36 | 0 | 2 | 1 | 1 | 23 |
-| 18 | [Politecnico di Milano](#polimi) | PUBBLICA | Milano | 51 | 47 | 4 | 38 | 41 | 34 | 2 | 1 | 3 | 1 | 10 |
-| 19 | [Università di Pisa](#unipi) | PUBBLICA | Pisa | 48 | 9 | 39 | 6 | 6 | 5 | 0 | 0 | 1 | 0 | 42 |
-| 20 | [Sapienza Università di Roma](#sapienza) | PUBBLICA | Roma | 44 | 24 | 20 | 34 | 36 | 27 | 1 | 2 | 3 | 3 | 8 |
-| 21 | [Università degli Studi di Pavia](#unipv) | PUBBLICA | Pavia | 35 | 21 | 14 | 9 | 10 | 7 | 1 | 1 | 0 | 1 | 25 |
-| 22 | [Università degli Studi di Verona](#univr) | PUBBLICA | Verona | 33 | 20 | 13 | 10 | 11 | 6 | 0 | 0 | 4 | 1 | 22 |
+| 10 | [Università degli Studi di Catania](#unict) | PUBBLICA | Catania | 116 | 19 | 97 | 8 | 9 | 4 | 1 | 0 | 3 | 1 | 107 |
+| 11 | [Università di Bologna (Alma Mater Studiorum)](#unibo) | PUBBLICA | Bologna | 115 | 36 | 79 | 28 | 32 | 25 | 0 | 1 | 6 | 0 | 83 |
+| 12 | [Università degli Studi di Torino](#unito) | PUBBLICA | Torino | 97 | 50 | 47 | 10 | 9 | 9 | 0 | 0 | 0 | 0 | 88 |
+| 13 | [Università degli Studi di Padova](#unipd) | PUBBLICA | Padova | 89 | 67 | 22 | 44 | 36 | 30 | 1 | 3 | 2 | 0 | 53 |
+| 14 | [Politecnico di Torino](#polito) | PUBBLICA | Torino | 78 | 73 | 5 | 64 | 40 | 35 | 1 | 2 | 2 | 0 | 38 |
+| 15 | [Università degli Studi di Salerno](#unisa) | PUBBLICA | Fisciano (SA) | 71 | 17 | 54 | 2 | 3 | 2 | 1 | 0 | 0 | 0 | 68 |
+| 16 | [Università degli Studi di Milano - La Statale](#unimi) | PUBBLICA | Milano | 66 | 53 | 13 | 14 | 15 | 12 | 0 | 2 | 1 | 0 | 51 |
+| 17 | [Università degli Studi di Palermo](#unipa) | PUBBLICA | Palermo | 63 | 26 | 37 | 38 | 39 | 35 | 0 | 2 | 1 | 1 | 24 |
+| 18 | [Politecnico di Milano](#polimi) | PUBBLICA | Milano | 51 | 47 | 4 | 38 | 39 | 34 | 1 | 1 | 3 | 0 | 12 |
+| 19 | [Università di Pisa](#unipi) | PUBBLICA | Pisa | 48 | 9 | 39 | 5 | 5 | 4 | 0 | 0 | 1 | 0 | 43 |
+| 20 | [Sapienza Università di Roma](#sapienza) | PUBBLICA | Roma | 44 | 24 | 20 | 33 | 33 | 26 | 1 | 2 | 3 | 1 | 11 |
+| 21 | [Università degli Studi di Pavia](#unipv) | PUBBLICA | Pavia | 35 | 21 | 14 | 8 | 8 | 5 | 1 | 1 | 0 | 1 | 27 |
+| 22 | [Università degli Studi di Verona](#univr) | PUBBLICA | Verona | 33 | 20 | 13 | 8 | 8 | 4 | 0 | 0 | 4 | 0 | 25 |
 | 23 | [Università degli Studi di Napoli Federico II](#unina) | PUBBLICA | Napoli | 32 | 4 | 28 | 9 | 10 | 10 | 0 | 0 | 0 | 0 | 22 |
-| 24 | [Università degli Studi di Firenze](#unifi) | PUBBLICA | Firenze | 31 | 11 | 20 | 8 | 8 | 7 | 0 | 1 | 0 | 0 | 23 |
-| 25 | [Università degli Studi di Bari Aldo Moro](#uniba) | PUBBLICA | Bari | 30 | 0 | 30 | 10 | 13 | 11 | 0 | 0 | 1 | 1 | 17 |
+| 24 | [Università degli Studi di Firenze](#unifi) | PUBBLICA | Firenze | 31 | 11 | 20 | 7 | 7 | 6 | 0 | 1 | 0 | 0 | 24 |
+| 25 | [Università degli Studi di Bari Aldo Moro](#uniba) | PUBBLICA | Bari | 30 | 0 | 30 | 9 | 10 | 10 | 0 | 0 | 0 | 0 | 20 |
 | 26 | [Università degli Studi di Trento](#unitn) | PUBBLICA | Trento | 27 | 22 | 5 | 20 | 20 | 19 | 0 | 0 | 1 | 0 | 7 |
-| 27 | [Università Ca' Foscari Venezia](#unive) | PUBBLICA | Venezia | 26 | 22 | 4 | 23 | 23 | 19 | 1 | 0 | 3 | 0 | 3 |
-| 28 | [Università degli Studi di Milano-Bicocca](#unimib) | PUBBLICA | Milano | 23 | 14 | 9 | 13 | 14 | 12 | 0 | 0 | 1 | 1 | 9 |
+| 27 | [Università Ca' Foscari Venezia](#unive) | PUBBLICA | Venezia | 26 | 22 | 4 | 23 | 22 | 18 | 1 | 0 | 3 | 0 | 4 |
+| 28 | [Università degli Studi di Milano-Bicocca](#unimib) | PUBBLICA | Milano | 23 | 14 | 9 | 13 | 13 | 12 | 0 | 0 | 1 | 0 | 10 |
 | 29 | [Università degli Studi Roma Tre](#uniroma3) | PUBBLICA | Roma | 21 | 5 | 16 | 14 | 13 | 11 | 0 | 0 | 1 | 1 | 8 |
-| 30 | [Università degli Studi di Roma Tor Vergata](#uniroma2) | PUBBLICA | Roma | 14 | 9 | 5 | 10 | 11 | 10 | 0 | 0 | 1 | 0 | 3 |
+| 30 | [Università degli Studi di Roma Tor Vergata](#uniroma2) | PUBBLICA | Roma | 14 | 9 | 5 | 9 | 10 | 9 | 0 | 0 | 1 | 0 | 4 |
 | 31 | [Università degli Studi di Genova](#unige) | PUBBLICA | Genova | 10 | 6 | 4 | 6 | 5 | 4 | 0 | 1 | 0 | 0 | 5 |
 
 ---
@@ -84,8 +84,8 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0015] | `bocconi-org-012` | `ASSOCIAZIONE` | Bocconi Behavioral Insights Association of Students | [Sito](https://bbiasblog.wordpress.com/) | [@bbiasbocconi](https://www.instagram.com/bbiasbocconi/) | 1.205 | `ATTIVA` | 0 | 2026-11-26, 2026-11-23, 2026-11-20, 2026-11-16, 2026-11-09, 2026-09-18*, 2026-06-08, 2026-06-01, 2026-05-29, 2026-05-15 |
 | [0016] | `bocconi-org-013` | `ASSOCIAZIONE` | Bocconi Brazilian Students Association | [Sito](https://lnk.bio/brazilatbocconi) | [@brazilatbocconi](https://www.instagram.com/brazilatbocconi/) | 965 | `ATTIVA` | 5 | 2026-11-21, 2026-10-27, 2026-10-23, 2026-10-07, 2026-10-04, 2026-10-03, 2026-09-24, 2026-09-13, 2026-09-12, 2026-09-04 |
 | [0017] | `bocconi-org-014` | `ASSOCIAZIONE` | Bocconi Central Asian Student Association | [Sito](https://chat.whatsapp.com/IPUNCe8tMQb99cEAzAuN6W?s=cl&p=i&mlu=4&ilr=4) | [@bocconi.caa](https://www.instagram.com/bocconi.caa/) | 325 | `ATTIVA` | 2 | 2026-11-24, 2026-10-25, 2026-10-25, 2026-09-26, 2026-09-25, 2026-09-16, 2026-09-14, 2026-09-03, 2026-07-15, 2026-07-14 |
-| [0018] | `bocconi-org-015` | `ASSOCIAZIONE` | Bocconi Chinese Student Association | - | [@spotted.bchinese](https://www.instagram.com/spotted.bchinese/) | 72 | `NESSUN_POST` | - | - |
-| [0019] | `bocconi-org-016` | `ASSOCIAZIONE` | Bocconi Economics Student Association | [Sito](https://linktr.ee/Rethinking_Economics_Bocconi) | [@rethinkingeconomicsbocconi](https://www.instagram.com/rethinkingeconomicsbocconi/) | 1.382 | `INATTIVA` | 436 | 2025-09-16, 2025-09-16, 2025-05-31, 2025-04-05, 2025-04-02, 2025-03-24, 2025-02-14, 2025-02-14, 2025-01-05, 2024-12-11 |
+| [0018] | `bocconi-org-015` | `ASSOCIAZIONE` | Bocconi Chinese Student Association | - | - | - | `NON_TROVATA_SU_IG` | - | - |
+| [0019] | `bocconi-org-016` | `ASSOCIAZIONE` | Bocconi Economics Student Association | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0020] | `bocconi-org-017` | `ASSOCIAZIONE` | Bocconi Georgian Students Association | [Sito](https://www.linkedin.com/company/bocconi-bgsa/) | [@bocconi.bgsa](https://www.instagram.com/bocconi.bgsa/) | 246 | `ATTIVA` | 8 | 2026-11-18, 2026-10-07*, 2026-09-13, 2026-09-04, 2026-09-01, 2026-08-31, 2026-08-04, 2026-07-17, 2026-07-15, 2026-07-14 |
 | [0021] | `bocconi-org-018` | `ASSOCIAZIONE` | Bocconi Jewish Student Association | [Sito](https://docs.google.com/forms/d/e/1FAIpQLScs66l9i9Sd-EODoIe-VaKZ9P2HT6qkfH2ufImWv9hDx6rDFQ/viewform?usp=dialog) | [@bjsa.bocconi](https://www.instagram.com/bjsa.bocconi/) | 413 | `ATTIVA` | 83 | 2026-09-04, 2026-05-28, 2026-02-22, 2025-09-07, 2025-06-06, 2025-05-13, 2025-04-04, 2023-09-14, 2022-09-22, 2022-06-16 |
 | [0022] | `bocconi-org-019` | `ASSOCIAZIONE` | Bocconi Lebanese Students Society | - | [@blss.bocconi](https://www.instagram.com/blss.bocconi/) | 395 | `ATTIVA` | 9 | 2026-11-17, 2026-11-11, 2026-10-15, 2026-04-30, 2025-11-04, 2025-09-24, 2025-09-17, 2025-09-12, 2025-08-20 |
@@ -119,7 +119,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0050] | `bocconi-org-047` | `ASSOCIAZIONE` | Bocconi Students for Diplomacy and International Cooperation | [Sito](https://bosdic.it/) | [@bosdic](https://www.instagram.com/bosdic/) | 1.129 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-21, 2026-11-20, 2026-11-20, 2026-11-19, 2026-11-18 |
 | [0051] | `bocconi-org-048` | `ASSOCIAZIONE` | Bocconi Students for Emerging Markets Club | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0052] | `bocconi-org-049` | `ASSOCIAZIONE` | Bocconi Students for ESG | [Sito](https://linktr.ee/bocconistudentsforesg) | [@bs4esg](https://www.instagram.com/bs4esg/) | 447 | `ATTIVA` | 0 | 2026-11-27, 2026-11-20, 2026-11-13, 2026-11-06, 2026-10-30, 2026-10-23, 2026-10-09, 2026-09-22, 2026-09-21, 2026-09-21 |
-| [0053] | `bocconi-org-050` | `ASSOCIAZIONE` | Bocconi Students for Fashion and Luxury | [Sito](https://www.bocconialumni.it/permalink/content/beyond-the-product-come-stanno-cambiando-desiderabilita-comportamento-d-acquisto-creazione-del-valore-nel-lusso) | [@bocconialumnitopicfashion](https://www.instagram.com/bocconialumnitopicfashion/) | 617 | `ATTIVA` | 85 | 2026-09-03, 2026-05-20, 2026-04-29, 2026-04-09, 2025-12-22, 2025-12-04, 2025-11-18, 2025-07-03, 2025-06-05, 2025-05-31 |
+| [0053] | `bocconi-org-050` | `ASSOCIAZIONE` | Bocconi Students for Fashion and Luxury | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0054] | `bocconi-org-051` | `ASSOCIAZIONE` | Bocconi Students for Hospitality Management | [Sito](https://bshmbocconi.com/) | [@bshmbocconi](https://www.instagram.com/bshmbocconi/) | 401 | `ATTIVA` | 0 | 2026-11-27, 2026-11-24*, 2026-11-24, 2026-11-23*, 2026-11-17, 2026-11-15, 2026-11-13, 2026-11-12, 2026-11-11, 2026-11-08 |
 | [0055] | `bocconi-org-052` | `ASSOCIAZIONE` | Bocconi Students for Innovation | [Sito](https://bsibocconi.com/) | [@bsi_bocconi](https://www.instagram.com/bsi_bocconi/) | 1.150 | `ATTIVA` | 0 | 2026-11-26, 2026-11-20, 2026-11-16, 2026-11-11, 2026-11-11, 2026-11-02, 2026-09-22*, 2026-09-20*, 2026-09-17, 2026-09-16 |
 | [0056] | `bocconi-org-053` | `ASSOCIAZIONE` | Bocconi Students for Machine Learning | [Sito](https://www.bsmachinelearning.com/) | [@bs.machinelearning](https://www.instagram.com/bs.machinelearning/) | 333 | `ATTIVA` | 60 | 2026-09-27, 2026-09-20, 2026-03-05, 2026-02-26, 2026-02-24, 2026-02-04, 2025-12-10, 2025-11-27, 2025-11-26, 2025-11-25 |
@@ -138,7 +138,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0069] | `bocconi-org-066` | `ASSOCIAZIONE` | Bocconi Students Investment Club | [Sito](https://linktr.ee/bsic) | [@bsic_official](https://www.instagram.com/bsic_official/) | 2.310 | `ATTIVA` | 0 | 2026-11-26, 2026-11-22, 2026-11-18, 2026-11-15, 2026-11-08, 2026-10-18, 2026-10-17, 2026-10-12, 2026-10-11, 2026-10-06 |
 | [0070] | `bocconi-org-067` | `ASSOCIAZIONE` | Bocconi Students M&A Circle - BSMAC | [Sito](https://docs.google.com/forms/d/e/1FAIpQLSdZUD4GjRk4jn7hm5jCcs34i1CAx_UkmnF4g4-jJdu9SRdsXg/viewform?usp=header) | [@bsmac_bocconi](https://www.instagram.com/bsmac_bocconi/) | 955 | `ATTIVA` | 10 | 2026-11-16, 2026-05-19, 2026-05-19, 2026-04-17, 2026-04-15, 2026-03-06, 2026-02-23, 2026-02-17, 2026-02-06, 2026-01-30 |
 | [0071] | `bocconi-org-068` | `ASSOCIAZIONE` | Bocconi Students Management Club | [Sito](https://bsmcbocconi.com) | [@bsmc_bocconi](https://www.instagram.com/bsmc_bocconi/) | 1.053 | `ATTIVA` | 1 | 2026-11-26, 2026-11-19, 2026-11-16, 2026-11-13, 2026-11-10, 2026-11-05, 2026-10-27, 2026-10-22, 2026-10-13, 2026-10-08 |
-| [0072] | `bocconi-org-069` | `ASSOCIAZIONE` | Bocconi Students Marketing Society | [Sito](https://linktr.ee/ieumarketingclub) | [@iemarketingclub](https://www.instagram.com/iemarketingclub/) | 3.017 | `ATTIVA` | 1 | 2026-11-25, 2026-10-20, 2026-10-11, 2026-09-19, 2026-09-17, 2026-03-19, 2026-03-19, 2026-03-11, 2026-03-08, 2026-03-05 |
+| [0072] | `bocconi-org-069` | `ASSOCIAZIONE` | Bocconi Students Marketing Society | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0073] | `bocconi-org-070` | `ASSOCIAZIONE` | Bocconi Students Opera Society | [Sito](https://linktr.ee/operasocietyboc) | [@opera.society](https://www.instagram.com/opera.society/) | 1.086 | `ATTIVA` | 58 | 2026-09-29, 2026-09-27, 2026-09-22, 2026-09-20, 2026-09-15, 2026-06-25, 2026-06-10, 2026-05-15, 2026-04-23, 2026-04-02 |
 | [0074] | `bocconi-org-071` | `ASSOCIAZIONE` | Bocconi Students Polish Society | [Sito](https://forms.gle/7Hau8v2ThVaxYLpR8) | [@bocconipolishsociety](https://www.instagram.com/bocconipolishsociety/) | 658 | `ATTIVA` | 7 | 2026-11-19, 2026-11-15, 2026-11-06, 2026-10-21, 2026-09-30, 2026-09-25, 2026-09-22, 2026-09-17, 2026-09-10, 2026-09-05 |
 | [0075] | `bocconi-org-072` | `ASSOCIAZIONE` | Bocconi Students Private Equity Club | [Sito](https://linktr.ee/bspec) | [@bspeclub](https://www.instagram.com/bspeclub/) | 1.741 | `ATTIVA` | 1 | 2026-11-25, 2026-11-23, 2026-11-19, 2026-10-20, 2026-10-18, 2026-10-13, 2026-10-05, 2026-09-10, 2026-09-09, 2026-09-08 |
@@ -211,16 +211,16 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0130] | `luiss-list-002` | `LISTA_RAPPRESENTANZA` | Futuro Accademico | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0131] | `luiss-list-003` | `LISTA_RAPPRESENTANZA` | Giurisprudenza Futura | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0132] | `luiss-list-004` | `LISTA_RAPPRESENTANZA` | Horizon | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0133] | `luiss-list-005` | `LISTA_RAPPRESENTANZA` | Icaro | - | [@icaroluiss](https://www.instagram.com/icaroluiss/) | 2.159 | `MODERATAMENTE_ATTIVA` | 133 | 2026-07-17, 2025-10-07, 2025-06-17, 2025-06-13, 2025-02-17, 2025-01-21, 2025-01-01, 2024-08-03, 2024-03-02, 2023-07-15 |
+| [0133] | `luiss-list-005` | `LISTA_RAPPRESENTANZA` | Icaro | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0134] | `luiss-list-006` | `LISTA_RAPPRESENTANZA` | Interpretiamoci | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0135] | `luiss-list-007` | `LISTA_RAPPRESENTANZA` | La Parenzo che Vuoi | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0136] | `luiss-list-008` | `LISTA_RAPPRESENTANZA` | Lista Diva | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0137] | `luiss-list-009` | `LISTA_RAPPRESENTANZA` | MarkeTEAM | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0138] | `luiss-list-010` | `LISTA_RAPPRESENTANZA` | Orizzonte Studentesco | [Sito](https://short.do/mBnl1g) | [@lista.orizzontestudentesco](https://www.instagram.com/lista.orizzontestudentesco/) | 402 | `INATTIVA` | 367 | 2025-11-24, 2025-11-24, 2025-11-24, 2025-11-24, 2025-11-24, 2025-11-24, 2025-11-24, 2025-11-24, 2025-11-23, 2025-11-23 |
-| [0139] | `luiss-list-011` | `LISTA_RAPPRESENTANZA` | Per gli Studenti, con gli Studenti | - | [@perglistudenticonglistudenti](https://www.instagram.com/perglistudenticonglistudenti/) | 0 | `NESSUN_POST` | - | - |
+| [0139] | `luiss-list-011` | `LISTA_RAPPRESENTANZA` | Per gli Studenti, con gli Studenti | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0140] | `luiss-list-012` | `LISTA_RAPPRESENTANZA` | Primavera | [Sito](https://linktr.ee/primaveraluiss) | [@primavera.luiss](https://www.instagram.com/primavera.luiss/) | 1.003 | `ATTIVA` | 1 | 2026-11-25, 2026-11-23, 2026-11-23, 2026-11-18, 2026-11-14, 2026-11-09, 2026-10-29, 2026-10-29, 2026-10-08, 2026-09-30 |
 | [0141] | `luiss-list-013` | `LISTA_RAPPRESENTANZA` | Progresso Futuro | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0142] | `luiss-list-014` | `LISTA_RAPPRESENTANZA` | Prospettiva Futura | - | [@prospettivafutura](https://www.instagram.com/prospettivafutura/) | 70 | `POCO_ATTIVA` | 218 | 2026-04-22, 2025-05-01, 2025-05-01, 2025-04-26, 2025-04-25, 2025-04-23, 2025-04-18, 2025-04-17, 2025-04-15, 2025-04-09 |
+| [0142] | `luiss-list-014` | `LISTA_RAPPRESENTANZA` | Prospettiva Futura | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0143] | `luiss-list-015` | `LISTA_RAPPRESENTANZA` | Studenti e Cultura | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0144] | `luiss-list-016` | `LISTA_RAPPRESENTANZA` | Studenti Uniti | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0145] | `luiss-list-017` | `LISTA_RAPPRESENTANZA` | Uniti per Page | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -297,7 +297,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0204] | `cattolica-list-008` | `LISTA_RAPPRESENTANZA` | Comunità Antagonista Padana – Comunità Antagonista (CAP) | [Sito](https://cattolicacapital.it) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0205] | `cattolica-list-009` | `LISTA_RAPPRESENTANZA` | Genetica | [Sito](https://genetica-mente.com) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0206] | `cattolica-list-010` | `LISTA_RAPPRESENTANZA` | InForMates 3.0 | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0207] | `cattolica-list-011` | `LISTA_RAPPRESENTANZA` | La Svolta – per gli studenti | - | [@la_svolta_cattolica](https://www.instagram.com/la_svolta_cattolica/) | 2 | `NESSUN_POST` | - | - |
+| [0207] | `cattolica-list-011` | `LISTA_RAPPRESENTANZA` | La Svolta – per gli studenti | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0208] | `cattolica-list-012` | `LISTA_RAPPRESENTANZA` | La Svolta - UNILAB | [Sito](https://linktr.ee/unilab.svoltastudenti) | [@unilab.svoltastudenti](https://www.instagram.com/unilab.svoltastudenti/) | 2.679 | `ATTIVA` | 2 | 2026-11-25, 2026-11-16, 2026-11-10, 2026-11-07, 2026-10-28, 2026-10-21, 2026-10-19, 2026-10-08, 2026-09-29, 2026-09-03 |
 | [0209] | `cattolica-list-013` | `LISTA_RAPPRESENTANZA` | Lista Endocrinologia | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0210] | `cattolica-list-014` | `LISTA_RAPPRESENTANZA` | LMD ORL | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -354,7 +354,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 
 | # | ID | Categoria | Nome | Sito Web | Instagram | Follower | Stato Attività | Giorni da Ultimo Post | Date Ultimi 10 Post (dal più recente al meno recente) |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- | ---: | :--- |
-| [0252] | `ucbm-list-001` | `LISTA_RAPPRESENTANZA` | ALS - Associazione Liberi Specializzandi | [Sito](http://liberascuola.org/) | [@als_associazione_libera_scuola](https://www.instagram.com/als_associazione_libera_scuola/) | 55 | `INATTIVA` | 1667 | 2022-05-04, 2022-02-23, 2022-02-05, 2022-02-03, 2022-01-29, 2022-01-09, 2021-12-18, 2021-11-22, 2021-10-11, 2021-09-27 |
+| [0252] | `ucbm-list-001` | `LISTA_RAPPRESENTANZA` | ALS - Associazione Liberi Specializzandi | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0253] | `ucbm-list-002` | `LISTA_RAPPRESENTANZA` | BEIDENTI | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0254] | `ucbm-list-003` | `LISTA_RAPPRESENTANZA` | C.L.E.A.N. (CLEAN) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0255] | `ucbm-list-004` | `LISTA_RAPPRESENTANZA` | EASY-NEST | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -364,20 +364,20 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0259] | `ucbm-list-008` | `LISTA_RAPPRESENTANZA` | PhD AI | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0260] | `ucbm-list-009` | `LISTA_RAPPRESENTANZA` | RAPPRESENTANZA DOTTORANDI (RD) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0261] | `ucbm-list-010` | `LISTA_RAPPRESENTANZA` | SANUM | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0262] | `ucbm-list-011` | `LISTA_RAPPRESENTANZA` | SERIE DI TAYLOR | - | [@team_taylor_docu_series](https://www.instagram.com/team_taylor_docu_series/) | 367 | `INATTIVA` | 1782 | 2022-01-09, 2021-12-20, 2021-12-20, 2021-11-22, 2021-11-22, 2021-11-05, 2021-10-31, 2021-10-27, 2020-10-26, 2020-09-15 |
+| [0262] | `ucbm-list-011` | `LISTA_RAPPRESENTANZA` | SERIE DI TAYLOR | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0263] | `ucbm-list-012` | `LISTA_RAPPRESENTANZA` | STEMINATORS | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0264] | `ucbm-list-013` | `LISTA_RAPPRESENTANZA` | SVILUPPO SOSTENIBILE: AMBIENTE, ALIMENTI E SALUTE | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0265] | `ucbm-list-014` | `LISTA_RAPPRESENTANZA` | TECNICI | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0266] | `ucbm-list-015` | `LISTA_RAPPRESENTANZA` | UNISONO | - | [@unisono_ucbm](https://www.instagram.com/unisono_ucbm/) | 627 | `ATTIVA` | 2 | 2026-11-25, 2026-10-12, 2026-05-26, 2026-05-13, 2026-05-06, 2026-05-06, 2026-05-05, 2026-05-04, 2026-05-03, 2026-05-03 |
 | [0267] | `ucbm-list-016` | `LISTA_RAPPRESENTANZA` | VEGTECH | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0268] | `ucbm-list-017` | `LISTA_RAPPRESENTANZA` | VOCE AI DOTTORANDI | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0269] | `ucbm-org-001` | `ASSOCIAZIONE` | Associazione Sportiva Dilettantistica Campus Bio-Medico (ASD Campus Bio-Medico) | [Sito](https://www.unicampus.it/servizi/attivita-sportive/) | [@ucbm_roma](https://www.instagram.com/ucbm_roma/) | 33.474 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-22, 2026-11-21, 2026-11-20 |
+| [0269] | `ucbm-org-001` | `ASSOCIAZIONE` | Associazione Sportiva Dilettantistica Campus Bio-Medico (ASD Campus Bio-Medico) | [Sito](https://www.unicampus.it/servizi/attivita-sportive/) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0270] | `ucbm-org-002` | `ASSOCIAZIONE` | Campus Sharing | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0271] | `ucbm-org-003` | `ASSOCIAZIONE` | Coro Polifonico Universitario UCBM | [Sito](https://www.unicampus.it/servizi/campus-life/) | [@ucbm_roma](https://www.instagram.com/ucbm_roma/) | 33.474 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-22, 2026-11-21, 2026-11-20 |
-| [0272] | `ucbm-org-004` | `ASSOCIAZIONE` | Ensemble Cameristico UCBM | [Sito](https://www.unicampus.it/servizi/campus-life/) | [@ucbm_roma](https://www.instagram.com/ucbm_roma/) | 33.474 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-22, 2026-11-21, 2026-11-20 |
+| [0271] | `ucbm-org-003` | `ASSOCIAZIONE` | Coro Polifonico Universitario UCBM | [Sito](https://www.unicampus.it/servizi/campus-life/) | - | - | `NON_TROVATA_SU_IG` | - | - |
+| [0272] | `ucbm-org-004` | `ASSOCIAZIONE` | Ensemble Cameristico UCBM | [Sito](https://www.unicampus.it/servizi/campus-life/) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0273] | `ucbm-org-005` | `ASSOCIAZIONE` | IEEE Student Branch UCBM (IEEE UCBM) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0274] | `ucbm-org-006` | `ASSOCIAZIONE` | Laboratorio Teatrale UCBM | [Sito](https://www.unicampus.it/servizi/campus-life/) | [@ucbm_roma](https://www.instagram.com/ucbm_roma/) | 33.474 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-22, 2026-11-21, 2026-11-20 |
-| [0275] | `ucbm-org-007` | `ASSOCIAZIONE` | Volontariato UCBM | [Sito](https://www.unicampus.it/servizi/campus-life/volontariato-ucbm/) | [@ucbm_roma](https://www.instagram.com/ucbm_roma/) | 33.474 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-22, 2026-11-21, 2026-11-20 |
+| [0274] | `ucbm-org-006` | `ASSOCIAZIONE` | Laboratorio Teatrale UCBM | [Sito](https://www.unicampus.it/servizi/campus-life/) | - | - | `NON_TROVATA_SU_IG` | - | - |
+| [0275] | `ucbm-org-007` | `ASSOCIAZIONE` | Volontariato UCBM | [Sito](https://www.unicampus.it/servizi/campus-life/volontariato-ucbm/) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0276] | `ucbm-org-008` | `MEDIA_STUDENTESCO` | Web Radio UCBM | [Sito](https://share.xdevel.com/player/3347) | - | - | `NON_TROVATA_SU_IG` | - | - |
 
 ---
@@ -412,7 +412,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0295] | `lumsa-org-014` | `MEDIA_STUDENTESCO` | LUMSA Voice | [Sito](https://lumsa.it/it/attivita-extracurriculari) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0296] | `lumsa-org-015` | `ASSOCIAZIONE` | Starting Finance Club LUMSA | [Sito](https://lumsa.it/it/starting-finance-club) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0297] | `lumsa-org-016` | `ASSOCIAZIONE` | TEDxLUMSA | [Sito](https://lumsa.it/it/living-in-lumsa) | [@tedxlumsa](https://www.instagram.com/tedxlumsa/) | 473 | `ATTIVA` | 8 | 2026-11-18, 2026-11-17, 2026-11-15, 2026-11-13, 2026-11-11, 2026-11-09, 2026-11-08, 2026-11-06, 2026-11-04, 2026-11-03* |
-| [0298] | `lumsa-org-017` | `ASSOCIAZIONE` | Tutti contano | [Sito](https://lumsa.it/it/tutti-contano) | [@fiopsd_official](https://www.instagram.com/fiopsd_official/) | 2.897 | `ATTIVA` | 1 | 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-19, 2026-11-19, 2026-11-17, 2026-11-16, 2026-11-06, 2026-11-06, 2026-11-02 |
+| [0298] | `lumsa-org-017` | `ASSOCIAZIONE` | Tutti contano | [Sito](https://lumsa.it/it/tutti-contano) | - | - | `NON_TROVATA_SU_IG` | - | - |
 
 ---
 
@@ -459,7 +459,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0318] | `unisr-list-005` | `LISTA_RAPPRESENTANZA` | Studenti Per UniSR | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0319] | `unisr-list-006` | `LISTA_RAPPRESENTANZA` | TSAI | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0320] | `unisr-org-001` | `ASSOCIAZIONE` | Artogether | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0321] | `unisr-org-002` | `ASSOCIAZIONE` | Cards & eSports Games | [Sito](https://linktr.ee/unisr) | [@unisr](https://www.instagram.com/unisr/) | 41.314 | `ATTIVA` | 0 | 2026-11-27, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-20, 2026-11-19, 2026-11-18, 2026-11-14, 2026-11-12, 2026-11-10 |
+| [0321] | `unisr-org-002` | `ASSOCIAZIONE` | Cards & eSports Games | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0322] | `unisr-org-003` | `ASSOCIAZIONE` | ITACA | [Sito](https://www.tiktok.com/@itacaunisr2027?_r=1&_t=ZN-9AWNTGecgp4) | [@itaca.unisr](https://www.instagram.com/itaca.unisr/) | 1.627 | `ATTIVA` | 5 | 2026-11-21, 2026-11-06, 2026-11-02, 2026-10-29, 2026-10-21, 2026-10-20, 2026-10-16*, 2026-10-15*, 2026-10-11, 2026-10-10 |
 | [0323] | `unisr-org-004` | `ASSOCIAZIONE` | Love letters | [Sito](https://linktr.ee/unisrloveletters) | [@unisrloveletters](https://www.instagram.com/unisrloveletters/) | 1.198 | `ATTIVA` | 82 | 2026-09-06, 2026-09-04, 2026-05-26, 2026-04-07, 2026-03-09, 2026-03-06, 2026-02-14, 2026-01-19, 2025-12-31, 2025-12-24 |
 | [0324] | `unisr-org-005` | `ASSOCIAZIONE` | Med Talks UniSR | - | [@medtalks.unisr](https://www.instagram.com/medtalks.unisr/) | 1.173 | `ATTIVA` | 14 | 2026-11-12, 2026-11-12, 2026-11-03, 2026-10-28, 2026-10-13, 2026-10-13, 2026-06-03, 2026-06-02, 2026-06-01, 2026-05-26 |
@@ -479,7 +479,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 
 | # | ID | Categoria | Nome | Sito Web | Instagram | Follower | Stato Attività | Giorni da Ultimo Post | Date Ultimi 10 Post (dal più recente al meno recente) |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- | ---: | :--- |
-| [0329] | `hunimed-list-001` | `LISTA_RAPPRESENTANZA` | Student Council (Consiglio degli Studenti) – Humanitas University (Hunimed Student Council) | [Sito](https://linktr.ee/hunimed) | [@humanitas.university](https://www.instagram.com/humanitas.university/) | 30.200 | `ATTIVA` | 1 | 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-20, 2026-11-19, 2026-11-17, 2026-11-12, 2026-11-10, 2026-11-05, 2026-11-04 |
+| [0329] | `hunimed-list-001` | `LISTA_RAPPRESENTANZA` | Student Council (Consiglio degli Studenti) – Humanitas University (Hunimed Student Council) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0330] | `hunimed-org-001` | `ASSOCIAZIONE` | Humanitas Mission:Brain Chapter (Mission:Brain Humanitas) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0331] | `hunimed-org-002` | `ASSOCIAZIONE` | Simulation Club Humanitas University | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0332] | `hunimed-org-003` | `ASSOCIAZIONE` | SISM – Segretariato Italiano Studenti in Medicina (Sede Locale Milano Hunimed) (SISM Milano Hunimed) | [Sito](https://linktr.ee/Sism.Milano.Hunimed) | [@sism.milanohunimed](https://www.instagram.com/sism.milanohunimed/) | 1.900 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-20, 2026-11-17, 2026-11-17, 2026-11-17, 2026-11-12, 2026-11-11 |
@@ -518,7 +518,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0341] | `unict-list-006` | `LISTA_RAPPRESENTANZA` | ARCADIA - ATHENA | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0342] | `unict-list-007` | `LISTA_RAPPRESENTANZA` | ASAT -Ass. Studentesca Agronomi e Tecnologi | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0343] | `unict-list-008` | `LISTA_RAPPRESENTANZA` | AZIONE UNIVERSITARIA CATANIA | [Sito](https://forms.gle/qWRKY4cC33rHNEd57) | [@azioneuniversitaria_catania](https://www.instagram.com/azioneuniversitaria_catania/) | 4.145 | `ATTIVA` | 1 | 2026-11-25, 2026-11-18, 2026-11-17, 2026-10-27, 2026-10-23, 2026-10-10, 2026-10-05, 2026-09-30, 2026-09-23, 2026-09-14 |
-| [0344] | `unict-list-009` | `LISTA_RAPPRESENTANZA` | Azione universitaria - infolex | - | [@ingegneria_azioneuniversitaria](https://www.instagram.com/ingegneria_azioneuniversitaria/) | 877 | `ATTIVA` | 9 | 2026-11-17, 2026-11-16, 2026-10-24, 2026-10-19, 2026-09-30, 2026-09-26, 2026-09-21, 2026-09-20, 2026-09-14, 2026-06-12 |
+| [0344] | `unict-list-009` | `LISTA_RAPPRESENTANZA` | Azione universitaria - infolex | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0345] | `unict-list-010` | `LISTA_RAPPRESENTANZA` | BIOS EXPLORA | [Sito](https://linktr.ee/biotecnologieunictinfo) | [@bios_explora](https://www.instagram.com/bios_explora/) | 1.710 | `PRIVATA_NON_VERIFICABILE` | - | - |
 | [0346] | `unict-list-011` | `LISTA_RAPPRESENTANZA` | CAMBIAMENTO DEI | - | [@cambiamento_dei](https://www.instagram.com/cambiamento_dei/) | 187 | `INATTIVA` | 387 | 2025-11-04, 2025-06-25, 2025-05-06, 2025-02-19, 2025-01-16, 2024-11-11, 2024-11-07, 2024-11-06, 2024-11-04, 2024-11-01 |
 | [0347] | `unict-list-012` | `LISTA_RAPPRESENTANZA` | Cambiamento Di3a | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -614,7 +614,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0437] | `unict-org-005` | `ASSOCIAZIONE` | CAMBIAMENTO GIOVANILE | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0438] | `unict-org-006` | `ASSOCIAZIONE` | DESTRA UNIVERSITARIA | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0439] | `unict-org-007` | `ASSOCIAZIONE` | DISUMMER | [Sito](https://m.facebook.com/DiSummerUnict) | [@disummer_unict](https://www.instagram.com/disummer_unict/) | 52 | `INATTIVA` | 2754 | 2019-05-13, 2019-04-23 |
-| [0440] | `unict-org-008` | `ASSOCIAZIONE` | ELSA - THE EUROPEAN LAW STUDENTS' ASSOCIATION | - | [@elsacatania](https://www.instagram.com/elsacatania/) | 1.295 | `PRIVATA_NON_VERIFICABILE` | - | - |
+| [0440] | `unict-org-008` | `ASSOCIAZIONE` | ELSA - THE EUROPEAN LAW STUDENTS' ASSOCIATION | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0441] | `unict-org-009` | `ASSOCIAZIONE` | FONE' DIAMO VOCE APS | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0442] | `unict-org-010` | `ASSOCIAZIONE` | FUTURLAB - COSTRUIAMO IL FUTURO APS | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0443] | `unict-org-011` | `ASSOCIAZIONE` | GENERAZIONE 3.0 | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -644,7 +644,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0455] | `unibo-list-004` | `LISTA_RAPPRESENTANZA` | AUSF Per PROGESA | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0456] | `unibo-list-005` | `LISTA_RAPPRESENTANZA` | AUT - LINK Studenti Indipendenti | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0457] | `unibo-list-006` | `LISTA_RAPPRESENTANZA` | Azione Universitaria - Studenti Fuorisede (AU Bologna) | [Sito](https://docs.google.com/forms/d/e/1FAIpQLSff0-Yv6H9NxdmOL4Q4D-4surGgNmjBTcv1eVvdA-vc_8V-iw/viewform) | [@aubologna](https://www.instagram.com/aubologna/) | 2.610 | `ATTIVA` | 1 | 2026-11-25, 2026-11-20, 2026-10-28, 2026-10-28, 2026-10-26, 2026-10-22, 2026-10-14, 2026-10-08, 2026-10-07, 2026-10-07 |
-| [0458] | `unibo-list-007` | `LISTA_RAPPRESENTANZA` | Cambiare Rotta | [Sito](https://cambiare-rotta.org/2026/01/18/costruire-lorganizzazione-costruire-il-mondo-nuovo-campagna-nazionale-di-tesseramento-cambiare-rotta-2026/) | [@cambiarerotta_milano](https://www.instagram.com/cambiarerotta_milano/) | 8.112 | `ATTIVA` | 1 | 2026-11-25, 2026-11-24*, 2026-11-24, 2026-11-23, 2026-11-21, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-19, 2026-11-19 |
+| [0458] | `unibo-list-007` | `LISTA_RAPPRESENTANZA` | Cambiare Rotta | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0459] | `unibo-list-008` | `LISTA_RAPPRESENTANZA` | CLASFA futures | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0460] | `unibo-list-009` | `LISTA_RAPPRESENTANZA` | Collettivo TESLA - LINK Studenti Indipendenti | [Sito](https://linktr.ee/collettivo.tesla) | [@collettivo.tesla.unibo](https://www.instagram.com/collettivo.tesla.unibo/) | 556 | `INATTIVA` | 571 | 2025-05-04, 2025-04-24, 2025-03-24, 2025-03-21*, 2025-03-17, 2025-03-10, 2025-03-08, 2024-10-30, 2024-07-04, 2023-11-22 |
 | [0461] | `unibo-list-010` | `LISTA_RAPPRESENTANZA` | ContinuaMente | - | [@continuamente.psi](https://www.instagram.com/continuamente.psi/) | 103 | `INATTIVA` | 510 | 2025-07-04, 2025-05-10, 2025-05-05, 2025-05-02, 2025-04-30, 2025-04-28, 2025-04-27, 2025-04-19 |
@@ -657,7 +657,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0468] | `unibo-list-017` | `LISTA_RAPPRESENTANZA` | Genomics Representation Team | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0469] | `unibo-list-018` | `LISTA_RAPPRESENTANZA` | geografia | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0470] | `unibo-list-019` | `LISTA_RAPPRESENTANZA` | Giulia Quaranta | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0471] | `unibo-list-020` | `LISTA_RAPPRESENTANZA` | Gli Argonauti | [Sito](https://www.youtube.com/channel/UC_n0xYktfaCR-3MHhgZ_ldw?view_as=subscriber) | [@gliargonauticuneo](https://www.instagram.com/gliargonauticuneo/) | 179 | `INATTIVA` | 2128 | 2021-01-28, 2020-09-28, 2020-05-01, 2020-04-01, 2020-03-31, 2020-03-31, 2020-03-24, 2020-03-23, 2020-03-23, 2020-03-23 |
+| [0471] | `unibo-list-020` | `LISTA_RAPPRESENTANZA` | Gli Argonauti | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0472] | `unibo-list-021` | `LISTA_RAPPRESENTANZA` | Gli studenti al centro | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0473] | `unibo-list-022` | `LISTA_RAPPRESENTANZA` | Gruppo Mari-foSFAto | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0474] | `unibo-list-023` | `LISTA_RAPPRESENTANZA` | Gruppo Prometeo | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -667,7 +667,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0478] | `unibo-list-027` | `LISTA_RAPPRESENTANZA` | INSIGHT - LINK Studenti Indipendenti | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0479] | `unibo-list-028` | `LISTA_RAPPRESENTANZA` | LETTERE APERTE - LINK Studenti Indipendenti | [Sito](https://docs.google.com/forms/d/e/1FAIpQLSdQ-roFLrJ4hDWo7gfTLnZQt3YL_3z71LjHQsyqW9xgQuKyEA/viewform?usp=dialog) | [@lettere_aperte](https://www.instagram.com/lettere_aperte/) | 2.017 | `ATTIVA` | 2 | 2026-11-24, 2026-11-12, 2026-10-29, 2026-10-26, 2026-10-20*, 2026-09-19, 2026-06-06, 2026-04-20, 2026-04-12, 2026-03-16 |
 | [0480] | `unibo-list-029` | `LISTA_RAPPRESENTANZA` | Lib(e)ri professionisti | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0481] | `unibo-list-030` | `LISTA_RAPPRESENTANZA` | LINK - Studenti Indipendenti | - | [@unibotmil_link](https://www.instagram.com/unibotmil_link/) | 3 | `INATTIVA` | 1590 | 2022-07-21 |
+| [0481] | `unibo-list-030` | `LISTA_RAPPRESENTANZA` | LINK - Studenti Indipendenti | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0482] | `unibo-list-031` | `LISTA_RAPPRESENTANZA` | Lista Sapiens Dendron | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0483] | `unibo-list-032` | `LISTA_RAPPRESENTANZA` | M.E.G.A. | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0484] | `unibo-list-033` | `LISTA_RAPPRESENTANZA` | Maria Eneva | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -675,7 +675,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0486] | `unibo-list-035` | `LISTA_RAPPRESENTANZA` | MB Cambia | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0487] | `unibo-list-036` | `LISTA_RAPPRESENTANZA` | Molecular Biology | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0488] | `unibo-list-037` | `LISTA_RAPPRESENTANZA` | NeuroLista | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0489] | `unibo-list-038` | `LISTA_RAPPRESENTANZA` | Nicolò | - | [@nicolo__buratti](https://www.instagram.com/nicolo__buratti/) | 1.151 | `ATTIVA` | 66 | 2026-09-21 |
+| [0489] | `unibo-list-038` | `LISTA_RAPPRESENTANZA` | Nicolò | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0490] | `unibo-list-039` | `LISTA_RAPPRESENTANZA` | Njall Thrastarson | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0491] | `unibo-list-040` | `LISTA_RAPPRESENTANZA` | Nova Vox | - | [@lista.novavox](https://www.instagram.com/lista.novavox/) | 352 | `ATTIVA` | 44 | 2026-10-13, 2026-10-12, 2026-10-12, 2026-10-10 |
 | [0492] | `unibo-list-041` | `LISTA_RAPPRESENTANZA` | Pfp Survivors | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -693,7 +693,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0504] | `unibo-list-053` | `LISTA_RAPPRESENTANZA` | Rocco Rossi | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0505] | `unibo-list-054` | `LISTA_RAPPRESENTANZA` | SCIOGLILINGUE - LINK Studenti Indipendenti | [Sito](https://linktr.ee/scioglilingue) | [@collettivo_scioglilingue](https://www.instagram.com/collettivo_scioglilingue/) | 559 | `ATTIVA` | 0 | 2026-11-27, 2026-11-24, 2026-11-18, 2026-11-16, 2026-11-12, 2026-10-29, 2026-10-25, 2026-10-20*, 2026-10-19, 2026-10-06 |
 | [0506] | `unibo-list-055` | `LISTA_RAPPRESENTANZA` | SGC Rappresentanti | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0507] | `unibo-list-056` | `LISTA_RAPPRESENTANZA` | /SI - SCIENZE INDIPENDENTI | [Sito](http://linktr.ee/sisp_scienze_politiche) | [@sisp_scienzepolitiche_unibo](https://www.instagram.com/sisp_scienzepolitiche_unibo/) | 697 | `ATTIVA` | 2 | 2026-11-24, 2026-11-23, 2026-11-18, 2026-11-16, 2026-11-12, 2026-11-11, 2026-11-06, 2026-11-06, 2026-11-02, 2026-10-31 |
+| [0507] | `unibo-list-056` | `LISTA_RAPPRESENTANZA` | /SI - SCIENZE INDIPENDENTI | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0508] | `unibo-list-057` | `LISTA_RAPPRESENTANZA` | SIG - Studenti Indipendenti Giurisprudenza | [Sito](https://linktr.ee/sig_studenti_indipendenti) | [@sig_giurisprudenza_unibo](https://www.instagram.com/sig_giurisprudenza_unibo/) | 4.139 | `ATTIVA` | 2 | 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-18, 2026-11-16, 2026-11-12, 2026-11-11, 2026-11-06, 2026-11-06, 2026-11-02 |
 | [0509] | `unibo-list-058` | `LISTA_RAPPRESENTANZA` | SIG - Studenti Indipendenti Ravenna (SIG Ravenna) | [Sito](https://linktr.ee/sigravenna) | [@sig.ravenna](https://www.instagram.com/sig.ravenna/) | 432 | `ATTIVA` | 0 | 2026-11-26, 2026-11-23, 2026-11-16, 2026-11-11, 2026-10-23, 2026-10-09, 2026-10-02, 2026-09-29, 2026-09-23, 2026-09-22 |
 | [0510] | `unibo-list-059` | `LISTA_RAPPRESENTANZA` | SISP - Studenti Indipendenti Scienze Politiche | [Sito](http://linktr.ee/sisp_scienze_politiche) | [@sisp_scienzepolitiche_unibo](https://www.instagram.com/sisp_scienzepolitiche_unibo/) | 697 | `ATTIVA` | 2 | 2026-11-24, 2026-11-23, 2026-11-18, 2026-11-16, 2026-11-12, 2026-11-11, 2026-11-06, 2026-11-06, 2026-11-02, 2026-10-31 |
@@ -729,7 +729,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0540] | `unibo-org-010` | `ASSOCIAZIONE` | ESN Rimini | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0541] | `unibo-org-011` | `ASSOCIAZIONE` | EUROAVIA Forlì - Bologna | [Sito](https://www.euroaviaforlibologna.eu/) | [@euroaviaforlibologna](https://www.instagram.com/euroaviaforlibologna/) | 931 | `ATTIVA` | 67 | 2026-09-21, 2026-05-18, 2026-05-16, 2026-05-08, 2026-04-29, 2026-04-14, 2026-04-14, 2026-03-21, 2026-03-16, 2026-03-12 |
 | [0542] | `unibo-org-012` | `ASSOCIAZIONE` | Hikma | [Sito](https://www.hikmasummit.com/) | [@hikma_team](https://www.instagram.com/hikma_team/) | 4.786 | `ATTIVA` | 0 | 2026-11-26, 2026-11-24, 2026-11-19, 2026-11-17, 2026-11-12, 2026-11-10, 2026-11-05, 2026-11-03, 2026-11-02, 2026-10-29 |
-| [0543] | `unibo-org-013` | `ASSOCIAZIONE` | I Care | [Sito](http://www.wcare.it) | [@washa_haircare_bologna](https://www.instagram.com/washa_haircare_bologna/) | 602.107 | `ATTIVA` | 0 | 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-22, 2026-11-21, 2026-11-20, 2026-11-19, 2026-11-17, 2026-11-14, 2026-11-13 |
+| [0543] | `unibo-org-013` | `ASSOCIAZIONE` | I Care | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0544] | `unibo-org-014` | `ASSOCIAZIONE` | I Funamboli | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0545] | `unibo-org-015` | `ASSOCIAZIONE` | Idee e Giovani | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0546] | `unibo-org-016` | `ASSOCIAZIONE` | IVSA Bologna | [Sito](https://linktr.ee/IVSABologna) | [@ivsabologna](https://www.instagram.com/ivsabologna/) | 1.991 | `ATTIVA` | 11 | 2026-11-16, 2026-11-05, 2026-10-15, 2026-10-06, 2026-09-28, 2026-09-21, 2026-09-17, 2026-09-08, 2026-08-28, 2026-07-31 |
@@ -800,12 +800,12 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0599] | `unito-list-033` | `LISTA_RAPPRESENTANZA` | Obiettivo Studenti - Scienze della formazione | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0600] | `unito-list-034` | `LISTA_RAPPRESENTANZA` | Quantitative insurance and finance | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0601] | `unito-list-035` | `LISTA_RAPPRESENTANZA` | Rappresenta.TO | [Sito](http://rappresenta.to/) | [@rappresenta.to](https://www.instagram.com/rappresenta.to/) | 4.895 | `ATTIVA` | 1 | 2026-11-26, 2026-11-19, 2026-11-16, 2026-11-12, 2026-11-11, 2026-11-10, 2026-11-07, 2026-11-04, 2026-11-02, 2026-10-27 |
-| [0602] | `unito-list-036` | `LISTA_RAPPRESENTANZA` | RUN UniTo | [Sito](https://linktr.ee/runpolito) | [@run_polito](https://www.instagram.com/run_polito/) | 5.901 | `ATTIVA` | 20 | 2026-11-06, 2026-11-03, 2026-10-29, 2026-10-28, 2026-10-20, 2026-10-06, 2026-10-03, 2026-09-29, 2026-09-28, 2026-09-28 |
+| [0602] | `unito-list-036` | `LISTA_RAPPRESENTANZA` | RUN UniTo | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0603] | `unito-list-037` | `LISTA_RAPPRESENTANZA` | SCELTE STRATEGICHE | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0604] | `unito-list-038` | `LISTA_RAPPRESENTANZA` | Sìamo Futuro | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0605] | `unito-list-039` | `LISTA_RAPPRESENTANZA` | Spazio Altro - Collettivo di Geografia | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0606] | `unito-list-040` | `LISTA_RAPPRESENTANZA` | Studenti Indipendenti | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0607] | `unito-list-041` | `LISTA_RAPPRESENTANZA` | Unione degli Universitari Torino | [Sito](https://linktr.ee/unioneindustrialitorino) | [@unioneindustrialitorino](https://www.instagram.com/unioneindustrialitorino/) | 1.777 | `ATTIVA` | 2 | 2026-11-24, 2026-11-20, 2026-11-19, 2026-11-10, 2026-11-10, 2026-11-09, 2026-11-06, 2026-11-04, 2026-10-26, 2026-10-26 |
+| [0607] | `unito-list-041` | `LISTA_RAPPRESENTANZA` | Unione degli Universitari Torino | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0608] | `unito-list-042` | `LISTA_RAPPRESENTANZA` | UNIVERSI.TO | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0609] | `unito-list-043` | `LISTA_RAPPRESENTANZA` | UNIVERSI.TO - INFERMIERISTICA | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0610] | `unito-list-044` | `LISTA_RAPPRESENTANZA` | UNIVERSI.TO INFORMATICA | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -814,7 +814,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0613] | `unito-list-047` | `LISTA_RAPPRESENTANZA` | UNIVERSI.TO - VETERINARIA | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0614] | `unito-org-001` | `ASSOCIAZIONE` | AISF - Associazione Italiana Studenti di Fisica | [Sito](https://ai-sf.it/) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0615] | `unito-org-002` | `ASSOCIAZIONE` | AISFa Torino | [Sito](https://linktr.ee/aisfa_torino?fbclid=PAAaYOkO5us4T-oF8jE2kAZBvGthk2FDEb3_RIdDrDRiiRm1mXpKmHbn2N_sU_aem_AWBveAncjh9GVIUNM5WALZbW0e2jdqbPlIFluizuiiHEkUmAxFMo50nv8yj2RYa6VZ4) | [@aisfa_torino](https://www.instagram.com/aisfa_torino/) | 865 | `ATTIVA` | 5 | 2026-11-21, 2026-11-19, 2026-11-06, 2026-10-29, 2026-10-19, 2026-10-03, 2026-09-26, 2026-09-22, 2026-05-27*, 2026-05-20 |
-| [0616] | `unito-org-003` | `ASSOCIAZIONE` | ASA Torino | [Sito](https://linktr.ee/casaliatorino) | [@casaliatorino](https://www.instagram.com/casaliatorino/) | 11.417 | `ATTIVA` | 17 | 2026-11-09, 2026-10-21, 2026-10-20, 2026-10-16*, 2026-10-11, 2026-10-11, 2026-10-11, 2026-10-10, 2026-10-10, 2026-10-09 |
+| [0616] | `unito-org-003` | `ASSOCIAZIONE` | ASA Torino | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0617] | `unito-org-004` | `ASSOCIAZIONE` | Association des Étudiants Camerounais de Turin "AECT" (Associazione Degli Studenti Camerunensi Di Torino) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0618] | `unito-org-005` | `ASSOCIAZIONE` | Associazione Allievi della Fondazione Collegio Carlo Alberto | [Sito](https://www.carloalberto.org/education/allievi-honors-program/from-the-allievi/) | [@allievi.cca](https://www.instagram.com/allievi.cca/) | 488 | `ATTIVA` | 0 | 2026-11-26, 2026-11-17, 2026-11-09, 2026-10-26, 2026-10-09, 2026-10-09, 2026-10-08, 2026-09-07, 2026-05-22, 2026-05-12 |
 | [0619] | `unito-org-006` | `ASSOCIAZIONE` | Associazione Universitaria Studenti Forestali | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -838,8 +838,8 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0637] | `unito-org-024` | `ASSOCIAZIONE` | IVSA Torino | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0638] | `unito-org-025` | `ASSOCIAZIONE` | JEUNITO | [Sito](http://www.jeunito.it) | [@_jeunito_](https://www.instagram.com/_jeunito_/) | 446 | `ATTIVA` | 1 | 2026-11-25, 2026-11-23, 2026-11-20, 2026-11-18, 2026-11-16, 2026-11-09, 2026-11-07, 2026-11-04, 2026-10-30, 2026-10-23 |
 | [0639] | `unito-org-026` | `ASSOCIAZIONE` | La compagnia del dislivello - Club della Montagna del Dipartimento Interateneo di Scienze, Progetto e Politiche del Territorio | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0640] | `unito-org-027` | `ASSOCIAZIONE` | Liberi, Oltre le Illusioni UniTo | [Sito](https://www.liberioltreleillusioni.it/) | [@liberioltre](https://www.instagram.com/liberioltre/) | 28.179 | `ATTIVA` | 1 | 2026-11-26, 2026-11-25, 2026-11-21*, 2026-11-20, 2026-11-19, 2026-11-19*, 2026-11-18, 2026-11-17, 2026-11-16, 2026-11-15 |
-| [0641] | `unito-org-028` | `ASSOCIAZIONE` | M.S.O.I. Torino | [Sito](https://socialfare.org/nostre-call/planet-foundamentals-soluzioni-sistemiche-per-un-mondo-che-cambia/) | [@socialfaretorino](https://www.instagram.com/socialfaretorino/) | 1.642 | `ATTIVA` | 1 | 2026-11-25, 2026-11-25, 2026-11-11, 2026-11-04, 2026-10-26, 2026-10-15, 2026-10-10, 2026-10-07, 2026-09-30, 2026-09-21 |
+| [0640] | `unito-org-027` | `ASSOCIAZIONE` | Liberi, Oltre le Illusioni UniTo | - | - | - | `NON_TROVATA_SU_IG` | - | - |
+| [0641] | `unito-org-028` | `ASSOCIAZIONE` | M.S.O.I. Torino | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0642] | `unito-org-029` | `ASSOCIAZIONE` | Mai più zitt3 | [Sito](https://docs.google.com/forms/d/e/1FAIpQLSfknUAGI1wh6YuCv6fjyy5BJKxuRVKdOsB_GFFo1nmmg2BRYg/viewform?usp=sf_link) | [@maipiuzitt3](https://www.instagram.com/maipiuzitt3/) | 2.116 | `ATTIVA` | 3 | 2026-11-24, 2026-11-23, 2026-11-20, 2026-11-16, 2026-11-03, 2026-11-02, 2026-10-23, 2026-10-05, 2026-09-22, 2026-09-13 |
 | [0643] | `unito-org-030` | `ASSOCIAZIONE` | MAI Ultimi | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0644] | `unito-org-031` | `ASSOCIAZIONE` | MARKETERs Club Torino | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -855,7 +855,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0654] | `unito-org-041` | `ASSOCIAZIONE` | Segretariato Italiano Studenti in Medicina Sl | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0655] | `unito-org-042` | `ASSOCIAZIONE` | STARTING FINANCE CLUB UNITO | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0656] | `unito-org-043` | `ASSOCIAZIONE` | Storia Ludica | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0657] | `unito-org-044` | `ASSOCIAZIONE` | Taurus | - | [@taurustorino](https://www.instagram.com/taurustorino/) | 0 | `PRIVATA_NON_VERIFICABILE` | - | - |
+| [0657] | `unito-org-044` | `ASSOCIAZIONE` | Taurus | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0658] | `unito-org-045` | `ASSOCIAZIONE` | TAURUS.CHIMICA | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0659] | `unito-org-046` | `ASSOCIAZIONE` | The Password | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0660] | `unito-org-047` | `ASSOCIAZIONE` | The Vault Club | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -897,12 +897,12 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0684] | `unipd-list-021` | `LISTA_RAPPRESENTANZA` | UNInsieme | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0685] | `unipd-list-022` | `LISTA_RAPPRESENTANZA` | Vox Bovis | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0686] | `unipd-org-001` | `ASSOCIAZIONE` | Advocacy Hub - Students' Voices at the Human Rights Centre | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0687] | `unipd-org-002` | `ASSOCIAZIONE` | AIESEC Padova | [Sito](http://www.aiesec.it/) | [@aiesecglobal](https://www.instagram.com/aiesecglobal/) | 133.294 | `ATTIVA` | 1 | 2026-11-25, 2026-11-23, 2026-11-22, 2026-11-20, 2026-11-19, 2026-11-18, 2026-11-17, 2026-11-16, 2026-11-13, 2026-11-12 |
+| [0687] | `unipd-org-002` | `ASSOCIAZIONE` | AIESEC Padova | [Sito](http://www.aiesec.it/) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0688] | `unipd-org-003` | `TEAM_STUDENTESCO` | ALBA CubeSat UNIPD | [Sito](https://stem.elearning.unipd.it/course/view.php?id=5488) | [@albacubesat](https://www.instagram.com/albacubesat/) | 925 | `POCO_ATTIVA` | 217 | 2026-04-24, 2026-03-06, 2026-02-16, 2026-02-02, 2026-01-21, 2025-10-31, 2025-10-24, 2025-10-24, 2025-10-23, 2025-10-21 |
 | [0689] | `unipd-org-004` | `ASSOCIAZIONE` | ALEP - Associazione Laureati di Economia | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0690] | `unipd-org-005` | `MEDIA_STUDENTESCO` | ALTER EGO | - | [@alteregopadova](https://www.instagram.com/alteregopadova/) | 64 | `INATTIVA` | 2792 | 2019-04-05, 2019-03-29, 2019-03-27, 2019-03-22, 2019-03-20, 2019-03-15, 2019-03-13, 2019-03-08, 2019-01-16, 2019-01-10 |
 | [0691] | `unipd-org-006` | `TEAM_STUDENTESCO` | APEX | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0692] | `unipd-org-007` | `ASSOCIAZIONE` | Association des États Généraux des Etudiants de l'Europe - AEGEE Padova | [Sito](https://www.aegee.org/) | [@aegee_europe](https://www.instagram.com/aegee_europe/) | 7.564 | `ATTIVA` | 0 | 2026-11-26, 2026-11-25, 2026-11-25, 2026-11-24, 2026-11-17, 2026-11-05, 2026-10-29, 2026-10-19, 2026-10-12, 2026-10-05 |
+| [0692] | `unipd-org-007` | `ASSOCIAZIONE` | Association des États Généraux des Etudiants de l'Europe - AEGEE Padova | [Sito](https://www.aegee.org/) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0693] | `unipd-org-008` | `ASSOCIAZIONE` | Associazione Alumni dell'Università degli Studi di Padova (Alumni Unipd) | [Sito](https://www.alumniunipd.it/) | [@alumniunipd](https://www.instagram.com/alumniunipd/) | 5.550 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-26, 2026-11-25, 2026-11-23, 2026-11-21, 2026-11-21, 2026-11-20, 2026-11-19, 2026-11-19 |
 | [0694] | `unipd-org-009` | `ASSOCIAZIONE` | Associazione Alumni della Scuola Galileiana di Studi Superiori (Alumni SGSS) | [Sito](http://www.alumniscuolagalileiana.it/) | [@alumnisgss](https://www.instagram.com/alumnisgss/) | 640 | `ATTIVA` | 64 | 2026-09-23, 2026-07-31, 2026-07-30, 2026-07-30, 2026-07-30, 2026-05-01, 2026-04-23, 2026-04-23, 2026-04-16, 2026-04-15 |
 | [0695] | `unipd-org-010` | `ASSOCIAZIONE` | Associazione Culturale Universitaria "Antonio Rosmini" | [Sito](http://www.rosminipadova.it) | [@rosminipadova](https://www.instagram.com/rosminipadova/) | 77 | `POCO_ATTIVA` | 254 | 2026-03-17, 2026-03-11, 2026-03-08, 2026-02-28, 2026-02-25, 2026-02-24, 2026-02-18, 2026-02-11, 2026-02-02, 2023-03-21 |
@@ -976,7 +976,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | # | ID | Categoria | Nome | Sito Web | Instagram | Follower | Stato Attività | Giorni da Ultimo Post | Date Ultimi 10 Post (dal più recente al meno recente) |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- | ---: | :--- |
 | [0753] | `polito-list-001` | `LISTA_RAPPRESENTANZA` | Alter.POLIS - Associazione di Promozione Sociale A.P.S. | [Sito](http://alterpolis.it/) | [@alterpolis](https://www.instagram.com/alterpolis/) | 5.767 | `ATTIVA` | 0 | 2026-11-26, 2026-11-25, 2026-11-20, 2026-11-19, 2026-11-15, 2026-11-12, 2026-11-06, 2026-11-06, 2026-10-20, 2026-10-07 |
-| [0754] | `polito-list-002` | `LISTA_RAPPRESENTANZA` | Cambiare Rotta - Cambiare l'università, conquistare un futuro | [Sito](https://cambiare-rotta.org/2026/01/18/costruire-lorganizzazione-costruire-il-mondo-nuovo-campagna-nazionale-di-tesseramento-cambiare-rotta-2026/) | [@cambiarerotta_milano](https://www.instagram.com/cambiarerotta_milano/) | 8.112 | `ATTIVA` | 1 | 2026-11-25, 2026-11-24*, 2026-11-24, 2026-11-23, 2026-11-21, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-19, 2026-11-19 |
+| [0754] | `polito-list-002` | `LISTA_RAPPRESENTANZA` | Cambiare Rotta - Cambiare l'università, conquistare un futuro | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0755] | `polito-list-003` | `LISTA_RAPPRESENTANZA` | Di Più - Con noi il Poli vale Di Più! | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0756] | `polito-list-004` | `LISTA_RAPPRESENTANZA` | Obiettivo Studenti - A Place to Build | [Sito](https://linktr.ee/obiettivostudenti_polito) | [@obiettivostudenti_polito](https://www.instagram.com/obiettivostudenti_polito/) | 7.323 | `ATTIVA` | 3 | 2026-11-23, 2026-11-21, 2026-11-21, 2026-11-19, 2026-10-03, 2026-09-26, 2026-09-14, 2026-06-21, 2026-05-25, 2026-05-20 |
 | [0757] | `polito-list-005` | `LISTA_RAPPRESENTANZA` | RUN Polito- APS- ETS | [Sito](https://runpolito.it) | [@run_polito](https://www.instagram.com/run_polito/) | 5.902 | `ATTIVA` | 20 | 2026-11-06, 2026-11-03, 2026-10-29, 2026-10-28, 2026-10-20, 2026-10-06, 2026-10-03, 2026-09-29, 2026-09-28, 2026-09-28 |
@@ -1025,12 +1025,12 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0800] | `polito-org-043` | `TEAM_STUDENTESCO` | Policumbent | [Sito](https://www.polito.it/personale/?p=029216) | [@policumbent](https://www.instagram.com/policumbent/) | 3.642 | `ATTIVA` | 1 | 2026-11-25, 2026-11-21, 2026-11-17, 2026-11-12, 2026-11-09, 2026-11-05, 2026-11-02, 2026-10-31, 2026-10-29, 2026-10-28 |
 | [0801] | `polito-org-044` | `ASSOCIAZIONE` | PoliENERGY - APS – ETS | [Sito](https://polienergy.org) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0802] | `polito-org-045` | `ASSOCIAZIONE` | POLITO CYCLING A.S.D. - POLITO CYCLING ASSOCIAZIONE SPORTIVA DILETTANTISTICA | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0803] | `polito-org-046` | `TEAM_STUDENTESCO` | PoliTo H2Fly | [Sito](https://www.polito.it/personale/?p=043546) | [@politoh2fly](https://www.instagram.com/politoh2fly/) | 0 | `NESSUN_POST` | - | - |
+| [0803] | `polito-org-046` | `TEAM_STUDENTESCO` | PoliTo H2Fly | [Sito](https://www.polito.it/personale/?p=043546) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0804] | `polito-org-047` | `TEAM_STUDENTESCO` | PoliTO in Light | [Sito](https://www.polito.it/personale/?p=002768) | [@politoinlight](https://www.instagram.com/politoinlight/) | 196 | `ATTIVA` | 3 | 2026-11-23, 2026-11-13, 2026-11-02, 2026-09-25, 2026-09-10, 2026-07-15*, 2026-07-14, 2026-02-09, 2023-11-25, 2023-11-25 |
 | [0805] | `polito-org-048` | `TEAM_STUDENTESCO` | PoliTo Rocket Team | [Sito](https://www.polito.it/personale/?p=020247) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0806] | `polito-org-049` | `ASSOCIAZIONE` | Polito Running Club | [Sito](https://linktr.ee/PoliToRC) | [@polito_running_club](https://www.instagram.com/polito_running_club/) | 4.308 | `ATTIVA` | 1 | 2026-11-25, 2026-11-23, 2026-11-20, 2026-11-16*, 2026-11-03, 2026-11-02*, 2026-10-29, 2026-10-27, 2026-10-23, 2026-10-21 |
 | [0807] | `polito-org-050` | `TEAM_STUDENTESCO` | Polito Sailing Team | [Sito](https://www.polito.it/personale/?p=002290) | [@polito_sailing_team](https://www.instagram.com/polito_sailing_team/) | 3.303 | `ATTIVA` | 5 | 2026-11-21, 2026-11-17, 2026-11-15, 2026-10-03, 2026-09-21*, 2026-09-11, 2026-09-11, 2026-06-14*, 2026-05-29*, 2026-05-25 |
-| [0808] | `polito-org-051` | `TEAM_STUDENTESCO` | PoliTOcean | [Sito](https://www.polito.it/personale/?p=001858) | [@detpolito](https://www.instagram.com/detpolito/) | 1.242 | `ATTIVA` | 1 | 2026-11-26, 2026-11-17, 2026-11-04, 2026-09-29, 2026-09-26, 2026-09-25, 2026-09-17, 2026-09-08, 2026-08-01, 2026-07-14 |
+| [0808] | `polito-org-051` | `TEAM_STUDENTESCO` | PoliTOcean | [Sito](https://www.polito.it/personale/?p=001858) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0809] | `polito-org-052` | `TEAM_STUDENTESCO` | PoliToMars | [Sito](https://www.polito.it/personale/?p=027419) | [@politomars](https://www.instagram.com/politomars/) | 295 | `ATTIVA` | 3 | 2026-11-23, 2026-11-18*, 2026-11-16, 2026-11-14, 2026-11-09, 2026-11-02, 2026-10-28*, 2026-10-26*, 2026-10-25, 2026-10-25 |
 | [0810] | `polito-org-053` | `TEAM_STUDENTESCO` | PoliTorbital | [Sito](https://www.polito.it/personale/?p=032136) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0811] | `polito-org-054` | `TEAM_STUDENTESCO` | pwnthem0le | [Sito](https://www.polito.it/personale/?p=011649) | [@pwnthem0le](https://www.instagram.com/pwnthem0le/) | 713 | `ATTIVA` | 3 | 2026-11-23*, 2026-11-22, 2026-11-13, 2026-11-10, 2026-11-09, 2026-10-25, 2026-10-16, 2026-10-03, 2026-09-28, 2026-06-19 |
@@ -1045,8 +1045,8 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0820] | `polito-org-063` | `TEAM_STUDENTESCO` | Spaghetti Bridge | [Sito](https://www.polito.it/personale/?p=002689) | [@teamspaghettibridge](https://www.instagram.com/teamspaghettibridge/) | 4.944 | `ATTIVA` | 42 | 2026-10-15, 2026-10-09, 2026-10-02, 2026-09-30, 2026-09-25, 2026-09-21, 2026-09-16, 2026-09-14, 2026-09-07, 2026-08-19 |
 | [0821] | `polito-org-064` | `TEAM_STUDENTESCO` | Squadra Corse | [Sito](https://www.polito.it/personale/?p=002129) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0822] | `polito-org-065` | `ASSOCIAZIONE` | Starting Finance Club PoliTo | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0823] | `polito-org-066` | `TEAM_STUDENTESCO` | STUDIO IREOS | [Sito](https://www.polito.it/personale/?p=015704) | [@dist.polito.unito](https://www.instagram.com/dist.polito.unito/) | 2.524 | `ATTIVA` | 1 | 2026-11-25, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-20, 2026-11-18, 2026-11-18, 2026-11-16*, 2026-11-13 |
-| [0824] | `polito-org-067` | `TEAM_STUDENTESCO` | Team MeshLink | [Sito](https://www.polito.it/personale/?p=002528) | [@detpolito](https://www.instagram.com/detpolito/) | 1.242 | `ATTIVA` | 1 | 2026-11-26, 2026-11-17, 2026-11-04, 2026-09-29, 2026-09-26, 2026-09-25, 2026-09-17, 2026-09-08, 2026-08-01, 2026-07-14 |
+| [0823] | `polito-org-066` | `TEAM_STUDENTESCO` | STUDIO IREOS | [Sito](https://www.polito.it/personale/?p=015704) | - | - | `NON_TROVATA_SU_IG` | - | - |
+| [0824] | `polito-org-067` | `TEAM_STUDENTESCO` | Team MeshLink | [Sito](https://www.polito.it/personale/?p=002528) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0825] | `polito-org-068` | `TEAM_STUDENTESCO` | Team PoliTeK Music | [Sito](https://www.polito.it/personale/?p=012802) | [@politek_music](https://www.instagram.com/politek_music/) | 1.720 | `ATTIVA` | 9 | 2026-11-18, 2026-11-09, 2026-10-30, 2026-10-29, 2026-10-19, 2026-10-18, 2026-10-14, 2026-10-08, 2026-10-03, 2026-10-02 |
 | [0826] | `polito-org-069` | `TEAM_STUDENTESCO` | Team S 55 | [Sito](https://www.polito.it/personale/?p=011412) | [@teams55polito](https://www.instagram.com/teams55polito/) | 1.398 | `ATTIVA` | 52 | 2026-10-05, 2026-09-29, 2026-09-12, 2026-05-19, 2026-05-13, 2026-02-20, 2026-01-24, 2026-01-15, 2026-01-02, 2025-12-30 |
 | [0827] | `polito-org-070` | `TEAM_STUDENTESCO` | Team Spazio Scenico | [Sito](https://www.polito.it/personale/?p=011610) | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -1114,7 +1114,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0877] | `unisa-list-047` | `LISTA_RAPPRESENTANZA` | SINTESI | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0878] | `unisa-list-048` | `LISTA_RAPPRESENTANZA` | SOS - STUDENTI ODONTOIATRIA SALERNO | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0879] | `unisa-list-049` | `LISTA_RAPPRESENTANZA` | SPS - STUDENTI PROFESSIONI SANITARIE SALERNO | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0880] | `unisa-list-050` | `LISTA_RAPPRESENTANZA` | Studenti Farmacia | [Sito](http://www.farmaciafioresalerno.it/) | [@farmaciafioresalerno](https://www.instagram.com/farmaciafioresalerno/) | 1.277 | `ATTIVA` | 3 | 2026-11-24, 2026-11-14, 2026-11-09, 2026-11-01, 2026-10-31, 2026-10-23, 2026-10-19, 2026-10-02, 2026-09-28, 2026-09-21 |
+| [0880] | `unisa-list-050` | `LISTA_RAPPRESENTANZA` | Studenti Farmacia | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0881] | `unisa-list-051` | `LISTA_RAPPRESENTANZA` | Studenti Unisa | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0882] | `unisa-list-052` | `LISTA_RAPPRESENTANZA` | Studenti Unisa / Polo Scientifico | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0883] | `unisa-list-053` | `LISTA_RAPPRESENTANZA` | Studenti Unisa / Polo Umanistico | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -1154,7 +1154,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [0905] | `unimi-list-004` | `LISTA_RAPPRESENTANZA` | FGC - Fronte della Gioventù Comunista | [Sito](https://docs.google.com/forms/d/e/1FAIpQLScvMEzohVlCVvHNrrK1I84sTS1x59gdhOx3M-HmyYjslm-V4A/viewform) | [@fgc_nazionale](https://www.instagram.com/fgc_nazionale/) | 48.177 | `ATTIVA` | 1 | 2026-11-25, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-21, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-19 |
 | [0906] | `unimi-list-005` | `LISTA_RAPPRESENTANZA` | L'Apprendista | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0907] | `unimi-list-006` | `LISTA_RAPPRESENTANZA` | Lista Ideale | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [0908] | `unimi-list-007` | `LISTA_RAPPRESENTANZA` | Obiettivo Studenti - Lista Aperta | [Sito](https://linktr.ee/unimib_obiettivostudenti) | [@unimib_obiettivostudenti](https://www.instagram.com/unimib_obiettivostudenti/) | 5.230 | `ATTIVA` | 14 | 2026-11-13, 2026-11-11, 2026-11-08, 2026-10-29, 2026-10-28, 2026-10-27, 2026-10-20, 2026-10-03, 2026-09-01, 2026-06-02 |
+| [0908] | `unimi-list-007` | `LISTA_RAPPRESENTANZA` | Obiettivo Studenti - Lista Aperta | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0909] | `unimi-list-008` | `LISTA_RAPPRESENTANZA` | Studenti Indipendenti Statale - LINK | [Sito](https://docs.google.com/forms/d/e/1FAIpQLSdfpzC0N-Xmb1N-VZdZLxIByjZbvD9JC5IqXDLwqScpGaFY8Q/viewform) | [@studenti_indipendenti_statale](https://www.instagram.com/studenti_indipendenti_statale/) | 10.453 | `ATTIVA` | 0 | 2026-11-26, 2026-11-23, 2026-11-21, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-19 |
 | [0910] | `unimi-list-009` | `LISTA_RAPPRESENTANZA` | Studenti per il DIVAS | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [0911] | `unimi-list-010` | `LISTA_RAPPRESENTANZA` | Studenti per le Libertà - Siamo Futuro Libertà in Statale | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -1261,7 +1261,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [1000] | `unipa-list-033` | `LISTA_RAPPRESENTANZA` | Vivere Lettere | [Sito](https://linktr.ee/vivereelettere) | [@viverelettere](https://www.instagram.com/viverelettere/) | 6.100 | `ATTIVA` | 0 | 2026-11-27, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-20, 2026-11-19, 2026-11-18, 2026-11-10, 2026-11-09, 2026-11-07* |
 | [1001] | `unipa-list-034` | `LISTA_RAPPRESENTANZA` | Vivere Medicina | [Sito](http://www.viveremedicina.it/) | [@vivere_medicina](https://www.instagram.com/vivere_medicina/) | 9.056 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-26, 2026-11-24, 2026-11-23, 2026-11-21, 2026-11-19, 2026-11-12, 2026-11-11, 2026-11-11 |
 | [1002] | `unipa-list-035` | `LISTA_RAPPRESENTANZA` | Vivere Scienze della Formazione | [Sito](http://viverescienzedellaformazione.it/) | [@viverescienzedellaformazione](https://www.instagram.com/viverescienzedellaformazione/) | 6.497 | `ATTIVA` | 0 | 2026-11-26, 2026-11-26, 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-21, 2026-11-20, 2026-11-18, 2026-11-12, 2026-10-28 |
-| [1003] | `unipa-list-036` | `LISTA_RAPPRESENTANZA` | Vivere Scienze M.M.F.F.N.N. | [Sito](http://viverescienzedellaformazione.it/) | [@viverescienzedellaformazione](https://www.instagram.com/viverescienzedellaformazione/) | 6.497 | `ATTIVA` | 0 | 2026-11-26, 2026-11-26, 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-21, 2026-11-20, 2026-11-18, 2026-11-12, 2026-10-28 |
+| [1003] | `unipa-list-036` | `LISTA_RAPPRESENTANZA` | Vivere Scienze M.M.F.F.N.N. | [Sito](http://viverescienzedellaformazione.it/) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1004] | `unipa-list-037` | `LISTA_RAPPRESENTANZA` | Vivere Scienze Politiche | [Sito](https://ass.viverescienzepolitiche.it/) | [@viverescienzepolitiche](https://www.instagram.com/viverescienzepolitiche/) | 2.551 | `ATTIVA` | 0 | 2026-11-26, 2026-11-24, 2026-11-23, 2026-11-23, 2026-11-20, 2026-11-19, 2026-11-10, 2026-11-09, 2026-11-05, 2026-11-05 |
 | [1005] | `unipa-org-001` | `ASSOCIAZIONE` | A.D'Ottobre | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1006] | `unipa-org-002` | `ASSOCIAZIONE` | Agroimpronta | [Sito](https://linktr.ee/agroimpronta) | [@agroimpronta](https://www.instagram.com/agroimpronta/) | 415 | `POCO_ATTIVA` | 218 | 2026-04-22, 2026-04-11, 2025-12-25, 2025-06-04, 2025-05-23, 2025-05-21, 2025-05-17, 2025-05-12, 2025-05-07, 2025-04-26 |
@@ -1302,7 +1302,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | # | ID | Categoria | Nome | Sito Web | Instagram | Follower | Stato Attività | Giorni da Ultimo Post | Date Ultimi 10 Post (dal più recente al meno recente) |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- | ---: | :--- |
 | [1031] | `polimi-list-001` | `LISTA_RAPPRESENTANZA` | La Terna Sinistrorsa | [Sito](https://linktr.ee/la_terna_sinistrorsa) | [@la_terna_sinistrorsa](https://www.instagram.com/la_terna_sinistrorsa/) | 8.186 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-22, 2026-11-21, 2026-11-20, 2026-11-20, 2026-11-19 |
-| [1032] | `polimi-list-002` | `LISTA_RAPPRESENTANZA` | Lista Aperta per il Diritto allo Studio | - | [@lista_aperta_polimi](https://www.instagram.com/lista_aperta_polimi/) | 11 | `NESSUN_POST` | - | - |
+| [1032] | `polimi-list-002` | `LISTA_RAPPRESENTANZA` | Lista Aperta per il Diritto allo Studio | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1033] | `polimi-list-003` | `LISTA_RAPPRESENTANZA` | Studenti Indipendenti | [Sito](https://linktr.ee/studenti.indipendenti.polimi) | [@studenti.indipendenti.polimi](https://www.instagram.com/studenti.indipendenti.polimi/) | 9.332 | `ATTIVA` | 0 | 2026-11-27, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-20, 2026-11-20, 2026-11-19, 2026-11-19, 2026-11-18, 2026-11-16 |
 | [1034] | `polimi-list-004` | `LISTA_RAPPRESENTANZA` | Svoltastudenti | [Sito](http://svo.lt/a-join-us) | [@svoltastudenti](https://www.instagram.com/svoltastudenti/) | 15.660 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-20, 2026-11-19, 2026-11-18, 2026-11-17 |
 | [1035] | `polimi-org-001` | `ASSOCIAZIONE` | Alpine Polimi | [Sito](http://linktr.ee/alpinepolimi) | [@alpinepolimi](https://www.instagram.com/alpinepolimi/) | 2.831 | `ATTIVA` | 4 | 2026-11-22, 2026-11-19, 2026-11-09, 2026-11-05*, 2026-11-03, 2026-10-28, 2026-10-24, 2026-05-07, 2026-04-10, 2026-03-02 |
@@ -1310,7 +1310,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [1037] | `polimi-org-003` | `ASSOCIAZIONE` | Associazione degli Ingegneri Matematici (AIM) | [Sito](https://linktr.ee/AIM_mate) | [@aim.mate](https://www.instagram.com/aim.mate/) | 2.461 | `ATTIVA` | 11 | 2026-11-15, 2026-11-05, 2026-11-02, 2026-10-30, 2026-10-24, 2026-10-21, 2026-10-13, 2026-10-08, 2026-10-05, 2026-09-30 |
 | [1038] | `polimi-org-004` | `ASSOCIAZIONE` | Associazione Studenti Architettura Polimi (ASAP) | [Sito](https://substack.com/@asapolimi) | [@asap.polimi](https://www.instagram.com/asap.polimi/) | 2.031 | `ATTIVA` | 0 | 2026-11-26, 2026-11-23, 2026-11-21, 2026-11-13, 2026-11-12, 2026-11-11, 2026-11-09, 2026-11-06, 2026-11-05, 2026-11-04* |
 | [1039] | `polimi-org-005` | `ASSOCIAZIONE` | Automatition Engineering Association (AEA) | [Sito](https://linktr.ee/aeapolimi) | [@aeapolimi](https://www.instagram.com/aeapolimi/) | 2.094 | `ATTIVA` | 7 | 2026-11-19, 2026-09-22, 2026-09-16, 2026-05-14, 2026-05-01, 2026-04-24, 2026-04-21, 2026-04-13, 2026-04-02, 2026-04-02 |
-| [1040] | `polimi-org-006` | `ASSOCIAZIONE` | Biomedical Engineering Association (BEA) | - | [@bea.mura](https://www.instagram.com/bea.mura/) | 609 | `MODERATAMENTE_ATTIVA` | 100 | 2026-08-18, 2026-08-09, 2026-08-08, 2026-07-06, 2026-04-08, 2026-03-24, 2026-03-06, 2026-03-05, 2026-02-09, 2025-12-26 |
+| [1040] | `polimi-org-006` | `ASSOCIAZIONE` | Biomedical Engineering Association (BEA) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1041] | `polimi-org-007` | `ASSOCIAZIONE` | Board of European Students of Tecnology Milan (BEST) (BEST Milano) | [Sito](https://linktr.ee/BEST_Milan) | [@best.milan](https://www.instagram.com/best.milan/) | 2.662 | `ATTIVA` | 24 | 2026-11-03, 2026-10-28, 2026-10-01, 2026-03-23, 2026-02-13, 2025-12-10, 2025-11-26, 2025-11-14, 2025-10-24, 2025-09-21 |
 | [1042] | `polimi-org-008` | `ASSOCIAZIONE` | Cattolici Popolari | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1043] | `polimi-org-009` | `ASSOCIAZIONE` | CRES | [Sito](https://forms.gle/Eixy5FegYRMiqjXk9) | [@cres_polimi](https://www.instagram.com/cres_polimi/) | 682 | `ATTIVA` | 0 | 2026-11-27, 2026-11-06, 2026-10-09, 2026-10-06, 2026-09-17, 2026-09-14, 2026-08-07, 2026-07-25, 2026-07-03, 2026-06-30 |
@@ -1398,7 +1398,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [1113] | `unipi-list-032` | `LISTA_RAPPRESENTANZA` | Studenti di Lettere | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1114] | `unipi-list-033` | `LISTA_RAPPRESENTANZA` | Studenti per Caso | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1115] | `unipi-list-034` | `LISTA_RAPPRESENTANZA` | Studenti per... STOE | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [1116] | `unipi-list-035` | `LISTA_RAPPRESENTANZA` | Studenti per... Storia | [Sito](https://linktr.ee/museostorianaturale_calci) | [@museostorianaturale_calci](https://www.instagram.com/museostorianaturale_calci/) | 12.701 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-22, 2026-11-21, 2026-11-20, 2026-11-17 |
+| [1116] | `unipi-list-035` | `LISTA_RAPPRESENTANZA` | Studenti per... Storia | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1117] | `unipi-list-036` | `LISTA_RAPPRESENTANZA` | Tilacoidi Fotonici | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1118] | `unipi-list-037` | `LISTA_RAPPRESENTANZA` | Trasmissione di Idee | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1119] | `unipi-list-038` | `LISTA_RAPPRESENTANZA` | Universitari Liberi Unipi (UL Unipi) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -1424,17 +1424,17 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 
 | # | ID | Categoria | Nome | Sito Web | Instagram | Follower | Stato Attività | Giorni da Ultimo Post | Date Ultimi 10 Post (dal più recente al meno recente) |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- | ---: | :--- |
-| [1130] | `sapienza-list-001` | `LISTA_RAPPRESENTANZA` | AIM - Architettura In Mobilitazione | - | [@aim_esma](https://www.instagram.com/aim_esma/) | 1 | `NESSUN_POST` | - | - |
+| [1130] | `sapienza-list-001` | `LISTA_RAPPRESENTANZA` | AIM - Architettura In Mobilitazione | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1131] | `sapienza-list-002` | `LISTA_RAPPRESENTANZA` | Athena | - | [@progetto.athena](https://www.instagram.com/progetto.athena/) | 1.096 | `POCO_ATTIVA` | 236 | 2026-04-04, 2026-03-29, 2026-02-27, 2026-02-14, 2026-02-08, 2025-12-08, 2025-11-26, 2025-11-24, 2025-11-23, 2025-11-21 |
 | [1132] | `sapienza-list-003` | `LISTA_RAPPRESENTANZA` | Azione Universitaria (AU) | [Sito](https://programma.ausapienza.it/) | [@au_sapienza](https://www.instagram.com/au_sapienza/) | 4.801 | `ATTIVA` | 1 | 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-23, 2026-11-23, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-19 |
-| [1133] | `sapienza-list-004` | `LISTA_RAPPRESENTANZA` | Cambiare Rotta - Organizzazione Giovanile Comunista | [Sito](https://cambiare-rotta.org/2026/01/18/costruire-lorganizzazione-costruire-il-mondo-nuovo-campagna-nazionale-di-tesseramento-cambiare-rotta-2026/) | [@cambiarerotta_milano](https://www.instagram.com/cambiarerotta_milano/) | 8.112 | `ATTIVA` | 1 | 2026-11-25, 2026-11-24*, 2026-11-24, 2026-11-23, 2026-11-21, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-19, 2026-11-19 |
+| [1133] | `sapienza-list-004` | `LISTA_RAPPRESENTANZA` | Cambiare Rotta - Organizzazione Giovanile Comunista | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1134] | `sapienza-list-005` | `LISTA_RAPPRESENTANZA` | Collettivo Agave - Ingegneria Civile e Industriale | [Sito](https://www.embargoforpalestine.com/italia?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnH6tSWM6ZMbjDwaJjxzDC-QVif-Vl6CwubEqSigz4wrMXpBVgm_0AG0oNyPU_aem_zIg94BfEMkgTqM5GfjM5zw) | [@collettivo_ingegneria_agave](https://www.instagram.com/collettivo_ingegneria_agave/) | 1.347 | `ATTIVA` | 3 | 2026-11-24, 2026-11-22*, 2026-11-14, 2026-11-13, 2026-11-11, 2026-11-10, 2026-11-09, 2026-11-04, 2026-10-28, 2026-10-21 |
 | [1135] | `sapienza-list-006` | `LISTA_RAPPRESENTANZA` | Collettivo di Lettere - aula VI autogestita | [Sito](https://docs.google.com/forms/d/e/1FAIpQLSeE3qg-2zwRVPVTEQDAp_urFcaWEUhtlrI8Q8iOqPbIM1_Beg/viewform?fbclid=PAAaahKUMlqeJPE-BLNw6Zd--0HvGhBzlK7KDuBD_PzIE87gVyY2HVKcCKFCE) | [@collettivolettere_sapienza](https://www.instagram.com/collettivolettere_sapienza/) | 2.230 | `ATTIVA` | 0 | 2026-11-26, 2026-11-18, 2026-11-17, 2026-11-17, 2026-11-04*, 2026-10-29, 2026-10-19 |
 | [1136] | `sapienza-list-007` | `LISTA_RAPPRESENTANZA` | DI Help Desk | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1137] | `sapienza-list-008` | `LISTA_RAPPRESENTANZA` | FGC - Fronte della Gioventù Comunista | [Sito](https://docs.google.com/forms/d/e/1FAIpQLScvMEzohVlCVvHNrrK1I84sTS1x59gdhOx3M-HmyYjslm-V4A/viewform) | [@fgc_nazionale](https://www.instagram.com/fgc_nazionale/) | 48.177 | `ATTIVA` | 1 | 2026-11-25, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-21, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-19 |
 | [1138] | `sapienza-list-009` | `LISTA_RAPPRESENTANZA` | I3S Insieme | [Sito](https://www.i3s.it/) | [@i3s.insieme](https://www.instagram.com/i3s.insieme/) | 17 | `ATTIVA` | 4 | 2026-11-22 |
 | [1139] | `sapienza-list-010` | `LISTA_RAPPRESENTANZA` | Liberiamo Giurisprudenza | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [1140] | `sapienza-list-011` | `LISTA_RAPPRESENTANZA` | LIBERIAMO SAPIENZA | - | [@liberiamo_sapienza](https://www.instagram.com/liberiamo_sapienza/) | 0 | `NESSUN_POST` | - | - |
+| [1140] | `sapienza-list-011` | `LISTA_RAPPRESENTANZA` | LIBERIAMO SAPIENZA | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1141] | `sapienza-list-012` | `LISTA_RAPPRESENTANZA` | LIBERIAMO SCIPOL | [Sito](http://beacons.ai/matricole24) | [@scipol_susapienza](https://www.instagram.com/scipol_susapienza/) | 1.896 | `ATTIVA` | 8 | 2026-11-19, 2026-11-13, 2026-11-11, 2026-11-10*, 2026-11-10, 2026-11-10, 2026-11-10*, 2026-11-09, 2026-11-06, 2026-11-05 |
 | [1142] | `sapienza-list-013` | `LISTA_RAPPRESENTANZA` | Link - Prisma - Taboo : collettive indipendenti (Link Sapienza) | [Sito](https://sapienzastudenti.wordpress.com/) | [@linksapienza](https://www.instagram.com/linksapienza/) | 8.998 | `ATTIVA` | 1 | 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-24, 2026-11-24, 2026-11-24, 2026-11-23 |
 | [1143] | `sapienza-list-014` | `LISTA_RAPPRESENTANZA` | Obiettivo Studenti Sapienza | - | [@obiettivostudenti_sapienza](https://www.instagram.com/obiettivostudenti_sapienza/) | 1.148 | `ATTIVA` | 0 | 2026-11-27, 2026-11-14, 2026-11-14, 2026-11-14, 2026-11-14, 2026-11-13, 2026-11-13, 2026-11-13, 2026-11-11, 2026-11-10 |
@@ -1484,7 +1484,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [1175] | `unipv-list-002` | `LISTA_RAPPRESENTANZA` | Associazione Dottorandi Pavesi (ADP / ADI Pavia) | [Sito](http://www.dottorato.it) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1176] | `unipv-list-003` | `LISTA_RAPPRESENTANZA` | Ateneo Studenti Pavia | [Sito](https://linktr.ee/ateneostudentipv) | [@ateneostudenti.pavia](https://www.instagram.com/ateneostudenti.pavia/) | 2.293 | `POCO_ATTIVA` | 218 | 2026-04-22, 2026-03-13, 2026-03-06, 2026-02-06, 2026-02-04, 2025-10-29, 2025-10-23, 2025-08-30, 2025-05-02, 2025-04-20 |
 | [1177] | `unipv-list-004` | `LISTA_RAPPRESENTANZA` | Azione Universitaria Pavia | [Sito](http://azioneuniversitariapavia.site) | [@azioneuniversitariapavia](https://www.instagram.com/azioneuniversitariapavia/) | 3.528 | `MODERATAMENTE_ATTIVA` | 178 | 2026-06-02, 2026-05-08, 2026-04-29*, 2026-03-21, 2026-03-20*, 2026-03-17, 2026-03-17, 2026-03-16, 2026-03-10, 2025-05-12 |
-| [1178] | `unipv-list-005` | `LISTA_RAPPRESENTANZA` | Cambiare Rotta | [Sito](https://cambiare-rotta.org/2026/01/18/costruire-lorganizzazione-costruire-il-mondo-nuovo-campagna-nazionale-di-tesseramento-cambiare-rotta-2026/) | [@cambiarerotta_milano](https://www.instagram.com/cambiarerotta_milano/) | 8.112 | `ATTIVA` | 1 | 2026-11-25, 2026-11-24*, 2026-11-24, 2026-11-23, 2026-11-21, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-19, 2026-11-19 |
+| [1178] | `unipv-list-005` | `LISTA_RAPPRESENTANZA` | Cambiare Rotta | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1179] | `unipv-list-006` | `LISTA_RAPPRESENTANZA` | Coordinamento per il Diritto allo Studio - UDU Pavia | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1180] | `unipv-list-007` | `LISTA_RAPPRESENTANZA` | FGC - Fronte della Gioventù Comunista | [Sito](https://docs.google.com/forms/d/e/1FAIpQLScvMEzohVlCVvHNrrK1I84sTS1x59gdhOx3M-HmyYjslm-V4A/viewform?fbclid=PAAabi-3Z86pUedbD8rr0g3_xjLNRtOoHUEebSGWePwVQY0-LuEtjh0KvK8eE) | [@fgc_pavia](https://www.instagram.com/fgc_pavia/) | 646 | `ATTIVA` | 4 | 2026-11-22, 2026-11-20, 2026-11-18, 2026-11-15, 2026-11-02, 2026-10-30, 2026-10-30, 2026-10-28, 2026-10-20, 2026-10-16 |
 | [1181] | `unipv-list-008` | `LISTA_RAPPRESENTANZA` | Il Grillaio Parlante | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -1509,7 +1509,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [1200] | `unipv-org-013` | `ASSOCIAZIONE` | JECO Pavia | [Sito](https://linktr.ee/JECOPavia2026) | [@jecopavia](https://www.instagram.com/jecopavia/) | 1.458 | `ATTIVA` | 6 | 2026-11-20, 2026-11-18, 2026-10-27, 2026-10-25, 2026-10-24, 2026-10-23, 2026-10-22, 2026-10-21, 2026-10-19, 2026-10-18 |
 | [1201] | `unipv-org-014` | `ASSOCIAZIONE` | Philosophicum Ghislieri - Società Filosofica Ghisleriana | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1202] | `unipv-org-015` | `ASSOCIAZIONE` | ReThink UniPV | [Sito](https://luma.com/dz2ehmbt) | [@rethink_unipv](https://www.instagram.com/rethink_unipv/) | 147 | `ATTIVA` | 2 | 2026-11-25, 2026-11-23, 2026-11-20, 2026-11-18, 2026-11-14, 2026-11-12, 2026-11-09, 2026-10-31, 2026-10-30, 2026-10-29 |
-| [1203] | `unipv-org-016` | `ASSOCIAZIONE` | S.E.R. Pavia | - | [@aldo_pavia](https://www.instagram.com/aldo_pavia/) | 10.802 | `ATTIVA` | 4 | 2026-11-22, 2026-11-17, 2026-10-28, 2026-10-27, 2026-10-26, 2026-10-25, 2026-10-19, 2026-08-27, 2026-05-20, 2026-05-10 |
+| [1203] | `unipv-org-016` | `ASSOCIAZIONE` | S.E.R. Pavia | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1204] | `unipv-org-017` | `ASSOCIAZIONE` | S.I.S.M. - Sede Locale di Pavia (SISM Pavia) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1205] | `unipv-org-018` | `ASSOCIAZIONE` | Studenti di Musicologia e Beni Culturali | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1206] | `unipv-org-019` | `ASSOCIAZIONE` | Studenti Erasmus Pavia / Erasmus Student Network Pavia (STEP ESN Pavia) | [Sito](https://linktr.ee/STEP_ESN_Pavia) | [@step_esn_pavia](https://www.instagram.com/step_esn_pavia/) | 7.445 | `ATTIVA` | 1 | 2026-11-25, 2026-11-19, 2026-11-18*, 2026-11-16, 2026-11-11, 2026-11-10*, 2026-11-04, 2026-11-04, 2026-11-03, 2026-11-01 |
@@ -1527,8 +1527,8 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 
 | # | ID | Categoria | Nome | Sito Web | Instagram | Follower | Stato Attività | Giorni da Ultimo Post | Date Ultimi 10 Post (dal più recente al meno recente) |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- | ---: | :--- |
-| [1209] | `univr-list-001` | `LISTA_RAPPRESENTANZA` | ADI Verona - Associazione Dottorandi e Dottori di Ricerca in Italia | [Sito](http://lnk.bio/arenadiverona/) | [@arenadiverona](https://www.instagram.com/arenadiverona/) | 167.698 | `ATTIVA` | 0 | 2026-11-27, 2026-11-25, 2026-11-23, 2026-11-23, 2026-11-19, 2026-11-13, 2026-11-12, 2026-11-09, 2026-11-06*, 2026-11-05 |
-| [1210] | `univr-list-002` | `LISTA_RAPPRESENTANZA` | ASVer - Associazione degli Specializzandi di Verona | [Sito](https://www.hellasverona.it/news?cat=16) | [@hellasveronawomen](https://www.instagram.com/hellasveronawomen/) | 22.144 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-25, 2026-11-24, 2026-11-23, 2026-11-22, 2026-11-21, 2026-11-21, 2026-11-21 |
+| [1209] | `univr-list-001` | `LISTA_RAPPRESENTANZA` | ADI Verona - Associazione Dottorandi e Dottori di Ricerca in Italia | - | - | - | `NON_TROVATA_SU_IG` | - | - |
+| [1210] | `univr-list-002` | `LISTA_RAPPRESENTANZA` | ASVer - Associazione degli Specializzandi di Verona | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1211] | `univr-list-003` | `LISTA_RAPPRESENTANZA` | Azione Universitaria Verona (AU Verona) | [Sito](https://azioneuniversitariaverona.com/) | [@azioneuniversitariaverona](https://www.instagram.com/azioneuniversitariaverona/) | 2.791 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26*, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-23, 2026-11-22, 2026-11-21, 2026-11-21 |
 | [1212] | `univr-list-004` | `LISTA_RAPPRESENTANZA` | Civico22 | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1213] | `univr-list-005` | `LISTA_RAPPRESENTANZA` | Debug (Debug 6.0) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -1557,7 +1557,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [1236] | `univr-org-015` | `MEDIA_STUDENTESCO` | PASS - Il Giornale dell'Università di Verona | [Sito](http://passvr.it/) | [@passunivr](https://www.instagram.com/passunivr/) | 1.330 | `INATTIVA` | 1088 | 2023-12-04, 2023-11-29, 2023-11-27, 2023-11-24, 2023-11-21, 2023-11-18, 2023-11-13, 2023-11-12, 2023-11-10, 2023-11-04 |
 | [1237] | `univr-org-016` | `ASSOCIAZIONE` | S.I.S.M. Verona - Segretariato Italiano Studenti di Medicina (SISM Verona) | [Sito](http://www.verona.sism.org/) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1238] | `univr-org-017` | `ASSOCIAZIONE` | Studenti per l'Università | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [1239] | `univr-org-018` | `ASSOCIAZIONE` | SUV - Studenti Universitari Veronesi | - | [@suvverona](https://www.instagram.com/suvverona/) | 0 | `NESSUN_POST` | - | - |
+| [1239] | `univr-org-018` | `ASSOCIAZIONE` | SUV - Studenti Universitari Veronesi | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1240] | `univr-org-019` | `ASSOCIAZIONE` | Teatro a Rotelle | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1241] | `univr-org-020` | `ASSOCIAZIONE` | Univr Tournements | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 
@@ -1621,7 +1621,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [1276] | `unifi-list-003` | `LISTA_RAPPRESENTANZA` | Collettivo Ark-Indecoros3 - SdS | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1277] | `unifi-list-004` | `LISTA_RAPPRESENTANZA` | Collettivo Codice Rosso - SdS | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1278] | `unifi-list-005` | `LISTA_RAPPRESENTANZA` | Collettivo di Ingegneria - SdS | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [1279] | `unifi-list-006` | `LISTA_RAPPRESENTANZA` | Collettivo di Polo | [Sito](http://fondazionepin.it) | [@pinpoloprato](https://www.instagram.com/pinpoloprato/) | 3.020 | `ATTIVA` | 2 | 2026-11-24, 2026-11-19, 2026-11-19*, 2026-11-18, 2026-11-17, 2026-11-13, 2026-11-13, 2026-11-12, 2026-11-11, 2026-11-06 |
+| [1279] | `unifi-list-006` | `LISTA_RAPPRESENTANZA` | Collettivo di Polo | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1280] | `unifi-list-007` | `LISTA_RAPPRESENTANZA` | Collettivo di Scienze - SdS | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1281] | `unifi-list-008` | `LISTA_RAPPRESENTANZA` | Collettivo di Scienze - Sgabuzzini | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1282] | `unifi-list-009` | `LISTA_RAPPRESENTANZA` | Collettivo Lab15 - Studenti di Sinistra | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -1674,13 +1674,13 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [1317] | `uniba-list-013` | `LISTA_RAPPRESENTANZA` | PROGETTO TARANTO UNIVERSITARIA | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1318] | `uniba-list-014` | `LISTA_RAPPRESENTANZA` | STUDENTI INDIPENDENTI | [Sito](https://linktr.ee/studentiindipendentilingue) | [@studentiindipendentilingue](https://www.instagram.com/studentiindipendentilingue/) | 4.173 | `ATTIVA` | 7 | 2026-11-19*, 2026-11-12, 2026-11-11, 2026-11-05, 2026-11-03, 2026-10-26, 2026-10-12, 2026-10-07, 2026-10-04, 2026-09-30 |
 | [1319] | `uniba-list-015` | `LISTA_RAPPRESENTANZA` | STUDENTI INDIPENDENTI - UDU-LINK | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [1320] | `uniba-list-016` | `LISTA_RAPPRESENTANZA` | STUDENTI PER | [Sito](https://linktr.ee/studentipergiurisprudenza) | [@studentipergiurisprudenza](https://www.instagram.com/studentipergiurisprudenza/) | 5.266 | `ATTIVA` | 1 | 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-23, 2026-11-23* |
+| [1320] | `uniba-list-016` | `LISTA_RAPPRESENTANZA` | STUDENTI PER | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1321] | `uniba-list-017` | `LISTA_RAPPRESENTANZA` | STUDENTI PER GIURISPRUDENZA | [Sito](https://linktr.ee/studentipergiurisprudenza) | [@studentipergiurisprudenza](https://www.instagram.com/studentipergiurisprudenza/) | 5.266 | `ATTIVA` | 1 | 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-23, 2026-11-23* |
 | [1322] | `uniba-list-018` | `LISTA_RAPPRESENTANZA` | SU STUDENTI UNITI | - | [@su_studentiuniti](https://www.instagram.com/su_studentiuniti/) | 2.307 | `ATTIVA` | 0 | 2026-11-26, 2026-11-26, 2026-11-26, 2026-11-11, 2026-11-10, 2026-11-06, 2026-11-01, 2026-10-27, 2026-10-25, 2026-10-15 |
-| [1323] | `uniba-list-019` | `LISTA_RAPPRESENTANZA` | TARANTO UNITA | - | [@spotted_unitaranto](https://www.instagram.com/spotted_unitaranto/) | 173 | `NESSUN_POST` | - | - |
+| [1323] | `uniba-list-019` | `LISTA_RAPPRESENTANZA` | TARANTO UNITA | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1324] | `uniba-list-020` | `LISTA_RAPPRESENTANZA` | TARANTO UNITA - NOW | [Sito](https://linktr.ee/TarantoUnita_Economia) | [@tarantounita_now_economia](https://www.instagram.com/tarantounita_now_economia/) | 382 | `ATTIVA` | 1 | 2026-11-25, 2026-10-14, 2026-10-13, 2026-10-01, 2026-09-24, 2026-09-14, 2026-09-04, 2026-08-03, 2026-08-03, 2026-08-02 |
 | [1325] | `uniba-list-021` | `LISTA_RAPPRESENTANZA` | TUA UNIVERSITÀ | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [1326] | `uniba-list-022` | `LISTA_RAPPRESENTANZA` | UDU-LINK | - | [@udulinkmedicinapalestine](https://www.instagram.com/udulinkmedicinapalestine/) | 5 | `INATTIVA` | 470 | 2025-08-13, 2025-07-07, 2025-07-04, 2025-06-30, 2025-06-29, 2025-06-27, 2025-06-27, 2025-06-26, 2025-06-25, 2025-06-24 |
+| [1326] | `uniba-list-022` | `LISTA_RAPPRESENTANZA` | UDU-LINK | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1327] | `uniba-list-023` | `LISTA_RAPPRESENTANZA` | UNIDEA | [Sito](https://linktr.ee/unidea_medicina) | [@unidea_medicina](https://www.instagram.com/unidea_medicina/) | 7.529 | `ATTIVA` | 0 | 2026-11-26, 2026-11-26, 2026-11-26, 2026-11-24, 2026-11-23, 2026-11-20, 2026-11-19, 2026-11-19, 2026-11-16, 2026-11-13 |
 | [1328] | `uniba-list-024` | `LISTA_RAPPRESENTANZA` | UNITARAS - CMT | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1329] | `uniba-list-025` | `LISTA_RAPPRESENTANZA` | UNIVERSO STUDENTI DEMDI | - | - | - | `NON_TROVATA_SU_IG` | - | - |
@@ -1762,7 +1762,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [1381] | `unive-org-016` | `ASSOCIAZIONE` | MARKETERs Club | [Sito](https://marketersclub.it/) | [@mktrsclub](https://www.instagram.com/mktrsclub/) | 7.195 | `ATTIVA` | 0 | 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-24, 2026-11-24, 2026-11-23, 2026-11-20, 2026-11-20, 2026-11-19, 2026-11-12 |
 | [1382] | `unive-org-017` | `ASSOCIAZIONE` | Next Generation Ca' Foscari (NextGen CF) | [Sito](https://www.linkedin.com/company/next-generation-ca-foscari/) | [@nextgenerationcf](https://www.instagram.com/nextgenerationcf/) | 101 | `INATTIVA` | 1008 | 2024-02-22, 2024-02-08, 2024-01-31, 2024-01-22, 2024-01-15, 2024-01-10, 2023-12-20, 2023-12-13, 2023-12-05, 2023-12-03 |
 | [1383] | `unive-org-018` | `ASSOCIAZIONE` | Parole in Movimento | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [1384] | `unive-org-019` | `ASSOCIAZIONE` | Polis Venezia | [Sito](http://www.polisvenezia.com) | [@polisuniversity](https://www.instagram.com/polisuniversity/) | 11.235 | `ATTIVA` | 0 | 2026-11-26, 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-25, 2026-11-24, 2026-11-24*, 2026-11-23, 2026-11-23, 2026-11-21 |
+| [1384] | `unive-org-019` | `ASSOCIAZIONE` | Polis Venezia | [Sito](http://www.polisvenezia.com) | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1385] | `unive-org-020` | `MEDIA_STUDENTESCO` | Rivista Porto | [Sito](https://rivista-port.org/) | [@rivistaporto](https://www.instagram.com/rivistaporto/) | 93 | `MODERATAMENTE_ATTIVA` | 180 | 2026-05-30, 2026-05-28, 2026-05-11, 2026-02-07, 2026-01-26, 2025-11-01, 2025-09-24, 2025-09-16, 2025-04-24 |
 | [1386] | `unive-org-021` | `ASSOCIAZIONE` | Stem RPG | [Sito](https://linktr.ee/STEMRPG) | [@stem_rpg](https://www.instagram.com/stem_rpg/) | 454 | `ATTIVA` | 40 | 2026-10-17*, 2026-10-12*, 2026-10-03, 2026-09-14, 2026-09-02, 2026-08-02, 2026-07-04, 2026-06-27, 2026-06-01, 2026-05-25 |
 | [1387] | `unive-org-022` | `ASSOCIAZIONE` | Venice Diplomatic Society (VDS) | [Sito](http://venicediplomaticsociety.com) | [@venicediplomaticsociety](https://www.instagram.com/venicediplomaticsociety/) | 1.682 | `ATTIVA` | 1 | 2026-11-25, 2026-11-21, 2026-11-17, 2026-11-10*, 2026-11-10, 2026-11-06, 2026-10-30, 2026-10-21, 2026-10-13, 2026-10-09 |
@@ -1791,7 +1791,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | [1398] | `unimib-org-002` | `ASSOCIAZIONE` | B.Rain Bicocca Rainbow | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1399] | `unimib-org-003` | `ASSOCIAZIONE` | Bicocca Machine Learning Association (BMLA) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1400] | `unimib-org-004` | `ASSOCIAZIONE` | Comitato Internazionalista Bicocca | - | - | - | `NON_TROVATA_SU_IG` | - | - |
-| [1401] | `unimib-org-005` | `ASSOCIAZIONE` | English Club Bicocca | - | [@englishclubbicocca](https://www.instagram.com/englishclubbicocca/) | 1 | `NESSUN_POST` | - | - |
+| [1401] | `unimib-org-005` | `ASSOCIAZIONE` | English Club Bicocca | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1402] | `unimib-org-006` | `ASSOCIAZIONE` | Entrepreneurship Club Bicocca (E-Club Bicocca) | [Sito](https://eclub-bicocca.com/) | [@eclub_bicocca](https://www.instagram.com/eclub_bicocca/) | 207 | `ATTIVA` | 45 | 2026-10-12, 2026-05-05, 2026-05-05, 2026-05-03, 2026-05-02, 2026-04-30, 2026-04-28*, 2026-04-21, 2026-04-16, 2026-04-01 |
 | [1403] | `unimib-org-007` | `ASSOCIAZIONE` | Erasmus Student Network Milano-Bicocca (ESN Milano-Bicocca) | [Sito](https://milano-bicocca.esn.it/) | [@esnmilanobicocca](https://www.instagram.com/esnmilanobicocca/) | 4.829 | `ATTIVA` | 0 | 2026-11-27, 2026-11-25, 2026-11-22, 2026-11-08, 2026-11-04, 2026-10-29, 2026-10-28, 2026-10-27, 2026-10-12, 2026-10-07 |
 | [1404] | `unimib-org-008` | `ASSOCIAZIONE` | GBU - Gruppo Biblico Universitario | [Sito](https://gbu.it/) | [@gbumilano](https://www.instagram.com/gbumilano/) | 1.336 | `ATTIVA` | 6 | 2026-11-20, 2026-11-19, 2026-11-17, 2026-11-02, 2026-10-24, 2026-10-21, 2026-10-19, 2026-10-18, 2026-10-17, 2026-10-17 |
@@ -1847,7 +1847,7 @@ Per ogni profilo Instagram sono stati estratti fino a **15 post** dalla griglia 
 | # | ID | Categoria | Nome | Sito Web | Instagram | Follower | Stato Attività | Giorni da Ultimo Post | Date Ultimi 10 Post (dal più recente al meno recente) |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- | ---: | :--- |
 | [1432] | `uniroma2-list-001` | `LISTA_RAPPRESENTANZA` | Azione Universitaria (AU) | - | [@azioneuniversitariatorvergata](https://www.instagram.com/azioneuniversitariatorvergata/) | 24 | `INATTIVA` | 408 | 2025-10-14 |
-| [1433] | `uniroma2-list-002` | `LISTA_RAPPRESENTANZA` | Cambiare Rotta – Organizzazione Giovanile Comunista | [Sito](https://cambiare-rotta.org/2026/01/18/costruire-lorganizzazione-costruire-il-mondo-nuovo-campagna-nazionale-di-tesseramento-cambiare-rotta-2026/) | [@cambiarerotta_milano](https://www.instagram.com/cambiarerotta_milano/) | 8.112 | `ATTIVA` | 1 | 2026-11-25, 2026-11-24*, 2026-11-24, 2026-11-23, 2026-11-21, 2026-11-20, 2026-11-20, 2026-11-20, 2026-11-19, 2026-11-19 |
+| [1433] | `uniroma2-list-002` | `LISTA_RAPPRESENTANZA` | Cambiare Rotta – Organizzazione Giovanile Comunista | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1434] | `uniroma2-list-003` | `LISTA_RAPPRESENTANZA` | Insieme per Cambiare | - | - | - | `NON_TROVATA_SU_IG` | - | - |
 | [1435] | `uniroma2-list-004` | `LISTA_RAPPRESENTANZA` | Progetto Students – Yourfuture (Students Tor Vergata) | [Sito](https://linktr.ee/studentstorvergata) | [@students_economia_torvergata](https://www.instagram.com/students_economia_torvergata/) | 667 | `ATTIVA` | 8 | 2026-11-18*, 2026-11-16*, 2026-11-11, 2026-11-10, 2026-11-03, 2026-11-02, 2026-11-02, 2026-10-27, 2026-10-27, 2026-10-25 |
 | [1436] | `uniroma2-list-005` | `LISTA_RAPPRESENTANZA` | Vento di cambiamento Fenix - Atlante (VDC Fenix) | - | - | - | `NON_TROVATA_SU_IG` | - | - |
