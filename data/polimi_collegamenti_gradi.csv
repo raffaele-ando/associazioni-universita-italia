@@ -1,0 +1,1206 @@
+﻿source_org_id,source_handle,source_name,target_org_id,target_handle,target_name,is_mutual,connection_type
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-unrec-010,asm.polimi,ASM - PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-unrec-019,bitpolimi,BitPolimi,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-024,enactuspolimi,Enactus Polimi,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-011,polimidatascientists,Polimi Data Scientists,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-045,polimisailingteam,Polimi Sailing Team,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-hub-002,studenti.polimi,Studenti POLIMI,1,RECIPROCO_1_GRADO
+polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-unrec-023,aesport.polimi,AESport,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-unrec-023,aesport.polimi,AESport,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),1,RECIPROCO_1_GRADO
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),polimi-unrec-011,woshou.polimi,Polimi Chinese Association,1,RECIPROCO_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-off-019,polifoniapolimi,Polifonia,1,RECIPROCO_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,1,RECIPROCO_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-off-026,resilient_gap,Resilient - GAP,1,RECIPROCO_1_GRADO
+polimi-off-036,analogpolimi,Analogpolimi,polimi-off-020,poli.movies,PoliMovies,1,RECIPROCO_1_GRADO
+polimi-unrec-024,apollo.polimi,#polimiprojects,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,1,RECIPROCO_1_GRADO
+polimi-unrec-024,apollo.polimi,#polimiprojects,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,1,RECIPROCO_1_GRADO
+polimi-unrec-024,apollo.polimi,#polimiprojects,polimi-off-035,svoltastudenti,Svoltastudenti,1,RECIPROCO_1_GRADO
+polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,1,RECIPROCO_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),1,RECIPROCO_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-019,polifoniapolimi,Polifonia,1,RECIPROCO_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-027,sitpolimi,SITPolimi,1,RECIPROCO_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,1,RECIPROCO_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,1,RECIPROCO_1_GRADO
+polimi-unrec-003,astrapolimi_,Astra PoliMi,polimi-unrec-004,polimivolley,PoliMi Volley Club,1,RECIPROCO_1_GRADO
+polimi-unrec-032,astrateampolimi,ASTRA Team,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-unrec-010,asm.polimi,ASM - PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-unrec-040,embspolimi,EMBS Polimi,1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-046,polimi_fesbike,Polimi FES Bike Team,1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-011,polimidatascientists,Polimi Data Scientists,1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-unrec-011,woshou.polimi,Polimi Chinese Association,1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-unrec-010,asm.polimi,ASM - PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-016,cres_polimi,CRES,1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-off-024,enactuspolimi,Enactus Polimi,1,RECIPROCO_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,1,RECIPROCO_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,1,RECIPROCO_1_GRADO
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,1,RECIPROCO_1_GRADO
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),1,RECIPROCO_1_GRADO
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,polimi-off-019,polifoniapolimi,Polifonia,1,RECIPROCO_1_GRADO
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),1,RECIPROCO_1_GRADO
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,polimi-off-046,polimi_fesbike,Polimi FES Bike Team,1,RECIPROCO_1_GRADO
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,1,RECIPROCO_1_GRADO
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,1,RECIPROCO_1_GRADO
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,1,RECIPROCO_1_GRADO
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),1,RECIPROCO_1_GRADO
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),1,RECIPROCO_1_GRADO
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,1,RECIPROCO_1_GRADO
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,1,RECIPROCO_1_GRADO
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,1,RECIPROCO_1_GRADO
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,1,RECIPROCO_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-unrec-061,cres_piacenza,CRES,1,RECIPROCO_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-off-016,cres_polimi,CRES,1,RECIPROCO_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,1,RECIPROCO_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,1,RECIPROCO_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,1,RECIPROCO_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-off-019,polifoniapolimi,Polifonia,1,RECIPROCO_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-unrec-061,cres_piacenza,CRES,polimi-unrec-060,cres_cremona,CRES,1,RECIPROCO_1_GRADO
+polimi-unrec-061,cres_piacenza,CRES,polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,1,RECIPROCO_1_GRADO
+polimi-unrec-061,cres_piacenza,CRES,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-unrec-061,cres_piacenza,CRES,polimi-off-035,svoltastudenti,Svoltastudenti,1,RECIPROCO_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-unrec-060,cres_cremona,CRES,1,RECIPROCO_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,1,RECIPROCO_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-off-011,polimidatascientists,Polimi Data Scientists,1,RECIPROCO_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-off-035,svoltastudenti,Svoltastudenti,1,RECIPROCO_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),1,RECIPROCO_1_GRADO
+polimi-off-006,deltapolimi,DeLTA - Decentralized Leadership and Technologies Association,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-043,dynamisprc,DynamiΣ PRC,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-043,dynamisprc,DynamiΣ PRC,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),1,RECIPROCO_1_GRADO
+polimi-off-043,dynamisprc,DynamiΣ PRC,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,1,RECIPROCO_1_GRADO
+polimi-off-043,dynamisprc,DynamiΣ PRC,polimi-off-045,polimisailingteam,Polimi Sailing Team,1,RECIPROCO_1_GRADO
+polimi-off-043,dynamisprc,DynamiΣ PRC,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-024,enactuspolimi,Enactus Polimi,1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-011,polimidatascientists,Polimi Data Scientists,1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-027,sitpolimi,SITPolimi,1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,1,RECIPROCO_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,1,RECIPROCO_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-unrec-011,woshou.polimi,Polimi Chinese Association,1,RECIPROCO_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),1,RECIPROCO_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-011,polimidatascientists,Polimi Data Scientists,1,RECIPROCO_1_GRADO
+polimi-unrec-040,embspolimi,EMBS Polimi,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-unrec-019,bitpolimi,BitPolimi,1,RECIPROCO_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,1,RECIPROCO_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),1,RECIPROCO_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-020,poli.movies,PoliMovies,1,RECIPROCO_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-027,sitpolimi,SITPolimi,1,RECIPROCO_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,1,RECIPROCO_1_GRADO
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),polimi-hub-002,studenti.polimi,Studenti POLIMI,1,RECIPROCO_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-off-024,enactuspolimi,Enactus Polimi,1,RECIPROCO_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,1,RECIPROCO_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-off-011,polimidatascientists,Polimi Data Scientists,1,RECIPROCO_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-043,dynamisprc,DynamiΣ PRC,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-020,poli.movies,PoliMovies,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-046,polimi_fesbike,Polimi FES Bike Team,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-045,polimisailingteam,Polimi Sailing Team,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-048,team_green_mecc,Green Mecc,1,RECIPROCO_1_GRADO
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,1,RECIPROCO_1_GRADO
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,polimi-off-045,polimisailingteam,Polimi Sailing Team,1,RECIPROCO_1_GRADO
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,polimi-off-016,cres_polimi,CRES,1,RECIPROCO_1_GRADO
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,1,RECIPROCO_1_GRADO
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,1,RECIPROCO_1_GRADO
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,polimi-off-035,svoltastudenti,Svoltastudenti,1,RECIPROCO_1_GRADO
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,polimi-unrec-010,asm.polimi,ASM - PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,1,RECIPROCO_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-unrec-019,bitpolimi,BitPolimi,1,RECIPROCO_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,1,RECIPROCO_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),1,RECIPROCO_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,polimi-unrec-024,apollo.polimi,#polimiprojects,1,RECIPROCO_1_GRADO
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,polimi-unrec-044,lanterna.polimi,Lanterna 🏮,1,RECIPROCO_1_GRADO
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,polimi-off-041,polimisocialgames,PoliMi Social Games,1,RECIPROCO_1_GRADO
+polimi-unrec-044,lanterna.polimi,Lanterna 🏮,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,1,RECIPROCO_1_GRADO
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,1,RECIPROCO_1_GRADO
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,1,RECIPROCO_1_GRADO
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,1,RECIPROCO_1_GRADO
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,polimi-unrec-060,cres_cremona,CRES,1,RECIPROCO_1_GRADO
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),1,RECIPROCO_1_GRADO
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,polimi-off-035,svoltastudenti,Svoltastudenti,1,RECIPROCO_1_GRADO
+polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,1,RECIPROCO_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),1,RECIPROCO_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-unrec-010,asm.polimi,ASM - PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-011,polimidatascientists,Polimi Data Scientists,1,RECIPROCO_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-off-018,passionlab.polimi,Passion Lab,polimi-off-035,svoltastudenti,Svoltastudenti,1,RECIPROCO_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-043,dynamisprc,DynamiΣ PRC,1,RECIPROCO_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-024,enactuspolimi,Enactus Polimi,1,RECIPROCO_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,1,RECIPROCO_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-hub-003,matricole.polimi,Matricole del PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-046,polimi_fesbike,Polimi FES Bike Team,1,RECIPROCO_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-045,polimisailingteam,Polimi Sailing Team,1,RECIPROCO_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-048,team_green_mecc,Green Mecc,1,RECIPROCO_1_GRADO
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,polimi-unrec-061,cres_piacenza,CRES,1,RECIPROCO_1_GRADO
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,1,RECIPROCO_1_GRADO
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,1,RECIPROCO_1_GRADO
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-020,poli.movies,PoliMovies,1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-019,polifoniapolimi,Polifonia,1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-026,resilient_gap,Resilient - GAP,1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,1,RECIPROCO_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,1,RECIPROCO_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-036,analogpolimi,Analogpolimi,1,RECIPROCO_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-024,enactuspolimi,Enactus Polimi,1,RECIPROCO_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-019,polifoniapolimi,Polifonia,1,RECIPROCO_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-041,polimisocialgames,PoliMi Social Games,1,RECIPROCO_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-026,resilient_gap,Resilient - GAP,1,RECIPROCO_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,1,RECIPROCO_1_GRADO
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,polimi-unrec-024,apollo.polimi,#polimiprojects,1,RECIPROCO_1_GRADO
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,polimi-unrec-060,cres_cremona,CRES,1,RECIPROCO_1_GRADO
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,polimi-off-035,svoltastudenti,Svoltastudenti,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-unrec-023,aesport.polimi,AESport,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-unrec-019,bitpolimi,BitPolimi,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-019,polifoniapolimi,Polifonia,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-041,polimisocialgames,PoliMi Social Games,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-027,sitpolimi,SITPolimi,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,1,RECIPROCO_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,1,RECIPROCO_1_GRADO
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,polimi-unrec-060,cres_cremona,CRES,1,RECIPROCO_1_GRADO
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,polimi-off-019,polifoniapolimi,Polifonia,1,RECIPROCO_1_GRADO
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-030,alpinepolimi,Alpine Polimi,1,RECIPROCO_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-unrec-010,asm.polimi,ASM - PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-unrec-060,cres_cremona,CRES,1,RECIPROCO_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-020,poli.movies,PoliMovies,1,RECIPROCO_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,1,RECIPROCO_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,polimi-unrec-004,polimivolley,PoliMi Volley Club,1,RECIPROCO_1_GRADO
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,1,RECIPROCO_1_GRADO
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,1,RECIPROCO_1_GRADO
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,1,RECIPROCO_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),1,RECIPROCO_1_GRADO
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-unrec-023,aesport.polimi,AESport,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-030,alpinepolimi,Alpine Polimi,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-unrec-019,bitpolimi,BitPolimi,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-unrec-060,cres_cremona,CRES,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-unrec-061,cres_piacenza,CRES,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-016,cres_polimi,CRES,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-006,deltapolimi,DeLTA - Decentralized Leadership and Technologies Association,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-024,enactuspolimi,Enactus Polimi,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-020,poli.movies,PoliMovies,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-011,polimidatascientists,Polimi Data Scientists,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-041,polimisocialgames,PoliMi Social Games,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-026,resilient_gap,Resilient - GAP,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-031,scacchipolimi,Scacchi Polimi,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),1,RECIPROCO_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,1,RECIPROCO_1_GRADO
+polimi-off-011,polimidatascientists,Polimi Data Scientists,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-off-011,polimidatascientists,Polimi Data Scientists,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-off-011,polimidatascientists,Polimi Data Scientists,polimi-off-016,cres_polimi,CRES,1,RECIPROCO_1_GRADO
+polimi-off-011,polimidatascientists,Polimi Data Scientists,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-off-011,polimidatascientists,Polimi Data Scientists,polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,1,RECIPROCO_1_GRADO
+polimi-off-011,polimidatascientists,Polimi Data Scientists,polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,1,RECIPROCO_1_GRADO
+polimi-off-011,polimidatascientists,Polimi Data Scientists,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),1,RECIPROCO_1_GRADO
+polimi-off-011,polimidatascientists,Polimi Data Scientists,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-011,polimidatascientists,Polimi Data Scientists,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-011,polimidatascientists,Polimi Data Scientists,polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-030,alpinepolimi,Alpine Polimi,1,RECIPROCO_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-043,dynamisprc,DynamiΣ PRC,1,RECIPROCO_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-046,polimi_fesbike,Polimi FES Bike Team,1,RECIPROCO_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-048,team_green_mecc,Green Mecc,1,RECIPROCO_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-off-043,dynamisprc,DynamiΣ PRC,1,RECIPROCO_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),1,RECIPROCO_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-041,polimisocialgames,PoliMi Social Games,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,1,RECIPROCO_1_GRADO
+polimi-off-041,polimisocialgames,PoliMi Social Games,polimi-off-020,poli.movies,PoliMovies,1,RECIPROCO_1_GRADO
+polimi-off-041,polimisocialgames,PoliMi Social Games,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-041,polimisocialgames,PoliMi Social Games,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-041,polimisocialgames,PoliMi Social Games,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,polimi-hub-005,polimi.agora,PoliMi Agorà,1,RECIPROCO_1_GRADO
+polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-unrec-004,polimivolley,PoliMi Volley Club,polimi-unrec-003,astrapolimi_,Astra PoliMi,1,RECIPROCO_1_GRADO
+polimi-unrec-004,polimivolley,PoliMi Volley Club,polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,1,RECIPROCO_1_GRADO
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),1,RECIPROCO_1_GRADO
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-hub-003,matricole.polimi,Matricole del PoliMi,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-020,poli.movies,PoliMovies,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-019,polifoniapolimi,Polifonia,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-002,polinetwork_international,PoliNetwork International,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-026,resilient_gap,Resilient - GAP,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-027,sitpolimi,SITPolimi,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-hub-002,studenti.polimi,Studenti POLIMI,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),1,RECIPROCO_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-058,uffici.polimi,@uffici.polimi,1,RECIPROCO_1_GRADO
+polimi-unrec-002,polinetwork_international,PoliNetwork International,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-020,poli.movies,PoliMovies,1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-027,sitpolimi,SITPolimi,1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,1,RECIPROCO_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-unrec-010,asm.polimi,ASM - PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-unrec-019,bitpolimi,BitPolimi,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-019,polifoniapolimi,Polifonia,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-hub-005,polimi.agora,PoliMi Agorà,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-011,polimidatascientists,Polimi Data Scientists,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-unrec-010,asm.polimi,ASM - PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-019,polifoniapolimi,Polifonia,1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-041,polimisocialgames,PoliMi Social Games,1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-026,resilient_gap,Resilient - GAP,1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,1,RECIPROCO_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-off-030,alpinepolimi,Alpine Polimi,1,RECIPROCO_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-off-020,poli.movies,PoliMovies,1,RECIPROCO_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-off-031,scacchipolimi,Scacchi Polimi,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),1,RECIPROCO_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),1,RECIPROCO_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,1,RECIPROCO_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,1,RECIPROCO_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,1,RECIPROCO_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-011,polimidatascientists,Polimi Data Scientists,1,RECIPROCO_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-045,polimisailingteam,Polimi Sailing Team,1,RECIPROCO_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-unrec-010,asm.polimi,ASM - PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-024,enactuspolimi,Enactus Polimi,1,RECIPROCO_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-unrec-032,astrateampolimi,ASTRA Team,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-043,dynamisprc,DynamiΣ PRC,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-hub-003,matricole.polimi,Matricole del PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-050,polispacepolimi,[R]overTech,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-hub-002,studenti.polimi,Studenti POLIMI,1,RECIPROCO_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-048,team_green_mecc,Green Mecc,1,RECIPROCO_1_GRADO
+polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,1,RECIPROCO_1_GRADO
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,1,RECIPROCO_1_GRADO
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),1,RECIPROCO_1_GRADO
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,1,RECIPROCO_1_GRADO
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,1,RECIPROCO_1_GRADO
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,1,RECIPROCO_1_GRADO
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,1,RECIPROCO_1_GRADO
+polimi-hub-002,studenti.polimi,Studenti POLIMI,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),1,RECIPROCO_1_GRADO
+polimi-hub-002,studenti.polimi,Studenti POLIMI,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),1,RECIPROCO_1_GRADO
+polimi-hub-002,studenti.polimi,Studenti POLIMI,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-hub-002,studenti.polimi,Studenti POLIMI,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-035,svoltastudenti,Svoltastudenti,polimi-unrec-024,apollo.polimi,#polimiprojects,1,RECIPROCO_1_GRADO
+polimi-off-035,svoltastudenti,Svoltastudenti,polimi-unrec-061,cres_piacenza,CRES,1,RECIPROCO_1_GRADO
+polimi-off-035,svoltastudenti,Svoltastudenti,polimi-off-016,cres_polimi,CRES,1,RECIPROCO_1_GRADO
+polimi-off-035,svoltastudenti,Svoltastudenti,polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,1,RECIPROCO_1_GRADO
+polimi-off-035,svoltastudenti,Svoltastudenti,polimi-hub-003,matricole.polimi,Matricole del PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-035,svoltastudenti,Svoltastudenti,polimi-off-018,passionlab.polimi,Passion Lab,1,RECIPROCO_1_GRADO
+polimi-off-035,svoltastudenti,Svoltastudenti,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,1,RECIPROCO_1_GRADO
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,polimi-off-024,enactuspolimi,Enactus Polimi,1,RECIPROCO_1_GRADO
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),1,RECIPROCO_1_GRADO
+polimi-off-048,team_green_mecc,Green Mecc,polimi-off-008,flymi_polimi,Fly-Mi,1,RECIPROCO_1_GRADO
+polimi-off-048,team_green_mecc,Green Mecc,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),1,RECIPROCO_1_GRADO
+polimi-off-048,team_green_mecc,Green Mecc,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,1,RECIPROCO_1_GRADO
+polimi-off-048,team_green_mecc,Green Mecc,polimi-off-014,skyward_er,Skyward experimental Rocketry,1,RECIPROCO_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-unrec-010,asm.polimi,ASM - PoliMi,1,RECIPROCO_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-off-020,poli.movies,PoliMovies,1,RECIPROCO_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-016,cres_polimi,CRES,1,RECIPROCO_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,1,RECIPROCO_1_GRADO
+polimi-unrec-058,uffici.polimi,@uffici.polimi,polimi-unrec-001,polinetwork_,PoliNetwork,1,RECIPROCO_1_GRADO
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,1,RECIPROCO_1_GRADO
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,1,RECIPROCO_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,1,RECIPROCO_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-off-040,poli.her.o,PoliHERo,1,RECIPROCO_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),1,RECIPROCO_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),1,RECIPROCO_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-unrec-010,asm.polimi,ASM - PoliMi,1,RECIPROCO_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),1,RECIPROCO_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),1,RECIPROCO_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,1,RECIPROCO_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-025,poliedro.polimi,Poliedro,1,RECIPROCO_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,1,RECIPROCO_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-021,poliradio,Poli.Radio,1,RECIPROCO_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-027,sitpolimi,SITPolimi,1,RECIPROCO_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-043,dynamisprc,DynamiΣ PRC,0,UNIDIREZIONALE_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-019,polifoniapolimi,Polifonia,0,UNIDIREZIONALE_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,0,UNIDIREZIONALE_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,0,UNIDIREZIONALE_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,0,UNIDIREZIONALE_1_GRADO
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),polimi-unrec-011,woshou.polimi,Polimi Chinese Association,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-069,aerospazzini,aerospazzini®,polimi-unrec-010,asm.polimi,ASM - PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-069,aerospazzini,aerospazzini®,polimi-off-025,poliedro.polimi,Poliedro,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-069,aerospazzini,aerospazzini®,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-069,aerospazzini,aerospazzini®,polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-069,aerospazzini,aerospazzini®,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,polimi-off-008,flymi_polimi,Fly-Mi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-023,aesport.polimi,AESport,polimi-off-040,poli.her.o,PoliHERo,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-023,aesport.polimi,AESport,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-023,aesport.polimi,AESport,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-023,aesport.polimi,AESport,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-023,aesport.polimi,AESport,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-023,aesport.polimi,AESport,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),polimi-unrec-010,asm.polimi,ASM - PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),polimi-hub-005,polimi.agora,PoliMi Agorà,0,UNIDIREZIONALE_1_GRADO
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),polimi-off-031,scacchipolimi,Scacchi Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-off-045,polimisailingteam,Polimi Sailing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-030,alpinepolimi,Alpine Polimi,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-036,analogpolimi,Analogpolimi,polimi-off-025,poliedro.polimi,Poliedro,0,UNIDIREZIONALE_1_GRADO
+polimi-off-036,analogpolimi,Analogpolimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-036,analogpolimi,Analogpolimi,polimi-hub-005,polimi.agora,PoliMi Agorà,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-024,apollo.polimi,#polimiprojects,polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-024,apollo.polimi,#polimiprojects,polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-024,apollo.polimi,#polimiprojects,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-024,apollo.polimi,#polimiprojects,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-024,apollo.polimi,#polimiprojects,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-043,dynamisprc,DynamiΣ PRC,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-unrec-001,polinetwork_,PoliNetwork,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-026,resilient_gap,Resilient - GAP,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-031,scacchipolimi,Scacchi Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-010,asm.polimi,ASM - PoliMi,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-003,astrapolimi_,Astra PoliMi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-003,astrapolimi_,Astra PoliMi,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-032,astrateampolimi,ASTRA Team,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-032,astrateampolimi,ASTRA Team,polimi-off-027,sitpolimi,SITPolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-032,astrateampolimi,ASTRA Team,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-040,poli.her.o,PoliHERo,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-045,polimisailingteam,Polimi Sailing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-031,scacchipolimi,Scacchi Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-hub-003,matricole.polimi,Matricole del PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-019,bitpolimi,BitPolimi,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,polimi-unrec-060,cres_cremona,CRES,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,polimi-off-016,cres_polimi,CRES,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-060,cres_cremona,CRES,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-061,cres_piacenza,CRES,polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-061,cres_piacenza,CRES,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-unrec-061,cres_piacenza,CRES,0,UNIDIREZIONALE_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-off-043,dynamisprc,DynamiΣ PRC,0,UNIDIREZIONALE_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-unrec-001,polinetwork_,PoliNetwork,0,UNIDIREZIONALE_1_GRADO
+polimi-off-016,cres_polimi,CRES,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-034,cse_polimi,CSE Polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-006,deltapolimi,DeLTA - Decentralized Leadership and Technologies Association,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-043,dynamisprc,DynamiΣ PRC,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-043,dynamisprc,DynamiΣ PRC,polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-off-043,dynamisprc,DynamiΣ PRC,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-025,poliedro.polimi,Poliedro,0,UNIDIREZIONALE_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-unrec-010,asm.polimi,ASM - PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-040,poli.her.o,PoliHERo,0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-019,polifoniapolimi,Polifonia,0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-unrec-034,cse_polimi,CSE Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-040,embspolimi,EMBS Polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-008,flymi_polimi,Fly-Mi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-025,poliedro.polimi,Poliedro,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-unrec-001,polinetwork_,PoliNetwork,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-026,resilient_gap,Resilient - GAP,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-024,enactuspolimi,Enactus Polimi,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,0,UNIDIREZIONALE_1_GRADO
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-unrec-001,polinetwork_,PoliNetwork,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-008,flymi_polimi,Fly-Mi,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,polimi-off-043,dynamisprc,DynamiΣ PRC,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,polimi-off-027,sitpolimi,SITPolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-042,infopolimi,Info sul PoliMi - Politecnico di Milano,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,polimi-hub-003,matricole.polimi,Matricole del PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-043,ipteam_polimi,IPT - Politecnico di Milano,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-024,enactuspolimi,Enactus Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-040,poli.her.o,PoliHERo,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,polimi-unrec-048,mindthegap.polimi,GeopoliticalAssociationPolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,polimi-off-025,poliedro.polimi,Poliedro,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,polimi-off-025,poliedro.polimi,Poliedro,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,polimi-off-050,polispacepolimi,[R]overTech,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-off-050,polispacepolimi,[R]overTech,0,UNIDIREZIONALE_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),polimi-unrec-011,woshou.polimi,Polimi Chinese Association,0,UNIDIREZIONALE_1_GRADO
+polimi-off-018,passionlab.polimi,Passion Lab,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-018,passionlab.polimi,Passion Lab,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-018,passionlab.polimi,Passion Lab,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-018,passionlab.polimi,Passion Lab,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-018,passionlab.polimi,Passion Lab,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-018,passionlab.polimi,Passion Lab,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-030,alpinepolimi,Alpine Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),0,UNIDIREZIONALE_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-050,polispacepolimi,[R]overTech,0,UNIDIREZIONALE_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-unrec-010,asm.polimi,ASM - PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-024,enactuspolimi,Enactus Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-040,poli.her.o,PoliHERo,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-unrec-010,asm.polimi,ASM - PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-025,poliedro.polimi,Poliedro,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-045,polimisailingteam,Polimi Sailing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-050,polispacepolimi,[R]overTech,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-031,scacchipolimi,Scacchi Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-027,sitpolimi,SITPolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-020,poli.movies,PoliMovies,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,0,UNIDIREZIONALE_1_GRADO
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,polimi-unrec-039,rappresentanti.sport,Rappresentanti dello Sport - Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,polimi-off-048,team_green_mecc,Green Mecc,0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-unrec-010,asm.polimi,ASM - PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-026,resilient_gap,Resilient - GAP,0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-025,poliedro.polimi,Poliedro,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-unrec-069,aerospazzini,aerospazzini®,0,UNIDIREZIONALE_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),0,UNIDIREZIONALE_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-019,polifoniapolimi,Polifonia,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,polimi-unrec-003,astrapolimi_,Astra PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,polimi-unrec-001,polinetwork_,PoliNetwork,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-024,apollo.polimi,#polimiprojects,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-010,asm.polimi,ASM - PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-003,astrapolimi_,Astra PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-061,cres_piacenza,CRES,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-016,cres_polimi,CRES,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-042,infopolimi,Info sul PoliMi - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-043,ipteam_polimi,IPT - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-hub-003,matricole.polimi,Matricole del PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-020,poli.movies,PoliMovies,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-hub-007,polimi.life,Poli Life&Parties,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-030,polimi.runners,Polimi Runners,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-029,polimi_iran,Poliran,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-041,polimisocialgames,PoliMi Social Games,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-off-031,scacchipolimi,Scacchi Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-005,polimi.agora,PoliMi Agorà,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-030,polimi.runners,Polimi Runners,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,polimi-off-043,dynamisprc,DynamiΣ PRC,0,UNIDIREZIONALE_1_GRADO
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,polimi-off-048,team_green_mecc,Green Mecc,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-049,polimi_memes_cremona,Polimi Memes Cremona,polimi-unrec-069,aerospazzini,aerospazzini®,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-049,polimi_memes_cremona,Polimi Memes Cremona,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-unrec-010,asm.polimi,ASM - PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-hub-003,matricole.polimi,Matricole del PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-019,polifoniapolimi,Polifonia,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-045,polimisailingteam,Polimi Sailing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-unrec-001,polinetwork_,PoliNetwork,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-027,sitpolimi,SITPolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-011,polimidatascientists,Polimi Data Scientists,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,0,UNIDIREZIONALE_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),0,UNIDIREZIONALE_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-025,poliedro.polimi,Poliedro,0,UNIDIREZIONALE_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-045,polimisailingteam,Polimi Sailing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-050,polispacepolimi,[R]overTech,0,UNIDIREZIONALE_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-unrec-055,spotted_polimi2,Spotted_polimi - Le spottate,0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-045,polimisailingteam,Polimi Sailing Team,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-041,polimisocialgames,PoliMi Social Games,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-023,aesport.polimi,AESport,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-030,alpinepolimi,Alpine Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-060,cres_cremona,CRES,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-061,cres_piacenza,CRES,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-034,cse_polimi,CSE Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-043,dynamisprc,DynamiΣ PRC,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-hub-005,polimi.agora,PoliMi Agorà,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-hub-007,polimi.life,Poli Life&Parties,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-030,polimi.runners,Polimi Runners,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-029,polimi_iran,Poliran,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-049,polimi_memes_cremona,Polimi Memes Cremona,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-045,polimisailingteam,Polimi Sailing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-041,polimisocialgames,PoliMi Social Games,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-053,spe_polimi,SPE PoliMi Student Chapter,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-057,spottedesign,Spotted Design Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-001,polinetwork_,PoliNetwork,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,0,UNIDIREZIONALE_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),0,UNIDIREZIONALE_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,0,UNIDIREZIONALE_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-025,poliedro.polimi,Poliedro,0,UNIDIREZIONALE_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-021,poliradio,Poli.Radio,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-unrec-032,astrateampolimi,ASTRA Team,0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-025,poliedro.polimi,Poliedro,0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-027,sitpolimi,SITPolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-050,polispacepolimi,[R]overTech,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-unrec-023,aesport.polimi,AESport,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-036,analogpolimi,Analogpolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-043,dynamisprc,DynamiΣ PRC,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-045,polimisailingteam,Polimi Sailing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-031,scacchipolimi,Scacchi Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-027,sitpolimi,SITPolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),polimi-unrec-011,woshou.polimi,Polimi Chinese Association,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-039,rappresentanti.sport,Rappresentanti dello Sport - Polimi,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,0,UNIDIREZIONALE_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),0,UNIDIREZIONALE_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-off-050,polispacepolimi,[R]overTech,0,UNIDIREZIONALE_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-026,resilient_gap,Resilient - GAP,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-031,scacchipolimi,Scacchi Polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-031,scacchipolimi,Scacchi Polimi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-040,poli.her.o,PoliHERo,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-043,dynamisprc,DynamiΣ PRC,0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-040,poli.her.o,PoliHERo,0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-026,resilient_gap,Resilient - GAP,0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-027,sitpolimi,SITPolimi,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-014,skyward_er,Skyward experimental Rocketry,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-053,spe_polimi,SPE PoliMi Student Chapter,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-053,spe_polimi,SPE PoliMi Student Chapter,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,polimi-unrec-069,aerospazzini,aerospazzini®,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,polimi-off-043,dynamisprc,DynamiΣ PRC,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,polimi-unrec-023,aesport.polimi,AESport,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,polimi-unrec-010,asm.polimi,ASM - PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,polimi-off-031,scacchipolimi,Scacchi Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-004,spotted_polimi,Spotted: PoliMi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-hub-004,spotted_polimi,Spotted: PoliMi,polimi-off-027,sitpolimi,SITPolimi,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-004,spotted_polimi,Spotted: PoliMi,polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-055,spotted_polimi2,Spotted_polimi - Le spottate,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-057,spottedesign,Spotted Design Polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-057,spottedesign,Spotted Design Polimi,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),0,UNIDIREZIONALE_1_GRADO
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,polimi-unrec-030,polimi.runners,Polimi Runners,0,UNIDIREZIONALE_1_GRADO
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,polimi-off-041,polimisocialgames,PoliMi Social Games,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-002,studenti.polimi,Studenti POLIMI,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-002,studenti.polimi,Studenti POLIMI,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-hub-002,studenti.polimi,Studenti POLIMI,polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-002,studenti.polimi,Studenti POLIMI,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-002,studenti.polimi,Studenti POLIMI,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-hub-002,studenti.polimi,Studenti POLIMI,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-035,svoltastudenti,Svoltastudenti,polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),0,UNIDIREZIONALE_1_GRADO
+polimi-off-035,svoltastudenti,Svoltastudenti,polimi-unrec-039,rappresentanti.sport,Rappresentanti dello Sport - Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-035,svoltastudenti,Svoltastudenti,polimi-off-048,team_green_mecc,Green Mecc,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,polimi-off-021,poliradio,Poli.Radio,0,UNIDIREZIONALE_1_GRADO
+polimi-off-048,team_green_mecc,Green Mecc,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-048,team_green_mecc,Green Mecc,polimi-off-045,polimisailingteam,Polimi Sailing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-off-048,team_green_mecc,Green Mecc,polimi-off-050,polispacepolimi,[R]overTech,0,UNIDIREZIONALE_1_GRADO
+polimi-off-048,team_green_mecc,Green Mecc,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-048,team_green_mecc,Green Mecc,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),0,UNIDIREZIONALE_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,0,UNIDIREZIONALE_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-off-019,polifoniapolimi,Polifonia,0,UNIDIREZIONALE_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-off-026,resilient_gap,Resilient - GAP,0,UNIDIREZIONALE_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,polimi-unrec-011,woshou.polimi,Polimi Chinese Association,0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-unrec-034,cse_polimi,CSE Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-025,poliedro.polimi,Poliedro,0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-045,polimisailingteam,Polimi Sailing Team,0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-041,polimisocialgames,PoliMi Social Games,0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-050,polispacepolimi,[R]overTech,0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-058,uffici.polimi,@uffici.polimi,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-058,uffici.polimi,@uffici.polimi,polimi-hub-004,spotted_polimi,Spotted: PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-058,uffici.polimi,@uffici.polimi,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-058,uffici.polimi,@uffici.polimi,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-unrec-010,asm.polimi,ASM - PoliMi,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-off-011,polimidatascientists,Polimi Data Scientists,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-028,esnpolimi,Erasmus Student Network (ESN),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-014,skyward_er,Skyward experimental Rocketry,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-hub-002,studenti.polimi,Studenti POLIMI,0,UNIDIREZIONALE_1_GRADO
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,polimi-off-035,svoltastudenti,Svoltastudenti,0,UNIDIREZIONALE_1_GRADO

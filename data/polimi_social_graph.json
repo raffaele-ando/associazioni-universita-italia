@@ -1,0 +1,7506 @@
+{
+  "generated_at": "2026-12-04T18:44:28.911365",
+  "scope": "Politecnico di Milano — Ecosistema Associazioni, Liste, Team e Gruppi Informali",
+  "total_all_crawled_nodes": 23118,
+  "total_all_crawled_edges": 29103,
+  "total_polimi_orgs": 113,
+  "total_org_to_org_edges": 1205,
+  "nodes": [
+    {
+      "id": "1496297925",
+      "org_id": "polimi-off-035",
+      "username": "svoltastudenti",
+      "name": "Svoltastudenti",
+      "recognition_status": "LISTA_ELETTORALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 15715,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 48,
+      "out_degree_orgs": 10,
+      "mutual_orgs": 7
+    },
+    {
+      "id": "7724577649",
+      "org_id": "polimi-off-032",
+      "username": "la_terna_sinistrorsa",
+      "name": "La Terna Sinistrorsa",
+      "recognition_status": "LISTA_ELETTORALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 8303,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 30,
+      "out_degree_orgs": 8,
+      "mutual_orgs": 3
+    },
+    {
+      "id": "1349681249",
+      "org_id": "polimi-off-033",
+      "username": "poli_listaperta",
+      "name": "Lista Aperta per il Diritto allo Studio",
+      "recognition_status": "LISTA_ELETTORALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 12155,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 25,
+      "out_degree_orgs": 5,
+      "mutual_orgs": 3
+    },
+    {
+      "id": "11877075133",
+      "org_id": "polimi-off-034",
+      "username": "studenti.indipendenti.polimi",
+      "name": "Studenti Indipendenti",
+      "recognition_status": "LISTA_ELETTORALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 9340,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 24,
+      "out_degree_orgs": 6,
+      "mutual_orgs": 2
+    },
+    {
+      "id": "24978590875",
+      "org_id": "polimi-off-042",
+      "username": "polimiassociazioni",
+      "name": "Tavolo delle Associazioni",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2893,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 37,
+      "out_degree_orgs": 49,
+      "mutual_orgs": 32
+    },
+    {
+      "id": "1393469080",
+      "org_id": "polimi-off-021",
+      "username": "poliradio",
+      "name": "Poli.Radio",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "MEDIA_STUDENTESCO",
+      "followers": 5833,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 29,
+      "out_degree_orgs": 22,
+      "mutual_orgs": 13
+    },
+    {
+      "id": "4979368905",
+      "org_id": "polimi-off-025",
+      "username": "poliedro.polimi",
+      "name": "Poliedro",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 3674,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 29,
+      "out_degree_orgs": 30,
+      "mutual_orgs": 18
+    },
+    {
+      "id": "31493876084",
+      "org_id": "polimi-off-007",
+      "username": "eclubpolimi",
+      "name": "Entrepreneurship Club Polimi",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2980,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 28,
+      "out_degree_orgs": 20,
+      "mutual_orgs": 13
+    },
+    {
+      "id": "23114462846",
+      "org_id": "polimi-off-011",
+      "username": "polimidatascientists",
+      "name": "Polimi Data Scientists",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2054,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 23,
+      "out_degree_orgs": 11,
+      "mutual_orgs": 10
+    },
+    {
+      "id": "43934590612",
+      "org_id": "polimi-off-003",
+      "username": "aeapolimi",
+      "name": "Automatition Engineering Association (AEA)",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2096,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 22,
+      "out_degree_orgs": 28,
+      "mutual_orgs": 17
+    },
+    {
+      "id": "6070777786",
+      "org_id": "polimi-off-005",
+      "username": "beapolimi",
+      "name": "Biomedical Engineering Association (BEA)",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 3938,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 21,
+      "out_degree_orgs": 20,
+      "mutual_orgs": 13
+    },
+    {
+      "id": "2201025642",
+      "org_id": "polimi-off-004",
+      "username": "best.milan",
+      "name": "Board of European Students of Tecnology Milan (BEST)",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2656,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 20,
+      "out_degree_orgs": 31,
+      "mutual_orgs": 14
+    },
+    {
+      "id": "11385172687",
+      "org_id": "polimi-off-002",
+      "username": "aim.mate",
+      "name": "Associazione degli Ingegneri Matematici (AIM)",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2465,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 20,
+      "out_degree_orgs": 9,
+      "mutual_orgs": 5
+    },
+    {
+      "id": "21845348910",
+      "org_id": "polimi-off-013",
+      "username": "poul.polimi",
+      "name": "Politecnico Open Unix Labs (POUL)",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 1864,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 20,
+      "out_degree_orgs": 33,
+      "mutual_orgs": 14
+    },
+    {
+      "id": "46228525943",
+      "org_id": "polimi-off-010",
+      "username": "nine.polimi",
+      "name": "Nanoscience Innovation and Nanotechnology Engineering (NINE)",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 1069,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 19,
+      "out_degree_orgs": 17,
+      "mutual_orgs": 9
+    },
+    {
+      "id": "49567472375",
+      "org_id": "polimi-off-040",
+      "username": "poli.her.o",
+      "name": "PoliHERo",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2119,
+      "activity_status": "POCO_ATTIVA",
+      "in_degree_orgs": 18,
+      "out_degree_orgs": 24,
+      "mutual_orgs": 12
+    },
+    {
+      "id": "1790597254",
+      "org_id": "polimi-off-028",
+      "username": "esnpolimi",
+      "name": "Erasmus Student Network (ESN)",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 15798,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 16,
+      "out_degree_orgs": 4,
+      "mutual_orgs": 2
+    },
+    {
+      "id": "13688238681",
+      "org_id": "polimi-off-019",
+      "username": "polifoniapolimi",
+      "name": "Polifonia",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2661,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 15,
+      "out_degree_orgs": 22,
+      "mutual_orgs": 11
+    },
+    {
+      "id": "5570137028",
+      "org_id": "polimi-off-009",
+      "username": "eestec.lcmilan.mesa",
+      "name": "Milan Engineering Student Association (MESA)",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2180,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 15,
+      "out_degree_orgs": 24,
+      "mutual_orgs": 9
+    },
+    {
+      "id": "7336409690",
+      "org_id": "polimi-off-027",
+      "username": "sitpolimi",
+      "name": "SITPolimi",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 1834,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 14,
+      "out_degree_orgs": 19,
+      "mutual_orgs": 7
+    },
+    {
+      "id": "23642254838",
+      "org_id": "polimi-off-036",
+      "username": "analogpolimi",
+      "name": "Analogpolimi",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 5579,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 13,
+      "out_degree_orgs": 4,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "55091021041",
+      "org_id": "polimi-off-020",
+      "username": "poli.movies",
+      "name": "PoliMovies",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 1458,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 12,
+      "out_degree_orgs": 36,
+      "mutual_orgs": 11
+    },
+    {
+      "id": "6198927089",
+      "org_id": "polimi-off-026",
+      "username": "resilient_gap",
+      "name": "Resilient - GAP",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 1678,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 11,
+      "out_degree_orgs": 15,
+      "mutual_orgs": 6
+    },
+    {
+      "id": "23449544451",
+      "org_id": "polimi-off-024",
+      "username": "enactuspolimi",
+      "name": "Enactus Polimi",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 1144,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 11,
+      "out_degree_orgs": 26,
+      "mutual_orgs": 9
+    },
+    {
+      "id": "69328713377",
+      "org_id": "polimi-off-041",
+      "username": "polimisocialgames",
+      "name": "PoliMi Social Games",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 697,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 9,
+      "out_degree_orgs": 6,
+      "mutual_orgs": 5
+    },
+    {
+      "id": "77953481198",
+      "org_id": "polimi-off-016",
+      "username": "cres_polimi",
+      "name": "CRES",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 684,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 9,
+      "out_degree_orgs": 14,
+      "mutual_orgs": 7
+    },
+    {
+      "id": "6783511017",
+      "org_id": "polimi-off-022",
+      "username": "teatrodellebiglie",
+      "name": "Il Teatro delle Biglie",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2202,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 8,
+      "out_degree_orgs": 15,
+      "mutual_orgs": 6
+    },
+    {
+      "id": "32591493832",
+      "org_id": "polimi-off-031",
+      "username": "scacchipolimi",
+      "name": "Scacchi Polimi",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 1222,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 8,
+      "out_degree_orgs": 3,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "49692615355",
+      "org_id": "polimi-off-030",
+      "username": "alpinepolimi",
+      "name": "Alpine Polimi",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2837,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 6,
+      "out_degree_orgs": 15,
+      "mutual_orgs": 4
+    },
+    {
+      "id": "74948167216",
+      "org_id": "polimi-off-001",
+      "username": "asap.polimi",
+      "name": "Associazione Studenti Architettura Polimi (ASAP)",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 2110,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 4,
+      "out_degree_orgs": 2,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "59576057508",
+      "org_id": "polimi-off-037",
+      "username": "isa.polimi",
+      "name": "Indian Students Group PoliMI - ISA",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 1752,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 4,
+      "out_degree_orgs": 4,
+      "mutual_orgs": 2
+    },
+    {
+      "id": "74947312525",
+      "org_id": "polimi-off-023",
+      "username": "top.polimi",
+      "name": "Techno Optimist Polimi (TOP)",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 275,
+      "activity_status": "POCO_ATTIVA",
+      "in_degree_orgs": 4,
+      "out_degree_orgs": 19,
+      "mutual_orgs": 4
+    },
+    {
+      "id": "2014732342",
+      "org_id": "polimi-off-029",
+      "username": "polimi_iran",
+      "name": "Poliran",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 3757,
+      "activity_status": "MODERATAMENTE_ATTIVA",
+      "in_degree_orgs": 2,
+      "out_degree_orgs": 0,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "70350779783",
+      "org_id": "polimi-off-039",
+      "username": "mantovaarchistudents",
+      "name": "M.A.S. Mantova Archi Students",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 499,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 2,
+      "out_degree_orgs": 4,
+      "mutual_orgs": 2
+    },
+    {
+      "id": "61896495543",
+      "org_id": "polimi-off-018",
+      "username": "passionlab.polimi",
+      "name": "Passion Lab",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 797,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 7,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "79967729645",
+      "org_id": "polimi-off-006",
+      "username": "deltapolimi",
+      "name": "DeLTA - Decentralized Leadership and Technologies Association",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": 109,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 2,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "polimi-off-015",
+      "org_id": "polimi-off-015",
+      "username": "",
+      "name": "Cattolici Popolari",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": null,
+      "activity_status": "NON_TROVATA_SU_IG",
+      "in_degree_orgs": 0,
+      "out_degree_orgs": 0,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "polimi-off-017",
+      "org_id": "polimi-off-017",
+      "username": "",
+      "name": "GBU Milano Politecnico",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": null,
+      "activity_status": "NON_TROVATA_SU_IG",
+      "in_degree_orgs": 0,
+      "out_degree_orgs": 0,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "polimi-off-038",
+      "org_id": "polimi-off-038",
+      "username": "",
+      "name": "MEAP - Mechanical Engineering and Architecture Piacenza",
+      "recognition_status": "RICONOSCIUTA_ALBO",
+      "category": "ASSOCIAZIONE",
+      "followers": null,
+      "activity_status": "NON_TROVATA_SU_IG",
+      "in_degree_orgs": 0,
+      "out_degree_orgs": 0,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "4036951218",
+      "org_id": "polimi-off-014",
+      "username": "skyward_er",
+      "name": "Skyward experimental Rocketry",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 9905,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 31,
+      "out_degree_orgs": 20,
+      "mutual_orgs": 18
+    },
+    {
+      "id": "36500426528",
+      "org_id": "polimi-off-012",
+      "username": "polispacepolimi",
+      "name": "Polispace",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 3635,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 25,
+      "out_degree_orgs": 30,
+      "mutual_orgs": 17
+    },
+    {
+      "id": "36500426528",
+      "org_id": "polimi-off-050",
+      "username": "polispacepolimi",
+      "name": "[R]overTech",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 3635,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 25,
+      "out_degree_orgs": 30,
+      "mutual_orgs": 17
+    },
+    {
+      "id": "53181289871",
+      "org_id": "polimi-off-008",
+      "username": "flymi_polimi",
+      "name": "Fly-Mi",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 2216,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 19,
+      "out_degree_orgs": 23,
+      "mutual_orgs": 17
+    },
+    {
+      "id": "8930652707",
+      "org_id": "polimi-off-045",
+      "username": "polimisailingteam",
+      "name": "Polimi Sailing Team",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 3914,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 15,
+      "out_degree_orgs": 18,
+      "mutual_orgs": 6
+    },
+    {
+      "id": "49420582804",
+      "org_id": "polimi-off-047",
+      "username": "physis_peb",
+      "name": "Physis PEB (Polimi Energy Boat)",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 2739,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 15,
+      "out_degree_orgs": 22,
+      "mutual_orgs": 11
+    },
+    {
+      "id": "4216478645",
+      "org_id": "polimi-off-043",
+      "username": "dynamisprc",
+      "name": "DynamiΣ PRC",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 11660,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 14,
+      "out_degree_orgs": 8,
+      "mutual_orgs": 5
+    },
+    {
+      "id": "4434337895",
+      "org_id": "polimi-off-044",
+      "username": "polimimotorcyclefactory",
+      "name": "PMF - Polimi Motorcycle Factory",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 8842,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 13,
+      "out_degree_orgs": 19,
+      "mutual_orgs": 9
+    },
+    {
+      "id": "42630172808",
+      "org_id": "polimi-off-051",
+      "username": "polimoveracingteam",
+      "name": "PoliMOVE Autonomous Racing Team",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 2138,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 7,
+      "out_degree_orgs": 5,
+      "mutual_orgs": 3
+    },
+    {
+      "id": "6272873647",
+      "org_id": "polimi-off-048",
+      "username": "team_green_mecc",
+      "name": "Green Mecc",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 1782,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 7,
+      "out_degree_orgs": 9,
+      "mutual_orgs": 4
+    },
+    {
+      "id": "61871722644",
+      "org_id": "polimi-off-046",
+      "username": "polimi_fesbike",
+      "name": "Polimi FES Bike Team",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 358,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 5,
+      "out_degree_orgs": 11,
+      "mutual_orgs": 5
+    },
+    {
+      "id": "polimi-off-049",
+      "org_id": "polimi-off-049",
+      "username": "",
+      "name": "Team Grasslammer",
+      "recognition_status": "TEAM_UFFICIALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": null,
+      "activity_status": "NON_TROVATA_SU_IG",
+      "in_degree_orgs": 0,
+      "out_degree_orgs": 0,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "7199391568",
+      "org_id": "polimi-unrec-001",
+      "username": "polinetwork_",
+      "name": "PoliNetwork",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 7613,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 28,
+      "out_degree_orgs": 69,
+      "mutual_orgs": 22
+    },
+    {
+      "id": "7382997547",
+      "org_id": "polimi-unrec-010",
+      "username": "asm.polimi",
+      "name": "ASM - PoliMi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 1599,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 21,
+      "out_degree_orgs": 28,
+      "mutual_orgs": 11
+    },
+    {
+      "id": "8606073004",
+      "org_id": "polimi-unrec-011",
+      "username": "woshou.polimi",
+      "name": "Polimi Chinese Association",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 972,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 19,
+      "out_degree_orgs": 19,
+      "mutual_orgs": 9
+    },
+    {
+      "id": "3403408242",
+      "org_id": "polimi-unrec-012",
+      "username": "jemp_milano",
+      "name": "JEMP - Junior Enterprise Milano Politecnico",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 4393,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 18,
+      "out_degree_orgs": 20,
+      "mutual_orgs": 7
+    },
+    {
+      "id": "44467031988",
+      "org_id": "polimi-unrec-005",
+      "username": "sfclubpolimi",
+      "name": "Starting Finance Club PoliMi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "CLUB_TEMATICO_SPORT_CULTURA",
+      "followers": 1986,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 15,
+      "out_degree_orgs": 16,
+      "mutual_orgs": 11
+    },
+    {
+      "id": "6445126817",
+      "org_id": "polimi-unrec-059",
+      "username": "estiemlgmilan",
+      "name": "ESTIEM LG Milan",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 578,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 10,
+      "out_degree_orgs": 21,
+      "mutual_orgs": 8
+    },
+    {
+      "id": "4858494891",
+      "org_id": "polimi-unrec-016",
+      "username": "unilab.svoltastudenti",
+      "name": "Unilab Svoltastudenti",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 2676,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 9,
+      "out_degree_orgs": 4,
+      "mutual_orgs": 3
+    },
+    {
+      "id": "70736461170",
+      "org_id": "polimi-unrec-060",
+      "username": "cres_cremona",
+      "name": "CRES",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "CLUB_TEMATICO_SPORT_CULTURA",
+      "followers": 1046,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 9,
+      "out_degree_orgs": 12,
+      "mutual_orgs": 7
+    },
+    {
+      "id": "56778765543",
+      "org_id": "polimi-unrec-009",
+      "username": "lecco.svoltastudenti",
+      "name": "Svoltastudenti PoliMi Lecco",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 1576,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 7,
+      "out_degree_orgs": 7,
+      "mutual_orgs": 5
+    },
+    {
+      "id": "57136092641",
+      "org_id": "polimi-unrec-008",
+      "username": "piacenza.svoltastudenti",
+      "name": "Svoltastudenti PoliMi Piacenza",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 513,
+      "activity_status": "POCO_ATTIVA",
+      "in_degree_orgs": 7,
+      "out_degree_orgs": 6,
+      "mutual_orgs": 5
+    },
+    {
+      "id": "8727727675",
+      "org_id": "polimi-unrec-014",
+      "username": "industrialclubpolimi",
+      "name": "SoM Industrial Club PoliMi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 257,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 7,
+      "out_degree_orgs": 10,
+      "mutual_orgs": 3
+    },
+    {
+      "id": "80100948413",
+      "org_id": "polimi-unrec-061",
+      "username": "cres_piacenza",
+      "name": "CRES",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 215,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 7,
+      "out_degree_orgs": 6,
+      "mutual_orgs": 4
+    },
+    {
+      "id": "48812815678",
+      "org_id": "polimi-unrec-019",
+      "username": "bitpolimi",
+      "name": "BitPolimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 518,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 6,
+      "out_degree_orgs": 13,
+      "mutual_orgs": 6
+    },
+    {
+      "id": "46846521453",
+      "org_id": "polimi-unrec-022",
+      "username": "wie.polimi",
+      "name": "PoliMi Women In Engineering",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 296,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 6,
+      "out_degree_orgs": 13,
+      "mutual_orgs": 4
+    },
+    {
+      "id": "53472648171",
+      "org_id": "polimi-unrec-017",
+      "username": "internationals.svoltastudenti",
+      "name": "Internationals Svoltastudenti | Polimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 161,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 6,
+      "out_degree_orgs": 11,
+      "mutual_orgs": 5
+    },
+    {
+      "id": "66291627157",
+      "org_id": "polimi-unrec-021",
+      "username": "tea.polimi",
+      "name": "TEA - Telecommunication Engineering Association",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 720,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 5,
+      "out_degree_orgs": 9,
+      "mutual_orgs": 3
+    },
+    {
+      "id": "11130503088",
+      "org_id": "polimi-unrec-023",
+      "username": "aesport.polimi",
+      "name": "AESport",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "CLUB_TEMATICO_SPORT_CULTURA",
+      "followers": 357,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 5,
+      "out_degree_orgs": 8,
+      "mutual_orgs": 2
+    },
+    {
+      "id": "77718656996",
+      "org_id": "polimi-unrec-064",
+      "username": "polifonia_cremona",
+      "name": "POLIFONIA CREMONA",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "CLUB_TEMATICO_SPORT_CULTURA",
+      "followers": 342,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 5,
+      "out_degree_orgs": 6,
+      "mutual_orgs": 4
+    },
+    {
+      "id": "57021743540",
+      "org_id": "polimi-unrec-028",
+      "username": "cremona.svoltastudenti",
+      "name": "Studenti PoliMi Cremona - Politecnico di Milano",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 311,
+      "activity_status": "POCO_ATTIVA",
+      "in_degree_orgs": 5,
+      "out_degree_orgs": 7,
+      "mutual_orgs": 4
+    },
+    {
+      "id": "77283108146",
+      "org_id": "polimi-unrec-024",
+      "username": "apollo.polimi",
+      "name": "#polimiprojects",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "MEDIA_STUDENTESCO",
+      "followers": 4179,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 4,
+      "out_degree_orgs": 8,
+      "mutual_orgs": 3
+    },
+    {
+      "id": "49345014089",
+      "org_id": "polimi-unrec-026",
+      "username": "eitdigital_polimi",
+      "name": "28DIGITAL Polimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 509,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 4,
+      "out_degree_orgs": 17,
+      "mutual_orgs": 3
+    },
+    {
+      "id": "74274947110",
+      "org_id": "polimi-unrec-003",
+      "username": "astrapolimi_",
+      "name": "Astra PoliMi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 902,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 3,
+      "out_degree_orgs": 3,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "51818211899",
+      "org_id": "polimi-unrec-034",
+      "username": "cse_polimi",
+      "name": "CSE Polimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 659,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 3,
+      "out_degree_orgs": 1,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "56230185082",
+      "org_id": "polimi-unrec-036",
+      "username": "mensapolimifanclub",
+      "name": "MENSA POLIMI FAN CLUB",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 569,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 3,
+      "out_degree_orgs": 6,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "62696149682",
+      "org_id": "polimi-unrec-027",
+      "username": "aerostudents.polimi",
+      "name": "Aerospace students’ representatives",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 562,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 3,
+      "out_degree_orgs": 3,
+      "mutual_orgs": 2
+    },
+    {
+      "id": "22080765001",
+      "org_id": "polimi-unrec-069",
+      "username": "aerospazzini",
+      "name": "aerospazzini®",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "CLUB_TEMATICO_SPORT_CULTURA",
+      "followers": 436,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 3,
+      "out_degree_orgs": 5,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "36551143714",
+      "org_id": "polimi-unrec-031",
+      "username": "spotted.automazione",
+      "name": "Spotted Automazione Polimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 367,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 3,
+      "out_degree_orgs": 4,
+      "mutual_orgs": 2
+    },
+    {
+      "id": "78376370346",
+      "org_id": "polimi-unrec-030",
+      "username": "polimi.runners",
+      "name": "Polimi Runners",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "CLUB_TEMATICO_SPORT_CULTURA",
+      "followers": 212,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 3,
+      "out_degree_orgs": 1,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "8633246563",
+      "org_id": "polimi-unrec-032",
+      "username": "astrateampolimi",
+      "name": "ASTRA Team",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 716,
+      "activity_status": "POCO_ATTIVA",
+      "in_degree_orgs": 2,
+      "out_degree_orgs": 4,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "80570657206",
+      "org_id": "polimi-unrec-038",
+      "username": "polimiturkishsociety",
+      "name": "PoliMi Turkish Society",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 614,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 2,
+      "out_degree_orgs": 3,
+      "mutual_orgs": 2
+    },
+    {
+      "id": "21061229811",
+      "org_id": "polimi-unrec-068",
+      "username": "polikudos",
+      "name": "Poli Kudos · Student Run Club Milano",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 502,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 2,
+      "out_degree_orgs": 3,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "59832801817",
+      "org_id": "polimi-unrec-050",
+      "username": "sorrywhat.polimi",
+      "name": "Dizionario per matricole spaesate",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 275,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 2,
+      "out_degree_orgs": 3,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "49617623108",
+      "org_id": "polimi-unrec-037",
+      "username": "polile_spotted",
+      "name": "Spotted PoliMi - Lecco",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 254,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 2,
+      "out_degree_orgs": 3,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "80578821612",
+      "org_id": "polimi-unrec-039",
+      "username": "rappresentanti.sport",
+      "name": "Rappresentanti dello Sport - Polimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 41,
+      "activity_status": "NESSUN_POST",
+      "in_degree_orgs": 2,
+      "out_degree_orgs": 1,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "35455272852",
+      "org_id": "polimi-unrec-004",
+      "username": "polimivolley",
+      "name": "PoliMi Volley Club",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "CLUB_TEMATICO_SPORT_CULTURA",
+      "followers": 23,
+      "activity_status": "NESSUN_POST",
+      "in_degree_orgs": 2,
+      "out_degree_orgs": 2,
+      "mutual_orgs": 2
+    },
+    {
+      "id": "61422744913",
+      "org_id": "polimi-unrec-055",
+      "username": "spotted_polimi2",
+      "name": "Spotted_polimi - Le spottate",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 7203,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 1,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "7815439866",
+      "org_id": "polimi-unrec-053",
+      "username": "spe_polimi",
+      "name": "SPE PoliMi Student Chapter",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 1025,
+      "activity_status": "POCO_ATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 2,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "59100332892",
+      "org_id": "polimi-unrec-045",
+      "username": "lgbtspottedpolimi",
+      "name": "Lgbt spotted Polimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 420,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 3,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "65690858778",
+      "org_id": "polimi-unrec-043",
+      "username": "ipteam_polimi",
+      "name": "IPT - Politecnico di Milano",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "TEAM_STUDENTESCO",
+      "followers": 356,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 1,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "19557506774",
+      "org_id": "polimi-unrec-056",
+      "username": "spotted_polimi_cremona",
+      "name": "Spotted PoliMi Cremona",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 297,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 4,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "45911650422",
+      "org_id": "polimi-unrec-048",
+      "username": "mindthegap.polimi",
+      "name": "GeopoliticalAssociationPolimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 201,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 0,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "22886230385",
+      "org_id": "polimi-unrec-049",
+      "username": "polimi_memes_cremona",
+      "name": "Polimi Memes Cremona",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 175,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 2,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "55485386747",
+      "org_id": "polimi-unrec-042",
+      "username": "infopolimi",
+      "name": "Info sul PoliMi - Politecnico di Milano",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "LISTA_RAPPRESENTANZA",
+      "followers": 116,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 1,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "7192588618",
+      "org_id": "polimi-unrec-057",
+      "username": "spottedesign",
+      "name": "Spotted Design Polimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 108,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 2,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "26967380590",
+      "org_id": "polimi-unrec-044",
+      "username": "lanterna.polimi",
+      "name": "Lanterna 🏮",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "MEDIA_STUDENTESCO",
+      "followers": 84,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 1,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "13612417878",
+      "org_id": "polimi-unrec-040",
+      "username": "embspolimi",
+      "name": "EMBS Polimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 48,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 2,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "47233657070",
+      "org_id": "polimi-unrec-058",
+      "username": "uffici.polimi",
+      "name": "@uffici.polimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 35,
+      "activity_status": "POCO_ATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 5,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "26832772982",
+      "org_id": "polimi-unrec-002",
+      "username": "polinetwork_international",
+      "name": "PoliNetwork International",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 26,
+      "activity_status": "NESSUN_POST",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 1,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "50214429128",
+      "org_id": "polimi-unrec-047",
+      "username": "mechvolleypolimi",
+      "name": "MechVolleyPoliMi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "CLUB_TEMATICO_SPORT_CULTURA",
+      "followers": 18,
+      "activity_status": "NESSUN_POST",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 3,
+      "mutual_orgs": 1
+    },
+    {
+      "id": "45739751607",
+      "org_id": "polimi-unrec-054",
+      "username": "spotted.prof.polimi",
+      "name": "corsi e professori polimi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 17,
+      "activity_status": "INATTIVA",
+      "in_degree_orgs": 1,
+      "out_degree_orgs": 7,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "46227021069",
+      "org_id": "polimi-unrec-006",
+      "username": "ieee_embs_studentbranch_polimi",
+      "name": "IEEE EMBS Student Branch PoliMi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "ASSOCIAZIONE",
+      "followers": 99,
+      "activity_status": "POCO_ATTIVA",
+      "in_degree_orgs": 0,
+      "out_degree_orgs": 0,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "7798861949",
+      "org_id": "polimi-unrec-007",
+      "username": "poli.micollettivo",
+      "name": "Collettivo PoliMi",
+      "recognition_status": "NON_RICONOSCIUTA_O_INFORMALE",
+      "category": "COLLETTIVO_POLITICO",
+      "followers": 38,
+      "activity_status": "PRIVATA_NON_VERIFICABILE",
+      "in_degree_orgs": 0,
+      "out_degree_orgs": 0,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "1769104186",
+      "org_id": "polimi-hub-001",
+      "username": "polimi",
+      "name": "Politecnico di Milano (Account Ufficiale)",
+      "recognition_status": "HUB_ISTITUZIONALE",
+      "category": "HUB_ISTITUZIONALE",
+      "followers": 202909,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 78,
+      "out_degree_orgs": 5,
+      "mutual_orgs": 5
+    },
+    {
+      "id": "3980066452",
+      "org_id": "polimi-hub-002",
+      "username": "studenti.polimi",
+      "name": "Studenti POLIMI",
+      "recognition_status": "HUB_COMMUNITY_POLIMI",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 53617,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 46,
+      "out_degree_orgs": 10,
+      "mutual_orgs": 4
+    },
+    {
+      "id": "6150664861",
+      "org_id": "polimi-hub-006",
+      "username": "sport.polimi",
+      "name": "Sport - Politecnico di Milano",
+      "recognition_status": "HUB_ISTITUZIONALE",
+      "category": "HUB_ISTITUZIONALE",
+      "followers": 20889,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 33,
+      "out_degree_orgs": 9,
+      "mutual_orgs": 6
+    },
+    {
+      "id": "1382240575",
+      "org_id": "polimi-hub-004",
+      "username": "spotted_polimi",
+      "name": "Spotted: PoliMi",
+      "recognition_status": "HUB_COMMUNITY_POLIMI",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 39342,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 24,
+      "out_degree_orgs": 3,
+      "mutual_orgs": 0
+    },
+    {
+      "id": "47081718021",
+      "org_id": "polimi-unrec-013",
+      "username": "campus.lecco.polimi",
+      "name": "Polo Lecco - Politecnico di Milano",
+      "recognition_status": "HUB_ISTITUZIONALE",
+      "category": "HUB_ISTITUZIONALE",
+      "followers": 4550,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 15,
+      "out_degree_orgs": 11,
+      "mutual_orgs": 10
+    },
+    {
+      "id": "47358742869",
+      "org_id": "polimi-hub-003",
+      "username": "matricole.polimi",
+      "name": "Matricole del PoliMi",
+      "recognition_status": "HUB_COMMUNITY_POLIMI",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 1791,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 8,
+      "out_degree_orgs": 9,
+      "mutual_orgs": 4
+    },
+    {
+      "id": "45251988684",
+      "org_id": "polimi-unrec-025",
+      "username": "campus.mantova.polimi",
+      "name": "Mantova Campus - Politecnico di Milano",
+      "recognition_status": "HUB_ISTITUZIONALE",
+      "category": "HUB_ISTITUZIONALE",
+      "followers": 2395,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 7,
+      "out_degree_orgs": 6,
+      "mutual_orgs": 5
+    },
+    {
+      "id": "79813088338",
+      "org_id": "polimi-hub-005",
+      "username": "polimi.agora",
+      "name": "PoliMi Agorà",
+      "recognition_status": "HUB_COMMUNITY_POLIMI",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 5606,
+      "activity_status": "PRIVATA_NON_VERIFICABILE",
+      "in_degree_orgs": 5,
+      "out_degree_orgs": 32,
+      "mutual_orgs": 2
+    },
+    {
+      "id": "31058022837",
+      "org_id": "polimi-unrec-033",
+      "username": "campus.piacenza.polimi",
+      "name": "Polo Territoriale di Piacenza",
+      "recognition_status": "HUB_ISTITUZIONALE",
+      "category": "HUB_ISTITUZIONALE",
+      "followers": 856,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 5,
+      "out_degree_orgs": 4,
+      "mutual_orgs": 3
+    },
+    {
+      "id": "60029138727",
+      "org_id": "polimi-hub-007",
+      "username": "polimi.life",
+      "name": "Poli Life&Parties",
+      "recognition_status": "HUB_COMMUNITY_POLIMI",
+      "category": "COMMUNITY_NETWORK_SPOTTED",
+      "followers": 6729,
+      "activity_status": "ATTIVA",
+      "in_degree_orgs": 2,
+      "out_degree_orgs": 0,
+      "mutual_orgs": 0
+    }
+  ],
+  "links": [
+    {
+      "source": "11130503088",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11130503088",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11130503088",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11130503088",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "11130503088",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11130503088",
+      "target": "49567472375",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11130503088",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "11130503088",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11385172687",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11385172687",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "11385172687",
+      "target": "32591493832",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11385172687",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "11385172687",
+      "target": "46228525943",
+      "is_reciprocal": true
+    },
+    {
+      "source": "11385172687",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "11385172687",
+      "target": "7382997547",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11385172687",
+      "target": "79813088338",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11385172687",
+      "target": "8606073004",
+      "is_reciprocal": true
+    },
+    {
+      "source": "11877075133",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11877075133",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "11877075133",
+      "target": "46228525943",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11877075133",
+      "target": "59576057508",
+      "is_reciprocal": true
+    },
+    {
+      "source": "11877075133",
+      "target": "69328713377",
+      "is_reciprocal": false
+    },
+    {
+      "source": "11877075133",
+      "target": "78376370346",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1349681249",
+      "target": "1496297925",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1349681249",
+      "target": "6272873647",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1349681249",
+      "target": "70736461170",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1349681249",
+      "target": "77283108146",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1349681249",
+      "target": "80578821612",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13612417878",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13612417878",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "13688238681",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13688238681",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13688238681",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13688238681",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13688238681",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "13688238681",
+      "target": "2201025642",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13688238681",
+      "target": "22080765001",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13688238681",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13688238681",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13688238681",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "13688238681",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13688238681",
+      "target": "47081718021",
+      "is_reciprocal": true
+    },
+    {
+      "source": "13688238681",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "13688238681",
+      "target": "49692615355",
+      "is_reciprocal": true
+    },
+    {
+      "source": "13688238681",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "13688238681",
+      "target": "55091021041",
+      "is_reciprocal": true
+    },
+    {
+      "source": "13688238681",
+      "target": "6070777786",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13688238681",
+      "target": "70736461170",
+      "is_reciprocal": true
+    },
+    {
+      "source": "13688238681",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "13688238681",
+      "target": "7382997547",
+      "is_reciprocal": true
+    },
+    {
+      "source": "13688238681",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "13688238681",
+      "target": "77718656996",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1382240575",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1382240575",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1382240575",
+      "target": "7336409690",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1393469080",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1393469080",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1393469080",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1393469080",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1393469080",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1393469080",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "3403408242",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1393469080",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "4434337895",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "46228525943",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "49420582804",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "4979368905",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1393469080",
+      "target": "55091021041",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "6150664861",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "6783511017",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "7336409690",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1393469080",
+      "target": "74948167216",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1393469080",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1393469080",
+      "target": "8606073004",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1496297925",
+      "target": "1349681249",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1496297925",
+      "target": "47358742869",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1496297925",
+      "target": "53472648171",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1496297925",
+      "target": "61896495543",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1496297925",
+      "target": "6272873647",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1496297925",
+      "target": "74948167216",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1496297925",
+      "target": "77283108146",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1496297925",
+      "target": "77953481198",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1496297925",
+      "target": "80100948413",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1496297925",
+      "target": "80578821612",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1769104186",
+      "target": "31058022837",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1769104186",
+      "target": "42630172808",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1769104186",
+      "target": "45251988684",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1769104186",
+      "target": "47081718021",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1769104186",
+      "target": "6150664861",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1790597254",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1790597254",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "1790597254",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "1790597254",
+      "target": "3980066452",
+      "is_reciprocal": true
+    },
+    {
+      "source": "19557506774",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "19557506774",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "19557506774",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "19557506774",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21061229811",
+      "target": "35455272852",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21061229811",
+      "target": "7199391568",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21061229811",
+      "target": "74274947110",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "11130503088",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "13688238681",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "32591493832",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "4216478645",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "43934590612",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "4434337895",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "44467031988",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "46228525943",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "46846521453",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "6198927089",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "6445126817",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "69328713377",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "7336409690",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "7382997547",
+      "is_reciprocal": true
+    },
+    {
+      "source": "21845348910",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "8606073004",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "8727727675",
+      "is_reciprocal": false
+    },
+    {
+      "source": "21845348910",
+      "target": "8930652707",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "32591493832",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "3403408242",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "42630172808",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "44467031988",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "46228525943",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "49420582804",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "49567472375",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "5570137028",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "6445126817",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "7382997547",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "2201025642",
+      "target": "77953481198",
+      "is_reciprocal": true
+    },
+    {
+      "source": "2201025642",
+      "target": "8930652707",
+      "is_reciprocal": false
+    },
+    {
+      "source": "22080765001",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "22080765001",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "22080765001",
+      "target": "4979368905",
+      "is_reciprocal": false
+    },
+    {
+      "source": "22080765001",
+      "target": "7382997547",
+      "is_reciprocal": false
+    },
+    {
+      "source": "22080765001",
+      "target": "8606073004",
+      "is_reciprocal": false
+    },
+    {
+      "source": "22886230385",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "22886230385",
+      "target": "22080765001",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23114462846",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23114462846",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23114462846",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23114462846",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23114462846",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23114462846",
+      "target": "44467031988",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23114462846",
+      "target": "46228525943",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23114462846",
+      "target": "49345014089",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23114462846",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23114462846",
+      "target": "6445126817",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23114462846",
+      "target": "77953481198",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23449544451",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "21845348910",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23449544451",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23449544451",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23449544451",
+      "target": "46228525943",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "4858494891",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "48812815678",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23449544451",
+      "target": "49420582804",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23449544451",
+      "target": "4979368905",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "53181289871",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "55091021041",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23449544451",
+      "target": "5570137028",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "6198927089",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "6445126817",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23449544451",
+      "target": "66291627157",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23449544451",
+      "target": "7199391568",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "7336409690",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23449544451",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23449544451",
+      "target": "8606073004",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23642254838",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23642254838",
+      "target": "4979368905",
+      "is_reciprocal": false
+    },
+    {
+      "source": "23642254838",
+      "target": "55091021041",
+      "is_reciprocal": true
+    },
+    {
+      "source": "23642254838",
+      "target": "79813088338",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "11130503088",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "13688238681",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "1790597254",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "23114462846",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "23449544451",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "32591493832",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "4434337895",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "44467031988",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "46228525943",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "47358742869",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "48812815678",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "49345014089",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "49420582804",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "49692615355",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "55091021041",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "5570137028",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "6070777786",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "6198927089",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "6445126817",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "6783511017",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "69328713377",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "70736461170",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "7199391568",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "7336409690",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "7382997547",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "74947312525",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "74948167216",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "24978590875",
+      "target": "77718656996",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "77953481198",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "79967729645",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "80100948413",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "8606073004",
+      "is_reciprocal": true
+    },
+    {
+      "source": "24978590875",
+      "target": "8930652707",
+      "is_reciprocal": false
+    },
+    {
+      "source": "26832772982",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "26967380590",
+      "target": "7724577649",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31058022837",
+      "target": "1769104186",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31058022837",
+      "target": "45251988684",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31058022837",
+      "target": "47081718021",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31058022837",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "31493876084",
+      "target": "11385172687",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "11877075133",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "31493876084",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "31493876084",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "31493876084",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "23114462846",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "23449544451",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "44467031988",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "4979368905",
+      "is_reciprocal": false
+    },
+    {
+      "source": "31493876084",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "31493876084",
+      "target": "6783511017",
+      "is_reciprocal": false
+    },
+    {
+      "source": "31493876084",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "7336409690",
+      "is_reciprocal": true
+    },
+    {
+      "source": "31493876084",
+      "target": "8727727675",
+      "is_reciprocal": false
+    },
+    {
+      "source": "32591493832",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "32591493832",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "32591493832",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "3403408242",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "23449544451",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "24978590875",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "3403408242",
+      "target": "43934590612",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "44467031988",
+      "is_reciprocal": true
+    },
+    {
+      "source": "3403408242",
+      "target": "46228525943",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "48812815678",
+      "is_reciprocal": true
+    },
+    {
+      "source": "3403408242",
+      "target": "49420582804",
+      "is_reciprocal": true
+    },
+    {
+      "source": "3403408242",
+      "target": "49567472375",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3403408242",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "3403408242",
+      "target": "6445126817",
+      "is_reciprocal": true
+    },
+    {
+      "source": "3403408242",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "35455272852",
+      "target": "21061229811",
+      "is_reciprocal": true
+    },
+    {
+      "source": "35455272852",
+      "target": "74274947110",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "13688238681",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "23114462846",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "3403408242",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "4858494891",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "48812815678",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "4979368905",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "62696149682",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "7336409690",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "7382997547",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "79813088338",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36500426528",
+      "target": "8606073004",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36500426528",
+      "target": "8633246563",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36551143714",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36551143714",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "36551143714",
+      "target": "42630172808",
+      "is_reciprocal": true
+    },
+    {
+      "source": "36551143714",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "3980066452",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3980066452",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3980066452",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3980066452",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3980066452",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3980066452",
+      "target": "1790597254",
+      "is_reciprocal": true
+    },
+    {
+      "source": "3980066452",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "3980066452",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "3980066452",
+      "target": "4434337895",
+      "is_reciprocal": false
+    },
+    {
+      "source": "3980066452",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "11385172687",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4036951218",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4036951218",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "3980066452",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "4216478645",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "4434337895",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "47358742869",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "5570137028",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "62696149682",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "6272873647",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4036951218",
+      "target": "8633246563",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4216478645",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4216478645",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4216478645",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4216478645",
+      "target": "42630172808",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4216478645",
+      "target": "4434337895",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4216478645",
+      "target": "49420582804",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4216478645",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4216478645",
+      "target": "8930652707",
+      "is_reciprocal": true
+    },
+    {
+      "source": "42630172808",
+      "target": "1769104186",
+      "is_reciprocal": true
+    },
+    {
+      "source": "42630172808",
+      "target": "36551143714",
+      "is_reciprocal": true
+    },
+    {
+      "source": "42630172808",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "42630172808",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "42630172808",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "13688238681",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "23114462846",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "23449544451",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "24978590875",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "36551143714",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "3980066452",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "4216478645",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "42630172808",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "44467031988",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "46228525943",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "46846521453",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "48812815678",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "5570137028",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "59832801817",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "7382997547",
+      "is_reciprocal": true
+    },
+    {
+      "source": "43934590612",
+      "target": "8606073004",
+      "is_reciprocal": false
+    },
+    {
+      "source": "43934590612",
+      "target": "8930652707",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4434337895",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4434337895",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4434337895",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4434337895",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4434337895",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4434337895",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4434337895",
+      "target": "3403408242",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4434337895",
+      "target": "36500426528",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4434337895",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4434337895",
+      "target": "4216478645",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4434337895",
+      "target": "49420582804",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4434337895",
+      "target": "49692615355",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4434337895",
+      "target": "4979368905",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4434337895",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4434337895",
+      "target": "6150664861",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4434337895",
+      "target": "61871722644",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4434337895",
+      "target": "6272873647",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4434337895",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4434337895",
+      "target": "8930652707",
+      "is_reciprocal": false
+    },
+    {
+      "source": "44467031988",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "44467031988",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "44467031988",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "44467031988",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "44467031988",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "44467031988",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "44467031988",
+      "target": "23114462846",
+      "is_reciprocal": true
+    },
+    {
+      "source": "44467031988",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "44467031988",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "44467031988",
+      "target": "3403408242",
+      "is_reciprocal": true
+    },
+    {
+      "source": "44467031988",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "44467031988",
+      "target": "49567472375",
+      "is_reciprocal": false
+    },
+    {
+      "source": "44467031988",
+      "target": "5570137028",
+      "is_reciprocal": true
+    },
+    {
+      "source": "44467031988",
+      "target": "6445126817",
+      "is_reciprocal": true
+    },
+    {
+      "source": "44467031988",
+      "target": "8727727675",
+      "is_reciprocal": true
+    },
+    {
+      "source": "44467031988",
+      "target": "8930652707",
+      "is_reciprocal": true
+    },
+    {
+      "source": "45251988684",
+      "target": "1769104186",
+      "is_reciprocal": true
+    },
+    {
+      "source": "45251988684",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "45251988684",
+      "target": "31058022837",
+      "is_reciprocal": true
+    },
+    {
+      "source": "45251988684",
+      "target": "47081718021",
+      "is_reciprocal": true
+    },
+    {
+      "source": "45251988684",
+      "target": "6150664861",
+      "is_reciprocal": true
+    },
+    {
+      "source": "45251988684",
+      "target": "70350779783",
+      "is_reciprocal": true
+    },
+    {
+      "source": "45739751607",
+      "target": "11130503088",
+      "is_reciprocal": false
+    },
+    {
+      "source": "45739751607",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "45739751607",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "45739751607",
+      "target": "32591493832",
+      "is_reciprocal": false
+    },
+    {
+      "source": "45739751607",
+      "target": "44467031988",
+      "is_reciprocal": false
+    },
+    {
+      "source": "45739751607",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "45739751607",
+      "target": "7382997547",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46228525943",
+      "target": "11385172687",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46228525943",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46228525943",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46228525943",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46228525943",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46228525943",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46228525943",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46228525943",
+      "target": "23114462846",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46228525943",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46228525943",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46228525943",
+      "target": "36500426528",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46228525943",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46228525943",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46228525943",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46228525943",
+      "target": "6070777786",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46228525943",
+      "target": "7382997547",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46228525943",
+      "target": "8606073004",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46846521453",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46846521453",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46846521453",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46846521453",
+      "target": "2201025642",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46846521453",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46846521453",
+      "target": "24978590875",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46846521453",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46846521453",
+      "target": "46228525943",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46846521453",
+      "target": "47081718021",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46846521453",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46846521453",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "46846521453",
+      "target": "5570137028",
+      "is_reciprocal": false
+    },
+    {
+      "source": "46846521453",
+      "target": "7382997547",
+      "is_reciprocal": false
+    },
+    {
+      "source": "47081718021",
+      "target": "13688238681",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47081718021",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "47081718021",
+      "target": "1769104186",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47081718021",
+      "target": "31058022837",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47081718021",
+      "target": "45251988684",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47081718021",
+      "target": "46846521453",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47081718021",
+      "target": "49420582804",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47081718021",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47081718021",
+      "target": "56778765543",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47081718021",
+      "target": "6150664861",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47081718021",
+      "target": "61871722644",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47233657070",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "47233657070",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "47233657070",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "47233657070",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "47233657070",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47358742869",
+      "target": "1496297925",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47358742869",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "47358742869",
+      "target": "3403408242",
+      "is_reciprocal": false
+    },
+    {
+      "source": "47358742869",
+      "target": "36500426528",
+      "is_reciprocal": false
+    },
+    {
+      "source": "47358742869",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "47358742869",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47358742869",
+      "target": "4434337895",
+      "is_reciprocal": false
+    },
+    {
+      "source": "47358742869",
+      "target": "49420582804",
+      "is_reciprocal": true
+    },
+    {
+      "source": "47358742869",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4858494891",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4858494891",
+      "target": "56778765543",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4858494891",
+      "target": "57021743540",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4858494891",
+      "target": "57136092641",
+      "is_reciprocal": true
+    },
+    {
+      "source": "48812815678",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "48812815678",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "48812815678",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "48812815678",
+      "target": "23449544451",
+      "is_reciprocal": true
+    },
+    {
+      "source": "48812815678",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "48812815678",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "48812815678",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "48812815678",
+      "target": "3403408242",
+      "is_reciprocal": true
+    },
+    {
+      "source": "48812815678",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "48812815678",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "48812815678",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "48812815678",
+      "target": "47358742869",
+      "is_reciprocal": false
+    },
+    {
+      "source": "48812815678",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49345014089",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "21845348910",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "2201025642",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "23114462846",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49345014089",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49345014089",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "3403408242",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "42630172808",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "51818211899",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49345014089",
+      "target": "5570137028",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49345014089",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49420582804",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "23449544451",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49420582804",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49420582804",
+      "target": "3403408242",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49420582804",
+      "target": "36500426528",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "4216478645",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49420582804",
+      "target": "44467031988",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "46228525943",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "47081718021",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49420582804",
+      "target": "47358742869",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49420582804",
+      "target": "49692615355",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49420582804",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "61871722644",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49420582804",
+      "target": "6272873647",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49420582804",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49420582804",
+      "target": "8930652707",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49567472375",
+      "target": "13688238681",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49567472375",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49567472375",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49567472375",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49567472375",
+      "target": "23449544451",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49567472375",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49567472375",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49567472375",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49567472375",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "45251988684",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49567472375",
+      "target": "46846521453",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "47081718021",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "55091021041",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "6198927089",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "6783511017",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49567472375",
+      "target": "7382997547",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49567472375",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49617623108",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49617623108",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49617623108",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49692615355",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49692615355",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49692615355",
+      "target": "13688238681",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49692615355",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49692615355",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49692615355",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49692615355",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49692615355",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49692615355",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49692615355",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49692615355",
+      "target": "4434337895",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49692615355",
+      "target": "47081718021",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49692615355",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "49692615355",
+      "target": "6198927089",
+      "is_reciprocal": true
+    },
+    {
+      "source": "49692615355",
+      "target": "8930652707",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "11130503088",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "11385172687",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "13688238681",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "3403408242",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "46228525943",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "46846521453",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "47081718021",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "48812815678",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "5570137028",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "6070777786",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "6198927089",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "6783511017",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "69328713377",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "7336409690",
+      "is_reciprocal": true
+    },
+    {
+      "source": "4979368905",
+      "target": "7382997547",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "4979368905",
+      "target": "8606073004",
+      "is_reciprocal": true
+    },
+    {
+      "source": "50214429128",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "50214429128",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "50214429128",
+      "target": "6150664861",
+      "is_reciprocal": true
+    },
+    {
+      "source": "51818211899",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53181289871",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53181289871",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53181289871",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53181289871",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53181289871",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53181289871",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "4216478645",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "4434337895",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "49420582804",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "55091021041",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "5570137028",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "61871722644",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "6272873647",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53181289871",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53181289871",
+      "target": "8930652707",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53472648171",
+      "target": "1496297925",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53472648171",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53472648171",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53472648171",
+      "target": "24978590875",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53472648171",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53472648171",
+      "target": "47358742869",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53472648171",
+      "target": "4858494891",
+      "is_reciprocal": false
+    },
+    {
+      "source": "53472648171",
+      "target": "56778765543",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53472648171",
+      "target": "57021743540",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53472648171",
+      "target": "57136092641",
+      "is_reciprocal": true
+    },
+    {
+      "source": "53472648171",
+      "target": "77953481198",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "13688238681",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "21845348910",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "2201025642",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "23449544451",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "23642254838",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "32591493832",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "3403408242",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "36500426528",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "43934590612",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "44467031988",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "46228525943",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "4979368905",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "6070777786",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "6198927089",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "6783511017",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "69328713377",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "55091021041",
+      "target": "7336409690",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "7382997547",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "8606073004",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55091021041",
+      "target": "8930652707",
+      "is_reciprocal": false
+    },
+    {
+      "source": "55485386747",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "13688238681",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "21845348910",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "5570137028",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "5570137028",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "5570137028",
+      "target": "44467031988",
+      "is_reciprocal": true
+    },
+    {
+      "source": "5570137028",
+      "target": "46228525943",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "49345014089",
+      "is_reciprocal": true
+    },
+    {
+      "source": "5570137028",
+      "target": "49567472375",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "5570137028",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "5570137028",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "66291627157",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "5570137028",
+      "target": "7382997547",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "5570137028",
+      "target": "8606073004",
+      "is_reciprocal": true
+    },
+    {
+      "source": "56230185082",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "56230185082",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "56230185082",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "56230185082",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "56230185082",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "56230185082",
+      "target": "59832801817",
+      "is_reciprocal": true
+    },
+    {
+      "source": "56778765543",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "56778765543",
+      "target": "47081718021",
+      "is_reciprocal": true
+    },
+    {
+      "source": "56778765543",
+      "target": "4858494891",
+      "is_reciprocal": true
+    },
+    {
+      "source": "56778765543",
+      "target": "4979368905",
+      "is_reciprocal": false
+    },
+    {
+      "source": "56778765543",
+      "target": "53472648171",
+      "is_reciprocal": true
+    },
+    {
+      "source": "56778765543",
+      "target": "57021743540",
+      "is_reciprocal": true
+    },
+    {
+      "source": "56778765543",
+      "target": "57136092641",
+      "is_reciprocal": true
+    },
+    {
+      "source": "57021743540",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "57021743540",
+      "target": "4858494891",
+      "is_reciprocal": true
+    },
+    {
+      "source": "57021743540",
+      "target": "53472648171",
+      "is_reciprocal": true
+    },
+    {
+      "source": "57021743540",
+      "target": "56778765543",
+      "is_reciprocal": true
+    },
+    {
+      "source": "57021743540",
+      "target": "57136092641",
+      "is_reciprocal": true
+    },
+    {
+      "source": "57021743540",
+      "target": "70736461170",
+      "is_reciprocal": false
+    },
+    {
+      "source": "57021743540",
+      "target": "77953481198",
+      "is_reciprocal": false
+    },
+    {
+      "source": "57136092641",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "57136092641",
+      "target": "4858494891",
+      "is_reciprocal": true
+    },
+    {
+      "source": "57136092641",
+      "target": "53472648171",
+      "is_reciprocal": true
+    },
+    {
+      "source": "57136092641",
+      "target": "56778765543",
+      "is_reciprocal": true
+    },
+    {
+      "source": "57136092641",
+      "target": "57021743540",
+      "is_reciprocal": true
+    },
+    {
+      "source": "57136092641",
+      "target": "80100948413",
+      "is_reciprocal": true
+    },
+    {
+      "source": "59100332892",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "59100332892",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "59100332892",
+      "target": "4979368905",
+      "is_reciprocal": false
+    },
+    {
+      "source": "59576057508",
+      "target": "11877075133",
+      "is_reciprocal": true
+    },
+    {
+      "source": "59576057508",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "59576057508",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "59576057508",
+      "target": "7382997547",
+      "is_reciprocal": true
+    },
+    {
+      "source": "59832801817",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "59832801817",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "59832801817",
+      "target": "56230185082",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6070777786",
+      "target": "13612417878",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6070777786",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6070777786",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "23114462846",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "4858494891",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6070777786",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "5570137028",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6070777786",
+      "target": "61871722644",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "6445126817",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "7382997547",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6070777786",
+      "target": "8606073004",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6070777786",
+      "target": "8727727675",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61422744913",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6150664861",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6150664861",
+      "target": "1769104186",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6150664861",
+      "target": "22080765001",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6150664861",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6150664861",
+      "target": "4216478645",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6150664861",
+      "target": "4434337895",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6150664861",
+      "target": "45251988684",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6150664861",
+      "target": "47081718021",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6150664861",
+      "target": "50214429128",
+      "is_reciprocal": true
+    },
+    {
+      "source": "61871722644",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61871722644",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61871722644",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61871722644",
+      "target": "4216478645",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61871722644",
+      "target": "4434337895",
+      "is_reciprocal": true
+    },
+    {
+      "source": "61871722644",
+      "target": "47081718021",
+      "is_reciprocal": true
+    },
+    {
+      "source": "61871722644",
+      "target": "49420582804",
+      "is_reciprocal": true
+    },
+    {
+      "source": "61871722644",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "61871722644",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "61871722644",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61871722644",
+      "target": "6272873647",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61896495543",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61896495543",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61896495543",
+      "target": "1496297925",
+      "is_reciprocal": true
+    },
+    {
+      "source": "61896495543",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61896495543",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61896495543",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "61896495543",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6198927089",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6198927089",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6198927089",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6198927089",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6198927089",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6198927089",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6198927089",
+      "target": "36500426528",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6198927089",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6198927089",
+      "target": "49420582804",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6198927089",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6198927089",
+      "target": "49692615355",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6198927089",
+      "target": "55091021041",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6198927089",
+      "target": "56230185082",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6198927089",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6198927089",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "62696149682",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "62696149682",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "62696149682",
+      "target": "53181289871",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6272873647",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6272873647",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6272873647",
+      "target": "36500426528",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6272873647",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6272873647",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6272873647",
+      "target": "4434337895",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6272873647",
+      "target": "49420582804",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6272873647",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6272873647",
+      "target": "8930652707",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "23114462846",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6445126817",
+      "target": "23449544451",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6445126817",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6445126817",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "3403408242",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6445126817",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "44467031988",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6445126817",
+      "target": "4858494891",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "5570137028",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6445126817",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "7199391568",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6445126817",
+      "target": "8606073004",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6445126817",
+      "target": "8727727675",
+      "is_reciprocal": true
+    },
+    {
+      "source": "65690858778",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "66291627157",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "66291627157",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "66291627157",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "66291627157",
+      "target": "23449544451",
+      "is_reciprocal": true
+    },
+    {
+      "source": "66291627157",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "66291627157",
+      "target": "43934590612",
+      "is_reciprocal": false
+    },
+    {
+      "source": "66291627157",
+      "target": "6070777786",
+      "is_reciprocal": false
+    },
+    {
+      "source": "66291627157",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "66291627157",
+      "target": "74947312525",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6783511017",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6783511017",
+      "target": "13688238681",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6783511017",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6783511017",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6783511017",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6783511017",
+      "target": "3403408242",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6783511017",
+      "target": "49567472375",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6783511017",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6783511017",
+      "target": "55091021041",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6783511017",
+      "target": "6070777786",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6783511017",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6783511017",
+      "target": "6198927089",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6783511017",
+      "target": "7382997547",
+      "is_reciprocal": true
+    },
+    {
+      "source": "6783511017",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "6783511017",
+      "target": "8606073004",
+      "is_reciprocal": false
+    },
+    {
+      "source": "69328713377",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "69328713377",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "69328713377",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "69328713377",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "69328713377",
+      "target": "55091021041",
+      "is_reciprocal": true
+    },
+    {
+      "source": "69328713377",
+      "target": "7724577649",
+      "is_reciprocal": true
+    },
+    {
+      "source": "70350779783",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "70350779783",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "70350779783",
+      "target": "45251988684",
+      "is_reciprocal": true
+    },
+    {
+      "source": "70350779783",
+      "target": "70736461170",
+      "is_reciprocal": true
+    },
+    {
+      "source": "70736461170",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "70736461170",
+      "target": "1349681249",
+      "is_reciprocal": true
+    },
+    {
+      "source": "70736461170",
+      "target": "13688238681",
+      "is_reciprocal": true
+    },
+    {
+      "source": "70736461170",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "70736461170",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "70736461170",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "70736461170",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "70736461170",
+      "target": "70350779783",
+      "is_reciprocal": true
+    },
+    {
+      "source": "70736461170",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "70736461170",
+      "target": "77718656996",
+      "is_reciprocal": true
+    },
+    {
+      "source": "70736461170",
+      "target": "77953481198",
+      "is_reciprocal": true
+    },
+    {
+      "source": "70736461170",
+      "target": "80100948413",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7192588618",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7192588618",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "11130503088",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "13688238681",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "19557506774",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "2014732342",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "21845348910",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "22886230385",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "26832772982",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "31058022837",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "3403408242",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "36551143714",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "3980066452",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "4216478645",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "45739751607",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "46228525943",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "46846521453",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "47081718021",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "47233657070",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "47358742869",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "4858494891",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "49345014089",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "49420582804",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "49617623108",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "49692615355",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "51818211899",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "55091021041",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "5570137028",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "56230185082",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "56778765543",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "57021743540",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "57136092641",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "59100332892",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "59576057508",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "60029138727",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "6070777786",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "6198927089",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "62696149682",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "66291627157",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "6783511017",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "69328713377",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "70736461170",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "7192588618",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "7336409690",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "74947312525",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "74948167216",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "77718656996",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "7815439866",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "78376370346",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "79813088338",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "80100948413",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "80570657206",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7199391568",
+      "target": "8606073004",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "8727727675",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7199391568",
+      "target": "8930652707",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7336409690",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "23449544451",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7336409690",
+      "target": "31493876084",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7336409690",
+      "target": "3403408242",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "4216478645",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "44467031988",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "49567472375",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7336409690",
+      "target": "6198927089",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7336409690",
+      "target": "7382997547",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7336409690",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7336409690",
+      "target": "8606073004",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7382997547",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "13688238681",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7382997547",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "21845348910",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7382997547",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7382997547",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "32591493832",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "3403408242",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7382997547",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "4216478645",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7382997547",
+      "target": "46228525943",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7382997547",
+      "target": "59576057508",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7382997547",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7382997547",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "6198927089",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "6783511017",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7382997547",
+      "target": "7199391568",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "7336409690",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7382997547",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7382997547",
+      "target": "8606073004",
+      "is_reciprocal": true
+    },
+    {
+      "source": "74274947110",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74274947110",
+      "target": "35455272852",
+      "is_reciprocal": true
+    },
+    {
+      "source": "74274947110",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "21845348910",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "74947312525",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "36500426528",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "43934590612",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "4979368905",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "51818211899",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "5570137028",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "66291627157",
+      "is_reciprocal": true
+    },
+    {
+      "source": "74947312525",
+      "target": "69328713377",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74947312525",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "74947312525",
+      "target": "77953481198",
+      "is_reciprocal": true
+    },
+    {
+      "source": "74947312525",
+      "target": "8930652707",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74948167216",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "74948167216",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7724577649",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7724577649",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7724577649",
+      "target": "26967380590",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7724577649",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7724577649",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7724577649",
+      "target": "45911650422",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7724577649",
+      "target": "69328713377",
+      "is_reciprocal": true
+    },
+    {
+      "source": "7724577649",
+      "target": "77283108146",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77283108146",
+      "target": "11877075133",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77283108146",
+      "target": "1349681249",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77283108146",
+      "target": "1496297925",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77283108146",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77283108146",
+      "target": "23642254838",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77283108146",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77283108146",
+      "target": "45251988684",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77283108146",
+      "target": "7724577649",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77718656996",
+      "target": "13688238681",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77718656996",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77718656996",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77718656996",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77718656996",
+      "target": "70736461170",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77718656996",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77953481198",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77953481198",
+      "target": "1496297925",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77953481198",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77953481198",
+      "target": "2201025642",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77953481198",
+      "target": "23114462846",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77953481198",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77953481198",
+      "target": "31493876084",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77953481198",
+      "target": "4216478645",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77953481198",
+      "target": "53472648171",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77953481198",
+      "target": "70736461170",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77953481198",
+      "target": "7199391568",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77953481198",
+      "target": "74947312525",
+      "is_reciprocal": true
+    },
+    {
+      "source": "77953481198",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "77953481198",
+      "target": "80100948413",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7815439866",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "7815439866",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "78376370346",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "2014732342",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "21061229811",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "2201025642",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "24978590875",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "32591493832",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "36500426528",
+      "is_reciprocal": true
+    },
+    {
+      "source": "79813088338",
+      "target": "42630172808",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "46228525943",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "47081718021",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "47358742869",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "49617623108",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "53472648171",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "55091021041",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "55485386747",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "56778765543",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "57136092641",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "59576057508",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "60029138727",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "65690858778",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "66291627157",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "69328713377",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "7382997547",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "74274947110",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "77283108146",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "77718656996",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "77953481198",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "78376370346",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "80100948413",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79813088338",
+      "target": "80570657206",
+      "is_reciprocal": true
+    },
+    {
+      "source": "79813088338",
+      "target": "8606073004",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79967729645",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "79967729645",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "80100948413",
+      "target": "1496297925",
+      "is_reciprocal": true
+    },
+    {
+      "source": "80100948413",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "80100948413",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "80100948413",
+      "target": "31058022837",
+      "is_reciprocal": false
+    },
+    {
+      "source": "80100948413",
+      "target": "57136092641",
+      "is_reciprocal": true
+    },
+    {
+      "source": "80100948413",
+      "target": "70736461170",
+      "is_reciprocal": true
+    },
+    {
+      "source": "80570657206",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "80570657206",
+      "target": "7199391568",
+      "is_reciprocal": true
+    },
+    {
+      "source": "80570657206",
+      "target": "79813088338",
+      "is_reciprocal": true
+    },
+    {
+      "source": "80578821612",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8606073004",
+      "target": "11385172687",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8606073004",
+      "target": "1349681249",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8606073004",
+      "target": "1393469080",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8606073004",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8606073004",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8606073004",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8606073004",
+      "target": "2201025642",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8606073004",
+      "target": "24978590875",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8606073004",
+      "target": "3403408242",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8606073004",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8606073004",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8606073004",
+      "target": "4979368905",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8606073004",
+      "target": "5570137028",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8606073004",
+      "target": "6070777786",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8606073004",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8606073004",
+      "target": "6445126817",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8606073004",
+      "target": "7336409690",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8606073004",
+      "target": "7382997547",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8606073004",
+      "target": "7724577649",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8633246563",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8633246563",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8633246563",
+      "target": "4036951218",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8633246563",
+      "target": "7336409690",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8727727675",
+      "target": "1382240575",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8727727675",
+      "target": "1790597254",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8727727675",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8727727675",
+      "target": "4216478645",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8727727675",
+      "target": "4434337895",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8727727675",
+      "target": "44467031988",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8727727675",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8727727675",
+      "target": "6445126817",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8727727675",
+      "target": "7336409690",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8727727675",
+      "target": "8930652707",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8930652707",
+      "target": "11385172687",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "1393469080",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "1496297925",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "1769104186",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "23114462846",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "3403408242",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "3980066452",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "4036951218",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "4216478645",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8930652707",
+      "target": "43934590612",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8930652707",
+      "target": "44467031988",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8930652707",
+      "target": "46228525943",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "47081718021",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "49420582804",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8930652707",
+      "target": "53181289871",
+      "is_reciprocal": true
+    },
+    {
+      "source": "8930652707",
+      "target": "61422744913",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "6150664861",
+      "is_reciprocal": false
+    },
+    {
+      "source": "8930652707",
+      "target": "8727727675",
+      "is_reciprocal": true
+    }
+  ]
+}

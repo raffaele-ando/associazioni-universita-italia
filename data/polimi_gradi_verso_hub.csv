@@ -1,0 +1,865 @@
+﻿org_id,org_handle,org_name,recognition_status,hub_handle,hub_label,grado_collegamento,tipo_percorso,catena_collegamento
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),HUB_ISTITUZIONALE,polimi,PoliMi Ufficiale,0,ORG_GRAPH,@polimi
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),HUB_ISTITUZIONALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @polimi
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),HUB_ISTITUZIONALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polimi
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),HUB_ISTITUZIONALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polimi
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),HUB_ISTITUZIONALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano ↔ @polimi
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),HUB_ISTITUZIONALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @spotted_polimi_cremona ↔ @polimi
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),HUB_ISTITUZIONALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimi
+polimi-hub-001,polimi,Politecnico di Milano (Account Ufficiale),HUB_ISTITUZIONALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polimi
+polimi-hub-002,studenti.polimi,Studenti POLIMI,HUB_COMMUNITY_POLIMI,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @studenti.polimi
+polimi-hub-002,studenti.polimi,Studenti POLIMI,HUB_COMMUNITY_POLIMI,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @enactuspolimi ↔ @studenti.polimi
+polimi-hub-002,studenti.polimi,Studenti POLIMI,HUB_COMMUNITY_POLIMI,studenti.polimi,Studenti PoliMi,0,ORG_GRAPH,@studenti.polimi
+polimi-hub-002,studenti.polimi,Studenti POLIMI,HUB_COMMUNITY_POLIMI,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @studenti.polimi
+polimi-hub-002,studenti.polimi,Studenti POLIMI,HUB_COMMUNITY_POLIMI,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @studenti.polimi
+polimi-hub-002,studenti.polimi,Studenti POLIMI,HUB_COMMUNITY_POLIMI,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @studenti.polimi
+polimi-hub-002,studenti.polimi,Studenti POLIMI,HUB_COMMUNITY_POLIMI,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @studenti.polimi
+polimi-hub-002,studenti.polimi,Studenti POLIMI,HUB_COMMUNITY_POLIMI,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @enactuspolimi ↔ @studenti.polimi
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,HUB_COMMUNITY_POLIMI,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @matricole.polimi
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,HUB_COMMUNITY_POLIMI,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @matricole.polimi
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,HUB_COMMUNITY_POLIMI,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @matricole.polimi
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,HUB_COMMUNITY_POLIMI,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @matricole.polimi
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,HUB_COMMUNITY_POLIMI,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @matricole.polimi
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,HUB_COMMUNITY_POLIMI,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @matricole.polimi
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,HUB_COMMUNITY_POLIMI,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimiassociazioni ↔ @matricole.polimi
+polimi-hub-003,matricole.polimi,Matricole del PoliMi,HUB_COMMUNITY_POLIMI,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @jemp_milano ↔ @matricole.polimi
+polimi-hub-004,spotted_polimi,Spotted: PoliMi,HUB_COMMUNITY_POLIMI,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @spotted_polimi
+polimi-hub-004,spotted_polimi,Spotted: PoliMi,HUB_COMMUNITY_POLIMI,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @aeapolimi ↔ @spotted_polimi
+polimi-hub-004,spotted_polimi,Spotted: PoliMi,HUB_COMMUNITY_POLIMI,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @spotted_polimi
+polimi-hub-004,spotted_polimi,Spotted: PoliMi,HUB_COMMUNITY_POLIMI,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @spotted_polimi
+polimi-hub-004,spotted_polimi,Spotted: PoliMi,HUB_COMMUNITY_POLIMI,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @uffici.polimi ↔ @spotted_polimi
+polimi-hub-004,spotted_polimi,Spotted: PoliMi,HUB_COMMUNITY_POLIMI,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @spotted_polimi_cremona ↔ @spotted_polimi
+polimi-hub-004,spotted_polimi,Spotted: PoliMi,HUB_COMMUNITY_POLIMI,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi
+polimi-hub-004,spotted_polimi,Spotted: PoliMi,HUB_COMMUNITY_POLIMI,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @spotted_polimi
+polimi-hub-005,polimi.agora,PoliMi Agorà,HUB_COMMUNITY_POLIMI,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polimi.agora
+polimi-hub-005,polimi.agora,PoliMi Agorà,HUB_COMMUNITY_POLIMI,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @polimi.agora
+polimi-hub-005,polimi.agora,PoliMi Agorà,HUB_COMMUNITY_POLIMI,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @best.milan ↔ @polimi.agora
+polimi-hub-005,polimi.agora,PoliMi Agorà,HUB_COMMUNITY_POLIMI,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polimi.agora
+polimi-hub-005,polimi.agora,PoliMi Agorà,HUB_COMMUNITY_POLIMI,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @infopolimi ↔ @polimi.agora
+polimi-hub-005,polimi.agora,PoliMi Agorà,HUB_COMMUNITY_POLIMI,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @best.milan ↔ @polimi.agora
+polimi-hub-005,polimi.agora,PoliMi Agorà,HUB_COMMUNITY_POLIMI,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @best.milan ↔ @polimi.agora
+polimi-hub-005,polimi.agora,PoliMi Agorà,HUB_COMMUNITY_POLIMI,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @best.milan ↔ @polimi.agora
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,HUB_ISTITUZIONALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @sport.polimi
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,HUB_ISTITUZIONALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @top.polimi ↔ @sport.polimi
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,HUB_ISTITUZIONALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @sport.polimi
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,HUB_ISTITUZIONALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @sport.polimi
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,HUB_ISTITUZIONALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @top.polimi ↔ @sport.polimi
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,HUB_ISTITUZIONALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @passionlab.polimi ↔ @sport.polimi
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,HUB_ISTITUZIONALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @top.polimi ↔ @sport.polimi
+polimi-hub-006,sport.polimi,Sport - Politecnico di Milano,HUB_ISTITUZIONALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poliedro.polimi ↔ @sport.polimi
+polimi-hub-007,polimi.life,Poli Life&Parties,HUB_COMMUNITY_POLIMI,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @polinetwork_ ↔ @polimi.life
+polimi-hub-007,polimi.life,Poli Life&Parties,HUB_COMMUNITY_POLIMI,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi.agora ↔ @polimi.life
+polimi-hub-007,polimi.life,Poli Life&Parties,HUB_COMMUNITY_POLIMI,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @polinetwork_ ↔ @polimi.life
+polimi-hub-007,polimi.life,Poli Life&Parties,HUB_COMMUNITY_POLIMI,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polimi.life
+polimi-hub-007,polimi.life,Poli Life&Parties,HUB_COMMUNITY_POLIMI,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @polimi.life
+polimi-hub-007,polimi.life,Poli Life&Parties,HUB_COMMUNITY_POLIMI,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @polimi.life
+polimi-hub-007,polimi.life,Poli Life&Parties,HUB_COMMUNITY_POLIMI,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polinetwork_ ↔ @polimi.life
+polimi-hub-007,polimi.life,Poli Life&Parties,HUB_COMMUNITY_POLIMI,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polinetwork_ ↔ @polimi.life
+polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @asap.polimi
+polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @asap.polimi
+polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @poliradio ↔ @asap.polimi
+polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @asap.polimi
+polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @asap.polimi
+polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @poliradio ↔ @asap.polimi
+polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliradio ↔ @asap.polimi
+polimi-off-001,asap.polimi,Associazione Studenti Architettura Polimi (ASAP),RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poliradio ↔ @asap.polimi
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @aim.mate
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @aim.mate
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @aeapolimi ↔ @aim.mate
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @polimidatascientists ↔ @aim.mate
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @aeapolimi ↔ @aim.mate
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @aeapolimi ↔ @aim.mate
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @aim.mate
+polimi-off-002,aim.mate,Associazione degli Ingegneri Matematici (AIM),RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poliedro.polimi ↔ @aim.mate
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @aeapolimi
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @aeapolimi
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @aeapolimi
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @aeapolimi
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @aeapolimi
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @aeapolimi
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @aeapolimi
+polimi-off-003,aeapolimi,Automatition Engineering Association (AEA),RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @jemp_milano ↔ @aeapolimi
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @best.milan
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @best.milan
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @best.milan
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @best.milan
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @best.milan
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @best.milan
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @best.milan
+polimi-off-004,best.milan,Board of European Students of Tecnology Milan (BEST),RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @best.milan
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @beapolimi
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @beapolimi
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @sport.polimi ↔ @beapolimi
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @beapolimi
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polifoniapolimi ↔ @beapolimi
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polifoniapolimi ↔ @beapolimi
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @beapolimi
+polimi-off-005,beapolimi,Biomedical Engineering Association (BEA),RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @beapolimi
+polimi-off-006,deltapolimi,DeLTA - Decentralized Leadership and Technologies Association,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @deltapolimi
+polimi-off-006,deltapolimi,DeLTA - Decentralized Leadership and Technologies Association,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @deltapolimi
+polimi-off-006,deltapolimi,DeLTA - Decentralized Leadership and Technologies Association,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @polimi ↔ @deltapolimi
+polimi-off-006,deltapolimi,DeLTA - Decentralized Leadership and Technologies Association,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @polimiassociazioni ↔ @deltapolimi
+polimi-off-006,deltapolimi,DeLTA - Decentralized Leadership and Technologies Association,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polimiassociazioni ↔ @deltapolimi
+polimi-off-006,deltapolimi,DeLTA - Decentralized Leadership and Technologies Association,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polimiassociazioni ↔ @deltapolimi
+polimi-off-006,deltapolimi,DeLTA - Decentralized Leadership and Technologies Association,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimiassociazioni ↔ @deltapolimi
+polimi-off-006,deltapolimi,DeLTA - Decentralized Leadership and Technologies Association,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polimiassociazioni ↔ @deltapolimi
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @eclubpolimi
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @eclubpolimi
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @eclubpolimi
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @eclubpolimi
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano ↔ @eclubpolimi
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @eclubpolimi
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @eclubpolimi
+polimi-off-007,eclubpolimi,Entrepreneurship Club Polimi,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @eclubpolimi
+polimi-off-008,flymi_polimi,Fly-Mi,TEAM_UFFICIALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @flymi_polimi
+polimi-off-008,flymi_polimi,Fly-Mi,TEAM_UFFICIALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @flymi_polimi
+polimi-off-008,flymi_polimi,Fly-Mi,TEAM_UFFICIALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @flymi_polimi
+polimi-off-008,flymi_polimi,Fly-Mi,TEAM_UFFICIALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @flymi_polimi
+polimi-off-008,flymi_polimi,Fly-Mi,TEAM_UFFICIALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @flymi_polimi
+polimi-off-008,flymi_polimi,Fly-Mi,TEAM_UFFICIALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @flymi_polimi
+polimi-off-008,flymi_polimi,Fly-Mi,TEAM_UFFICIALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @flymi_polimi
+polimi-off-008,flymi_polimi,Fly-Mi,TEAM_UFFICIALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @flymi_polimi
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @eestec.lcmilan.mesa
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @eestec.lcmilan.mesa
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @eestec.lcmilan.mesa
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @eestec.lcmilan.mesa
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @eestec.lcmilan.mesa
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @enactuspolimi ↔ @eestec.lcmilan.mesa
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @eestec.lcmilan.mesa
+polimi-off-009,eestec.lcmilan.mesa,Milan Engineering Student Association (MESA),RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @eestec.lcmilan.mesa
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @nine.polimi
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @nine.polimi
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @nine.polimi
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @nine.polimi
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano ↔ @nine.polimi
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @nine.polimi
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @nine.polimi
+polimi-off-010,nine.polimi,Nanoscience Innovation and Nanotechnology Engineering (NINE),RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @jemp_milano ↔ @nine.polimi
+polimi-off-011,polimidatascientists,Polimi Data Scientists,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @estiemlgmilan ↔ @polimidatascientists
+polimi-off-011,polimidatascientists,Polimi Data Scientists,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @polimidatascientists
+polimi-off-011,polimidatascientists,Polimi Data Scientists,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @polimidatascientists
+polimi-off-011,polimidatascientists,Polimi Data Scientists,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polimidatascientists
+polimi-off-011,polimidatascientists,Polimi Data Scientists,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano ↔ @polimidatascientists
+polimi-off-011,polimidatascientists,Polimi Data Scientists,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @polimidatascientists
+polimi-off-011,polimidatascientists,Polimi Data Scientists,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @polimidatascientists
+polimi-off-011,polimidatascientists,Polimi Data Scientists,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @jemp_milano ↔ @polimidatascientists
+polimi-off-012,polispacepolimi,Polispace,TEAM_UFFICIALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polispacepolimi
+polimi-off-012,polispacepolimi,Polispace,TEAM_UFFICIALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @polispacepolimi
+polimi-off-012,polispacepolimi,Polispace,TEAM_UFFICIALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polispacepolimi
+polimi-off-012,polispacepolimi,Polispace,TEAM_UFFICIALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polispacepolimi
+polimi-off-012,polispacepolimi,Polispace,TEAM_UFFICIALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @polispacepolimi
+polimi-off-012,polispacepolimi,Polispace,TEAM_UFFICIALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @polispacepolimi
+polimi-off-012,polispacepolimi,Polispace,TEAM_UFFICIALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polispacepolimi
+polimi-off-012,polispacepolimi,Polispace,TEAM_UFFICIALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polispacepolimi
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @poul.polimi
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @poul.polimi
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @poul.polimi
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @poul.polimi
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @poul.polimi
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @enactuspolimi ↔ @poul.polimi
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poul.polimi
+polimi-off-013,poul.polimi,Politecnico Open Unix Labs (POUL),RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poul.polimi
+polimi-off-014,skyward_er,Skyward experimental Rocketry,TEAM_UFFICIALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @skyward_er
+polimi-off-014,skyward_er,Skyward experimental Rocketry,TEAM_UFFICIALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @skyward_er
+polimi-off-014,skyward_er,Skyward experimental Rocketry,TEAM_UFFICIALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @skyward_er
+polimi-off-014,skyward_er,Skyward experimental Rocketry,TEAM_UFFICIALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @skyward_er
+polimi-off-014,skyward_er,Skyward experimental Rocketry,TEAM_UFFICIALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @skyward_er
+polimi-off-014,skyward_er,Skyward experimental Rocketry,TEAM_UFFICIALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @enactuspolimi ↔ @skyward_er
+polimi-off-014,skyward_er,Skyward experimental Rocketry,TEAM_UFFICIALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @top.polimi ↔ @skyward_er
+polimi-off-014,skyward_er,Skyward experimental Rocketry,TEAM_UFFICIALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @skyward_er
+polimi-off-016,cres_polimi,CRES,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @cres_polimi
+polimi-off-016,cres_polimi,CRES,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @cres_polimi
+polimi-off-016,cres_polimi,CRES,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @top.polimi ↔ @cres_polimi
+polimi-off-016,cres_polimi,CRES,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @cres_polimi
+polimi-off-016,cres_polimi,CRES,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @cres_polimi
+polimi-off-016,cres_polimi,CRES,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @best.milan ↔ @cres_polimi
+polimi-off-016,cres_polimi,CRES,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @top.polimi ↔ @cres_polimi
+polimi-off-016,cres_polimi,CRES,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @cres_polimi
+polimi-off-018,passionlab.polimi,Passion Lab,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @passionlab.polimi
+polimi-off-018,passionlab.polimi,Passion Lab,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @studenti.indipendenti.polimi ↔ @passionlab.polimi
+polimi-off-018,passionlab.polimi,Passion Lab,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @passionlab.polimi
+polimi-off-018,passionlab.polimi,Passion Lab,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @sport.polimi ↔ @passionlab.polimi
+polimi-off-018,passionlab.polimi,Passion Lab,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @passionlab.polimi
+polimi-off-018,passionlab.polimi,Passion Lab,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @passionlab.polimi
+polimi-off-018,passionlab.polimi,Passion Lab,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @passionlab.polimi
+polimi-off-018,passionlab.polimi,Passion Lab,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @passionlab.polimi
+polimi-off-019,polifoniapolimi,Polifonia,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polifoniapolimi
+polimi-off-019,polifoniapolimi,Polifonia,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @polifoniapolimi
+polimi-off-019,polifoniapolimi,Polifonia,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polifoniapolimi
+polimi-off-019,polifoniapolimi,Polifonia,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polifoniapolimi
+polimi-off-019,polifoniapolimi,Polifonia,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @polifoniapolimi
+polimi-off-019,polifoniapolimi,Polifonia,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @polifoniapolimi
+polimi-off-019,polifoniapolimi,Polifonia,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @polifoniapolimi
+polimi-off-019,polifoniapolimi,Polifonia,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polifoniapolimi
+polimi-off-020,poli.movies,PoliMovies,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @poli.movies
+polimi-off-020,poli.movies,PoliMovies,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @poli.movies
+polimi-off-020,poli.movies,PoliMovies,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @poli.movies
+polimi-off-020,poli.movies,PoliMovies,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @poli.movies
+polimi-off-020,poli.movies,PoliMovies,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @poli.movies
+polimi-off-020,poli.movies,PoliMovies,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @poli.movies
+polimi-off-020,poli.movies,PoliMovies,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poli.movies
+polimi-off-020,poli.movies,PoliMovies,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poli.movies
+polimi-off-021,poliradio,Poli.Radio,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @poliradio
+polimi-off-021,poliradio,Poli.Radio,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @poliradio
+polimi-off-021,poliradio,Poli.Radio,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @poliradio
+polimi-off-021,poliradio,Poli.Radio,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @poliradio
+polimi-off-021,poliradio,Poli.Radio,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @poliradio
+polimi-off-021,poliradio,Poli.Radio,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @poliradio
+polimi-off-021,poliradio,Poli.Radio,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliradio
+polimi-off-021,poliradio,Poli.Radio,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poliradio
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @teatrodellebiglie
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @teatrodellebiglie
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @sport.polimi ↔ @teatrodellebiglie
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @teatrodellebiglie
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano ↔ @teatrodellebiglie
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @teatrodellebiglie
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @teatrodellebiglie
+polimi-off-022,teatrodellebiglie,Il Teatro delle Biglie,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @teatrodellebiglie
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @top.polimi
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @top.polimi
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @top.polimi
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @top.polimi
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @top.polimi
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @aeapolimi ↔ @top.polimi
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @top.polimi
+polimi-off-023,top.polimi,Techno Optimist Polimi (TOP),RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poliedro.polimi ↔ @top.polimi
+polimi-off-024,enactuspolimi,Enactus Polimi,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @enactuspolimi
+polimi-off-024,enactuspolimi,Enactus Polimi,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @enactuspolimi
+polimi-off-024,enactuspolimi,Enactus Polimi,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi
+polimi-off-024,enactuspolimi,Enactus Polimi,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @enactuspolimi
+polimi-off-024,enactuspolimi,Enactus Polimi,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @enactuspolimi
+polimi-off-024,enactuspolimi,Enactus Polimi,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @enactuspolimi
+polimi-off-024,enactuspolimi,Enactus Polimi,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @enactuspolimi
+polimi-off-024,enactuspolimi,Enactus Polimi,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @enactuspolimi
+polimi-off-025,poliedro.polimi,Poliedro,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @poliedro.polimi
+polimi-off-025,poliedro.polimi,Poliedro,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @poliedro.polimi
+polimi-off-025,poliedro.polimi,Poliedro,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @poliedro.polimi
+polimi-off-025,poliedro.polimi,Poliedro,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @poliedro.polimi
+polimi-off-025,poliedro.polimi,Poliedro,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @poliedro.polimi
+polimi-off-025,poliedro.polimi,Poliedro,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @poliedro.polimi
+polimi-off-025,poliedro.polimi,Poliedro,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi
+polimi-off-025,poliedro.polimi,Poliedro,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poliedro.polimi
+polimi-off-026,resilient_gap,Resilient - GAP,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @resilient_gap
+polimi-off-026,resilient_gap,Resilient - GAP,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @resilient_gap
+polimi-off-026,resilient_gap,Resilient - GAP,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @resilient_gap
+polimi-off-026,resilient_gap,Resilient - GAP,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @resilient_gap
+polimi-off-026,resilient_gap,Resilient - GAP,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @resilient_gap
+polimi-off-026,resilient_gap,Resilient - GAP,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @resilient_gap
+polimi-off-026,resilient_gap,Resilient - GAP,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @resilient_gap
+polimi-off-026,resilient_gap,Resilient - GAP,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @resilient_gap
+polimi-off-027,sitpolimi,SITPolimi,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @sitpolimi
+polimi-off-027,sitpolimi,SITPolimi,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @sitpolimi
+polimi-off-027,sitpolimi,SITPolimi,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @sitpolimi
+polimi-off-027,sitpolimi,SITPolimi,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @sitpolimi
+polimi-off-027,sitpolimi,SITPolimi,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @sitpolimi
+polimi-off-027,sitpolimi,SITPolimi,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @sitpolimi
+polimi-off-027,sitpolimi,SITPolimi,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @sitpolimi
+polimi-off-027,sitpolimi,SITPolimi,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @sitpolimi
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @esnpolimi
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @esnpolimi
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @esnpolimi
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @jemp_milano ↔ @esnpolimi
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano ↔ @esnpolimi
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @esnpolimi
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimiassociazioni ↔ @esnpolimi
+polimi-off-028,esnpolimi,Erasmus Student Network (ESN),RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @esnpolimi
+polimi-off-029,polimi_iran,Poliran,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @polinetwork_ ↔ @polimi_iran
+polimi-off-029,polimi_iran,Poliran,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi.agora ↔ @polimi_iran
+polimi-off-029,polimi_iran,Poliran,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @polinetwork_ ↔ @polimi_iran
+polimi-off-029,polimi_iran,Poliran,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polimi_iran
+polimi-off-029,polimi_iran,Poliran,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @polimi_iran
+polimi-off-029,polimi_iran,Poliran,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @polimi_iran
+polimi-off-029,polimi_iran,Poliran,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polinetwork_ ↔ @polimi_iran
+polimi-off-029,polimi_iran,Poliran,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polinetwork_ ↔ @polimi_iran
+polimi-off-030,alpinepolimi,Alpine Polimi,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @alpinepolimi
+polimi-off-030,alpinepolimi,Alpine Polimi,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @alpinepolimi
+polimi-off-030,alpinepolimi,Alpine Polimi,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @alpinepolimi
+polimi-off-030,alpinepolimi,Alpine Polimi,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @alpinepolimi
+polimi-off-030,alpinepolimi,Alpine Polimi,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @alpinepolimi
+polimi-off-030,alpinepolimi,Alpine Polimi,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @alpinepolimi
+polimi-off-030,alpinepolimi,Alpine Polimi,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @alpinepolimi
+polimi-off-030,alpinepolimi,Alpine Polimi,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polifoniapolimi ↔ @alpinepolimi
+polimi-off-031,scacchipolimi,Scacchi Polimi,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @scacchipolimi
+polimi-off-031,scacchipolimi,Scacchi Polimi,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @scacchipolimi
+polimi-off-031,scacchipolimi,Scacchi Polimi,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @scacchipolimi
+polimi-off-031,scacchipolimi,Scacchi Polimi,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @best.milan ↔ @scacchipolimi
+polimi-off-031,scacchipolimi,Scacchi Polimi,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @best.milan ↔ @scacchipolimi
+polimi-off-031,scacchipolimi,Scacchi Polimi,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @best.milan ↔ @scacchipolimi
+polimi-off-031,scacchipolimi,Scacchi Polimi,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @best.milan ↔ @scacchipolimi
+polimi-off-031,scacchipolimi,Scacchi Polimi,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @best.milan ↔ @scacchipolimi
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,LISTA_ELETTORALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @estiemlgmilan ↔ @la_terna_sinistrorsa
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,LISTA_ELETTORALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @la_terna_sinistrorsa
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,LISTA_ELETTORALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @la_terna_sinistrorsa
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,LISTA_ELETTORALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @spotted_polimi_cremona ↔ @la_terna_sinistrorsa
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,LISTA_ELETTORALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano ↔ @la_terna_sinistrorsa
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,LISTA_ELETTORALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @spotted_polimi_cremona ↔ @la_terna_sinistrorsa
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,LISTA_ELETTORALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @la_terna_sinistrorsa
+polimi-off-032,la_terna_sinistrorsa,La Terna Sinistrorsa,LISTA_ELETTORALE,la_terna_sinistrorsa,La Terna Sinistrorsa,0,ORG_GRAPH,@la_terna_sinistrorsa
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,LISTA_ELETTORALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @estiemlgmilan ↔ @poli_listaperta
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,LISTA_ELETTORALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @poli_listaperta
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,LISTA_ELETTORALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @poli_listaperta
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,LISTA_ELETTORALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @poli_listaperta
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,LISTA_ELETTORALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @poli_listaperta
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,LISTA_ELETTORALE,poli_listaperta,Lista Aperta,0,ORG_GRAPH,@poli_listaperta
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,LISTA_ELETTORALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @passionlab.polimi ↔ @poli_listaperta
+polimi-off-033,poli_listaperta,Lista Aperta per il Diritto allo Studio,LISTA_ELETTORALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @poli_listaperta
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,LISTA_ELETTORALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @studenti.indipendenti.polimi
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,LISTA_ELETTORALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @studenti.indipendenti.polimi
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,LISTA_ELETTORALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @spotted_polimi ↔ @studenti.indipendenti.polimi
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,LISTA_ELETTORALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @studenti.indipendenti.polimi
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,LISTA_ELETTORALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @top.polimi ↔ @studenti.indipendenti.polimi
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,LISTA_ELETTORALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @passionlab.polimi ↔ @studenti.indipendenti.polimi
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,LISTA_ELETTORALE,studenti.indipendenti.polimi,Studenti Indipendenti,0,ORG_GRAPH,@studenti.indipendenti.polimi
+polimi-off-034,studenti.indipendenti.polimi,Studenti Indipendenti,LISTA_ELETTORALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @studenti.indipendenti.polimi
+polimi-off-035,svoltastudenti,Svoltastudenti,LISTA_ELETTORALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @estiemlgmilan ↔ @svoltastudenti
+polimi-off-035,svoltastudenti,Svoltastudenti,LISTA_ELETTORALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @svoltastudenti
+polimi-off-035,svoltastudenti,Svoltastudenti,LISTA_ELETTORALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @svoltastudenti
+polimi-off-035,svoltastudenti,Svoltastudenti,LISTA_ELETTORALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @svoltastudenti
+polimi-off-035,svoltastudenti,Svoltastudenti,LISTA_ELETTORALE,svoltastudenti,Svoltastudenti,0,ORG_GRAPH,@svoltastudenti
+polimi-off-035,svoltastudenti,Svoltastudenti,LISTA_ELETTORALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @svoltastudenti
+polimi-off-035,svoltastudenti,Svoltastudenti,LISTA_ELETTORALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @top.polimi ↔ @svoltastudenti
+polimi-off-035,svoltastudenti,Svoltastudenti,LISTA_ELETTORALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @jemp_milano ↔ @svoltastudenti
+polimi-off-036,analogpolimi,Analogpolimi,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @analogpolimi
+polimi-off-036,analogpolimi,Analogpolimi,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @analogpolimi
+polimi-off-036,analogpolimi,Analogpolimi,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @polifoniapolimi ↔ @analogpolimi
+polimi-off-036,analogpolimi,Analogpolimi,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @analogpolimi
+polimi-off-036,analogpolimi,Analogpolimi,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano ↔ @analogpolimi
+polimi-off-036,analogpolimi,Analogpolimi,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @analogpolimi
+polimi-off-036,analogpolimi,Analogpolimi,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @analogpolimi
+polimi-off-036,analogpolimi,Analogpolimi,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @jemp_milano ↔ @analogpolimi
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @isa.polimi
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @studenti.indipendenti.polimi ↔ @isa.polimi
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @isa.polimi
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @isa.polimi
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @isa.polimi
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @isa.polimi
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @isa.polimi
+polimi-off-037,isa.polimi,Indian Students Group PoliMI - ISA,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @studenti.indipendenti.polimi ↔ @isa.polimi
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @mantovaarchistudents
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @cres_cremona ↔ @mantovaarchistudents
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @mantovaarchistudents
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @cres_cremona ↔ @mantovaarchistudents
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @cres_cremona ↔ @mantovaarchistudents
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @cres_cremona ↔ @mantovaarchistudents
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @cres_cremona ↔ @mantovaarchistudents
+polimi-off-039,mantovaarchistudents,M.A.S. Mantova Archi Students,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @cres_cremona ↔ @mantovaarchistudents
+polimi-off-040,poli.her.o,PoliHERo,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @poli.her.o
+polimi-off-040,poli.her.o,PoliHERo,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @poli.her.o
+polimi-off-040,poli.her.o,PoliHERo,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @poli.her.o
+polimi-off-040,poli.her.o,PoliHERo,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @jemp_milano ↔ @poli.her.o
+polimi-off-040,poli.her.o,PoliHERo,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @poli.her.o
+polimi-off-040,poli.her.o,PoliHERo,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @poli.her.o
+polimi-off-040,poli.her.o,PoliHERo,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poli.her.o
+polimi-off-040,poli.her.o,PoliHERo,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poli.her.o
+polimi-off-041,polimisocialgames,PoliMi Social Games,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polimisocialgames
+polimi-off-041,polimisocialgames,PoliMi Social Games,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @polimisocialgames
+polimi-off-041,polimisocialgames,PoliMi Social Games,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @top.polimi ↔ @polimisocialgames
+polimi-off-041,polimisocialgames,PoliMi Social Games,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polimisocialgames
+polimi-off-041,polimisocialgames,PoliMi Social Games,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @top.polimi ↔ @polimisocialgames
+polimi-off-041,polimisocialgames,PoliMi Social Games,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polimiassociazioni ↔ @polimisocialgames
+polimi-off-041,polimisocialgames,PoliMi Social Games,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimisocialgames
+polimi-off-041,polimisocialgames,PoliMi Social Games,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polimisocialgames
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,RICONOSCIUTA_ALBO,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polimiassociazioni
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,RICONOSCIUTA_ALBO,polimiassociazioni,Polimi Associazioni,0,ORG_GRAPH,@polimiassociazioni
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,RICONOSCIUTA_ALBO,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @polimiassociazioni
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,RICONOSCIUTA_ALBO,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polimiassociazioni
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,RICONOSCIUTA_ALBO,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @polimiassociazioni
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,RICONOSCIUTA_ALBO,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @polimiassociazioni
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,RICONOSCIUTA_ALBO,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimiassociazioni
+polimi-off-042,polimiassociazioni,Tavolo delle Associazioni,RICONOSCIUTA_ALBO,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polimiassociazioni
+polimi-off-043,dynamisprc,DynamiΣ PRC,TEAM_UFFICIALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @dynamisprc
+polimi-off-043,dynamisprc,DynamiΣ PRC,TEAM_UFFICIALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @aeapolimi ↔ @dynamisprc
+polimi-off-043,dynamisprc,DynamiΣ PRC,TEAM_UFFICIALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @dynamisprc
+polimi-off-043,dynamisprc,DynamiΣ PRC,TEAM_UFFICIALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @dynamisprc
+polimi-off-043,dynamisprc,DynamiΣ PRC,TEAM_UFFICIALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @aeapolimi ↔ @dynamisprc
+polimi-off-043,dynamisprc,DynamiΣ PRC,TEAM_UFFICIALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @aeapolimi ↔ @dynamisprc
+polimi-off-043,dynamisprc,DynamiΣ PRC,TEAM_UFFICIALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @sitpolimi ↔ @dynamisprc
+polimi-off-043,dynamisprc,DynamiΣ PRC,TEAM_UFFICIALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @cres_polimi ↔ @dynamisprc
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,TEAM_UFFICIALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polimimotorcyclefactory
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,TEAM_UFFICIALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @polimimotorcyclefactory
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,TEAM_UFFICIALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polimimotorcyclefactory
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,TEAM_UFFICIALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @jemp_milano ↔ @polimimotorcyclefactory
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,TEAM_UFFICIALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @polimimotorcyclefactory
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,TEAM_UFFICIALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @polimimotorcyclefactory
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,TEAM_UFFICIALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimimotorcyclefactory
+polimi-off-044,polimimotorcyclefactory,PMF - Polimi Motorcycle Factory,TEAM_UFFICIALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polimimotorcyclefactory
+polimi-off-045,polimisailingteam,Polimi Sailing Team,TEAM_UFFICIALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polimisailingteam
+polimi-off-045,polimisailingteam,Polimi Sailing Team,TEAM_UFFICIALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @polimisailingteam
+polimi-off-045,polimisailingteam,Polimi Sailing Team,TEAM_UFFICIALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polimisailingteam
+polimi-off-045,polimisailingteam,Polimi Sailing Team,TEAM_UFFICIALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polimisailingteam
+polimi-off-045,polimisailingteam,Polimi Sailing Team,TEAM_UFFICIALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @polimisailingteam
+polimi-off-045,polimisailingteam,Polimi Sailing Team,TEAM_UFFICIALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @polimisailingteam
+polimi-off-045,polimisailingteam,Polimi Sailing Team,TEAM_UFFICIALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @top.polimi ↔ @polimisailingteam
+polimi-off-045,polimisailingteam,Polimi Sailing Team,TEAM_UFFICIALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @jemp_milano ↔ @polimisailingteam
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,TEAM_UFFICIALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polimi_fesbike
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,TEAM_UFFICIALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @beapolimi ↔ @polimi_fesbike
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,TEAM_UFFICIALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polimi_fesbike
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,TEAM_UFFICIALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @spotted_polimi ↔ @polimi_fesbike
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,TEAM_UFFICIALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @campus.lecco.polimi ↔ @polimi_fesbike
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,TEAM_UFFICIALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @team_green_mecc ↔ @polimi_fesbike
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,TEAM_UFFICIALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @polimi_fesbike
+polimi-off-046,polimi_fesbike,Polimi FES Bike Team,TEAM_UFFICIALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @beapolimi ↔ @polimi_fesbike
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),TEAM_UFFICIALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @physis_peb
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),TEAM_UFFICIALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @physis_peb
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),TEAM_UFFICIALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @physis_peb
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),TEAM_UFFICIALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @physis_peb
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),TEAM_UFFICIALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @physis_peb
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),TEAM_UFFICIALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @physis_peb
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),TEAM_UFFICIALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @physis_peb
+polimi-off-047,physis_peb,Physis PEB (Polimi Energy Boat),TEAM_UFFICIALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @physis_peb
+polimi-off-048,team_green_mecc,Green Mecc,TEAM_UFFICIALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @team_green_mecc
+polimi-off-048,team_green_mecc,Green Mecc,TEAM_UFFICIALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimisailingteam ↔ @team_green_mecc
+polimi-off-048,team_green_mecc,Green Mecc,TEAM_UFFICIALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @team_green_mecc
+polimi-off-048,team_green_mecc,Green Mecc,TEAM_UFFICIALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @spotted_polimi ↔ @team_green_mecc
+polimi-off-048,team_green_mecc,Green Mecc,TEAM_UFFICIALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @team_green_mecc
+polimi-off-048,team_green_mecc,Green Mecc,TEAM_UFFICIALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @team_green_mecc
+polimi-off-048,team_green_mecc,Green Mecc,TEAM_UFFICIALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @team_green_mecc
+polimi-off-048,team_green_mecc,Green Mecc,TEAM_UFFICIALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polispacepolimi ↔ @team_green_mecc
+polimi-off-050,polispacepolimi,[R]overTech,TEAM_UFFICIALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polispacepolimi
+polimi-off-050,polispacepolimi,[R]overTech,TEAM_UFFICIALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @polispacepolimi
+polimi-off-050,polispacepolimi,[R]overTech,TEAM_UFFICIALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polispacepolimi
+polimi-off-050,polispacepolimi,[R]overTech,TEAM_UFFICIALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polispacepolimi
+polimi-off-050,polispacepolimi,[R]overTech,TEAM_UFFICIALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @polispacepolimi
+polimi-off-050,polispacepolimi,[R]overTech,TEAM_UFFICIALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @polispacepolimi
+polimi-off-050,polispacepolimi,[R]overTech,TEAM_UFFICIALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polispacepolimi
+polimi-off-050,polispacepolimi,[R]overTech,TEAM_UFFICIALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polispacepolimi
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,TEAM_UFFICIALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polimoveracingteam
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,TEAM_UFFICIALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @aeapolimi ↔ @polimoveracingteam
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,TEAM_UFFICIALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polimoveracingteam
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,TEAM_UFFICIALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @spotted.automazione ↔ @polimoveracingteam
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,TEAM_UFFICIALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @aeapolimi ↔ @polimoveracingteam
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,TEAM_UFFICIALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @aeapolimi ↔ @polimoveracingteam
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,TEAM_UFFICIALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @best.milan ↔ @polimoveracingteam
+polimi-off-051,polimoveracingteam,PoliMOVE Autonomous Racing Team,TEAM_UFFICIALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @best.milan ↔ @polimoveracingteam
+polimi-unrec-001,polinetwork_,PoliNetwork,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polinetwork_
+polimi-unrec-001,polinetwork_,PoliNetwork,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @polinetwork_
+polimi-unrec-001,polinetwork_,PoliNetwork,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polinetwork_
+polimi-unrec-001,polinetwork_,PoliNetwork,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,0,ORG_GRAPH,@polinetwork_
+polimi-unrec-001,polinetwork_,PoliNetwork,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_
+polimi-unrec-001,polinetwork_,PoliNetwork,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_
+polimi-unrec-001,polinetwork_,PoliNetwork,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polinetwork_
+polimi-unrec-001,polinetwork_,PoliNetwork,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polinetwork_
+polimi-unrec-002,polinetwork_international,PoliNetwork International,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @polinetwork_ ↔ @polinetwork_international
+polimi-unrec-002,polinetwork_international,PoliNetwork International,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polinetwork_ ↔ @polinetwork_international
+polimi-unrec-002,polinetwork_international,PoliNetwork International,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @polinetwork_ ↔ @polinetwork_international
+polimi-unrec-002,polinetwork_international,PoliNetwork International,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polinetwork_international
+polimi-unrec-002,polinetwork_international,PoliNetwork International,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @polinetwork_international
+polimi-unrec-002,polinetwork_international,PoliNetwork International,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @polinetwork_international
+polimi-unrec-002,polinetwork_international,PoliNetwork International,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polinetwork_ ↔ @polinetwork_international
+polimi-unrec-002,polinetwork_international,PoliNetwork International,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polinetwork_ ↔ @polinetwork_international
+polimi-unrec-003,astrapolimi_,Astra PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @astrapolimi_
+polimi-unrec-003,astrapolimi_,Astra PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi.agora ↔ @astrapolimi_
+polimi-unrec-003,astrapolimi_,Astra PoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @sport.polimi ↔ @astrapolimi_
+polimi-unrec-003,astrapolimi_,Astra PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @polikudos ↔ @astrapolimi_
+polimi-unrec-003,astrapolimi_,Astra PoliMi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,3,ORG_GRAPH,@svoltastudenti ↔ @infopolimi ↔ @polimi.agora ↔ @astrapolimi_
+polimi-unrec-003,astrapolimi_,Astra PoliMi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,3,ORG_GRAPH,@poli_listaperta ↔ @spotted_polimi_cremona ↔ @polimi ↔ @astrapolimi_
+polimi-unrec-003,astrapolimi_,Astra PoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimi ↔ @astrapolimi_
+polimi-unrec-003,astrapolimi_,Astra PoliMi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polimi ↔ @astrapolimi_
+polimi-unrec-004,polimivolley,PoliMi Volley Club,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @astrapolimi_ ↔ @polimivolley
+polimi-unrec-004,polimivolley,PoliMi Volley Club,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,3,ORG_GRAPH,@polimiassociazioni ↔ @polimi.agora ↔ @polikudos ↔ @polimivolley
+polimi-unrec-004,polimivolley,PoliMi Volley Club,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,3,ORG_GRAPH,@studenti.polimi ↔ @sport.polimi ↔ @astrapolimi_ ↔ @polimivolley
+polimi-unrec-004,polimivolley,PoliMi Volley Club,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @polikudos ↔ @polimivolley
+polimi-unrec-004,polimivolley,PoliMi Volley Club,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,3,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @polikudos ↔ @polimivolley
+polimi-unrec-004,polimivolley,PoliMi Volley Club,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,3,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @polikudos ↔ @polimivolley
+polimi-unrec-004,polimivolley,PoliMi Volley Club,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,3,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimi ↔ @astrapolimi_ ↔ @polimivolley
+polimi-unrec-004,polimivolley,PoliMi Volley Club,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,4,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polimi ↔ @astrapolimi_ ↔ @polimivolley
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @sfclubpolimi
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @sfclubpolimi
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @aeapolimi ↔ @sfclubpolimi
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @jemp_milano ↔ @sfclubpolimi
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @sfclubpolimi
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @sfclubpolimi
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @best.milan ↔ @sfclubpolimi
+polimi-unrec-005,sfclubpolimi,Starting Finance Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @jemp_milano ↔ @sfclubpolimi
+polimi-unrec-006,ieee_embs_studentbranch_polimi,IEEE EMBS Student Branch PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,3,FULL_GRAPH_BRIDGE,@polimi ↔ @aerospazzini ↔ @bombonate00 ↔ @ieee_embs_studentbranch_polimi
+polimi-unrec-006,ieee_embs_studentbranch_polimi,IEEE EMBS Student Branch PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,FULL_GRAPH_BRIDGE,@polimiassociazioni ↔ @arabella_fiori ↔ @ieee_embs_studentbranch_polimi
+polimi-unrec-006,ieee_embs_studentbranch_polimi,IEEE EMBS Student Branch PoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,3,FULL_GRAPH_BRIDGE,@studenti.polimi ↔ @poliradio ↔ @veliapadulo ↔ @ieee_embs_studentbranch_polimi
+polimi-unrec-006,ieee_embs_studentbranch_polimi,IEEE EMBS Student Branch PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,FULL_GRAPH_BRIDGE,@polinetwork_ ↔ @gent_lab.polimi ↔ @ieee_embs_studentbranch_polimi
+polimi-unrec-006,ieee_embs_studentbranch_polimi,IEEE EMBS Student Branch PoliMi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,FULL_GRAPH_BRIDGE,@svoltastudenti ↔ @paolalorenzii ↔ @ieee_embs_studentbranch_polimi
+polimi-unrec-006,ieee_embs_studentbranch_polimi,IEEE EMBS Student Branch PoliMi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,FULL_GRAPH_BRIDGE,@poli_listaperta ↔ @_gabriela.miscoi_ ↔ @ieee_embs_studentbranch_polimi
+polimi-unrec-006,ieee_embs_studentbranch_polimi,IEEE EMBS Student Branch PoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,3,FULL_GRAPH_BRIDGE,@studenti.indipendenti.polimi ↔ @polimiassociazioni ↔ @arabella_fiori ↔ @ieee_embs_studentbranch_polimi
+polimi-unrec-006,ieee_embs_studentbranch_polimi,IEEE EMBS Student Branch PoliMi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,FULL_GRAPH_BRIDGE,@la_terna_sinistrorsa ↔ @benedetta.terragnii ↔ @ieee_embs_studentbranch_polimi
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @internationals.svoltastudenti ↔ @piacenza.svoltastudenti
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @cres_piacenza ↔ @piacenza.svoltastudenti
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @internationals.svoltastudenti ↔ @piacenza.svoltastudenti
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @piacenza.svoltastudenti
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @piacenza.svoltastudenti
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @piacenza.svoltastudenti
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polinetwork_ ↔ @piacenza.svoltastudenti
+polimi-unrec-008,piacenza.svoltastudenti,Svoltastudenti PoliMi Piacenza,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polinetwork_ ↔ @piacenza.svoltastudenti
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @campus.lecco.polimi ↔ @lecco.svoltastudenti
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @poliedro.polimi ↔ @lecco.svoltastudenti
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @poliedro.polimi ↔ @lecco.svoltastudenti
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @lecco.svoltastudenti
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @lecco.svoltastudenti
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @lecco.svoltastudenti
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @lecco.svoltastudenti
+polimi-unrec-009,lecco.svoltastudenti,Svoltastudenti PoliMi Lecco,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poliedro.polimi ↔ @lecco.svoltastudenti
+polimi-unrec-010,asm.polimi,ASM - PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @asm.polimi
+polimi-unrec-010,asm.polimi,ASM - PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @asm.polimi
+polimi-unrec-010,asm.polimi,ASM - PoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @asm.polimi
+polimi-unrec-010,asm.polimi,ASM - PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @asm.polimi
+polimi-unrec-010,asm.polimi,ASM - PoliMi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @asm.polimi
+polimi-unrec-010,asm.polimi,ASM - PoliMi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @asm.polimi
+polimi-unrec-010,asm.polimi,ASM - PoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @asm.polimi
+polimi-unrec-010,asm.polimi,ASM - PoliMi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @asm.polimi
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @woshou.polimi
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @woshou.polimi
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @woshou.polimi
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @woshou.polimi
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @woshou.polimi
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @woshou.polimi
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @woshou.polimi
+polimi-unrec-011,woshou.polimi,Polimi Chinese Association,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @woshou.polimi
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @jemp_milano
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @jemp_milano
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @jemp_milano
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @jemp_milano
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @jemp_milano
+polimi-unrec-012,jemp_milano,JEMP - Junior Enterprise Milano Politecnico,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @jemp_milano
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,HUB_ISTITUZIONALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @campus.lecco.polimi
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,HUB_ISTITUZIONALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polifoniapolimi ↔ @campus.lecco.polimi
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,HUB_ISTITUZIONALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @sport.polimi ↔ @campus.lecco.polimi
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,HUB_ISTITUZIONALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @campus.lecco.polimi
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,HUB_ISTITUZIONALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @campus.lecco.polimi
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,HUB_ISTITUZIONALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polifoniapolimi ↔ @campus.lecco.polimi
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,HUB_ISTITUZIONALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @campus.lecco.polimi
+polimi-unrec-013,campus.lecco.polimi,Polo Lecco - Politecnico di Milano,HUB_ISTITUZIONALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polifoniapolimi ↔ @campus.lecco.polimi
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @sport.polimi ↔ @industrialclubpolimi
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @estiemlgmilan ↔ @industrialclubpolimi
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @industrialclubpolimi
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @industrialclubpolimi
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @estiemlgmilan ↔ @industrialclubpolimi
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @estiemlgmilan ↔ @industrialclubpolimi
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @industrialclubpolimi
+polimi-unrec-014,industrialclubpolimi,SoM Industrial Club PoliMi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @estiemlgmilan ↔ @industrialclubpolimi
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @estiemlgmilan ↔ @unilab.svoltastudenti
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @enactuspolimi ↔ @unilab.svoltastudenti
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @unilab.svoltastudenti
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @unilab.svoltastudenti
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @unilab.svoltastudenti
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @enactuspolimi ↔ @unilab.svoltastudenti
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polispacepolimi ↔ @unilab.svoltastudenti
+polimi-unrec-016,unilab.svoltastudenti,Unilab Svoltastudenti,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @enactuspolimi ↔ @unilab.svoltastudenti
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @internationals.svoltastudenti
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @internationals.svoltastudenti
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @internationals.svoltastudenti
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @cremona.svoltastudenti ↔ @internationals.svoltastudenti
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @internationals.svoltastudenti
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polimiassociazioni ↔ @internationals.svoltastudenti
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimiassociazioni ↔ @internationals.svoltastudenti
+polimi-unrec-017,internationals.svoltastudenti,Internationals Svoltastudenti | Polimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @cres_polimi ↔ @internationals.svoltastudenti
+polimi-unrec-019,bitpolimi,BitPolimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @analogpolimi ↔ @bitpolimi
+polimi-unrec-019,bitpolimi,BitPolimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @bitpolimi
+polimi-unrec-019,bitpolimi,BitPolimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @bitpolimi
+polimi-unrec-019,bitpolimi,BitPolimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @jemp_milano ↔ @bitpolimi
+polimi-unrec-019,bitpolimi,BitPolimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @bitpolimi
+polimi-unrec-019,bitpolimi,BitPolimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @jemp_milano ↔ @bitpolimi
+polimi-unrec-019,bitpolimi,BitPolimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @bitpolimi
+polimi-unrec-019,bitpolimi,BitPolimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @jemp_milano ↔ @bitpolimi
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @tea.polimi
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @enactuspolimi ↔ @tea.polimi
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @tea.polimi
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @tea.polimi
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @enactuspolimi ↔ @tea.polimi
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @enactuspolimi ↔ @tea.polimi
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @top.polimi ↔ @tea.polimi
+polimi-unrec-021,tea.polimi,TEA - Telecommunication Engineering Association,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @enactuspolimi ↔ @tea.polimi
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @wie.polimi
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @wie.polimi
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @wie.polimi
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @wie.polimi
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @wie.polimi
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @aeapolimi ↔ @wie.polimi
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @wie.polimi
+polimi-unrec-022,wie.polimi,PoliMi Women In Engineering,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poliedro.polimi ↔ @wie.polimi
+polimi-unrec-023,aesport.polimi,AESport,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @sport.polimi ↔ @aesport.polimi
+polimi-unrec-023,aesport.polimi,AESport,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @aesport.polimi
+polimi-unrec-023,aesport.polimi,AESport,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @aesport.polimi
+polimi-unrec-023,aesport.polimi,AESport,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @aesport.polimi
+polimi-unrec-023,aesport.polimi,AESport,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @aesport.polimi
+polimi-unrec-023,aesport.polimi,AESport,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @poliradio ↔ @aesport.polimi
+polimi-unrec-023,aesport.polimi,AESport,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @aesport.polimi
+polimi-unrec-023,aesport.polimi,AESport,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poliedro.polimi ↔ @aesport.polimi
+polimi-unrec-024,apollo.polimi,#polimiprojects,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @apollo.polimi
+polimi-unrec-024,apollo.polimi,#polimiprojects,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @analogpolimi ↔ @apollo.polimi
+polimi-unrec-024,apollo.polimi,#polimiprojects,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @apollo.polimi
+polimi-unrec-024,apollo.polimi,#polimiprojects,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @analogpolimi ↔ @apollo.polimi
+polimi-unrec-024,apollo.polimi,#polimiprojects,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @apollo.polimi
+polimi-unrec-024,apollo.polimi,#polimiprojects,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @apollo.polimi
+polimi-unrec-024,apollo.polimi,#polimiprojects,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @apollo.polimi
+polimi-unrec-024,apollo.polimi,#polimiprojects,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @apollo.polimi
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,HUB_ISTITUZIONALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @campus.mantova.polimi
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,HUB_ISTITUZIONALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @esnpolimi ↔ @campus.mantova.polimi
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,HUB_ISTITUZIONALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @sport.polimi ↔ @campus.mantova.polimi
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,HUB_ISTITUZIONALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @campus.piacenza.polimi ↔ @campus.mantova.polimi
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,HUB_ISTITUZIONALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @campus.lecco.polimi ↔ @campus.mantova.polimi
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,HUB_ISTITUZIONALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @apollo.polimi ↔ @campus.mantova.polimi
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,HUB_ISTITUZIONALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimi ↔ @campus.mantova.polimi
+polimi-unrec-025,campus.mantova.polimi,Mantova Campus - Politecnico di Milano,HUB_ISTITUZIONALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @esnpolimi ↔ @campus.mantova.polimi
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @eitdigital_polimi
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @eitdigital_polimi
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @spotted_polimi ↔ @eitdigital_polimi
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @eitdigital_polimi
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @eitdigital_polimi
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @eitdigital_polimi
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @eitdigital_polimi
+polimi-unrec-026,eitdigital_polimi,28DIGITAL Polimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @eitdigital_polimi
+polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @polinetwork_ ↔ @aerostudents.polimi
+polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polispacepolimi ↔ @aerostudents.polimi
+polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @polispacepolimi ↔ @aerostudents.polimi
+polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @aerostudents.polimi
+polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polispacepolimi ↔ @aerostudents.polimi
+polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polispacepolimi ↔ @aerostudents.polimi
+polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polispacepolimi ↔ @aerostudents.polimi
+polimi-unrec-027,aerostudents.polimi,Aerospace students’ representatives,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polispacepolimi ↔ @aerostudents.polimi
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @internationals.svoltastudenti ↔ @cremona.svoltastudenti
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @cres_polimi ↔ @cremona.svoltastudenti
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @internationals.svoltastudenti ↔ @cremona.svoltastudenti
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @cremona.svoltastudenti
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @cremona.svoltastudenti
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @cres_cremona ↔ @cremona.svoltastudenti
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @cres_cremona ↔ @cremona.svoltastudenti
+polimi-unrec-028,cremona.svoltastudenti,Studenti PoliMi Cremona - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @cres_polimi ↔ @cremona.svoltastudenti
+polimi-unrec-030,polimi.runners,Polimi Runners,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @polinetwork_ ↔ @polimi.runners
+polimi-unrec-030,polimi.runners,Polimi Runners,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @studenti.indipendenti.polimi ↔ @polimi.runners
+polimi-unrec-030,polimi.runners,Polimi Runners,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polimi.runners
+polimi-unrec-030,polimi.runners,Polimi Runners,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polimi.runners
+polimi-unrec-030,polimi.runners,Polimi Runners,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @polimi.runners
+polimi-unrec-030,polimi.runners,Polimi Runners,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @polimi.runners
+polimi-unrec-030,polimi.runners,Polimi Runners,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimi.runners
+polimi-unrec-030,polimi.runners,Polimi Runners,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @studenti.indipendenti.polimi ↔ @polimi.runners
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @polinetwork_ ↔ @spotted.automazione
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @aeapolimi ↔ @spotted.automazione
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @spotted.automazione
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @spotted.automazione
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @aeapolimi ↔ @spotted.automazione
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @aeapolimi ↔ @spotted.automazione
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @spotted.automazione
+polimi-unrec-031,spotted.automazione,Spotted Automazione Polimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @spotted_polimi ↔ @spotted.automazione
+polimi-unrec-032,astrateampolimi,ASTRA Team,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @astrateampolimi
+polimi-unrec-032,astrateampolimi,ASTRA Team,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @sitpolimi ↔ @astrateampolimi
+polimi-unrec-032,astrateampolimi,ASTRA Team,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @astrateampolimi
+polimi-unrec-032,astrateampolimi,ASTRA Team,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @sitpolimi ↔ @astrateampolimi
+polimi-unrec-032,astrateampolimi,ASTRA Team,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @sitpolimi ↔ @astrateampolimi
+polimi-unrec-032,astrateampolimi,ASTRA Team,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polispacepolimi ↔ @astrateampolimi
+polimi-unrec-032,astrateampolimi,ASTRA Team,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @sitpolimi ↔ @astrateampolimi
+polimi-unrec-032,astrateampolimi,ASTRA Team,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @sitpolimi ↔ @astrateampolimi
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,HUB_ISTITUZIONALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @campus.piacenza.polimi
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,HUB_ISTITUZIONALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @cres_piacenza ↔ @campus.piacenza.polimi
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,HUB_ISTITUZIONALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @sport.polimi ↔ @campus.piacenza.polimi
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,HUB_ISTITUZIONALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @campus.piacenza.polimi
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,HUB_ISTITUZIONALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @cres_piacenza ↔ @campus.piacenza.polimi
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,HUB_ISTITUZIONALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @campus.piacenza.polimi
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,HUB_ISTITUZIONALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimi ↔ @campus.piacenza.polimi
+polimi-unrec-033,campus.piacenza.polimi,Polo Territoriale di Piacenza,HUB_ISTITUZIONALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polimi ↔ @campus.piacenza.polimi
+polimi-unrec-034,cse_polimi,CSE Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @cse_polimi
+polimi-unrec-034,cse_polimi,CSE Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @top.polimi ↔ @cse_polimi
+polimi-unrec-034,cse_polimi,CSE Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @top.polimi ↔ @cse_polimi
+polimi-unrec-034,cse_polimi,CSE Polimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @cse_polimi
+polimi-unrec-034,cse_polimi,CSE Polimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @top.polimi ↔ @cse_polimi
+polimi-unrec-034,cse_polimi,CSE Polimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @eitdigital_polimi ↔ @cse_polimi
+polimi-unrec-034,cse_polimi,CSE Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @top.polimi ↔ @cse_polimi
+polimi-unrec-034,cse_polimi,CSE Polimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @eitdigital_polimi ↔ @cse_polimi
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @analogpolimi ↔ @mensapolimifanclub
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @analogpolimi ↔ @mensapolimifanclub
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @spotted_polimi ↔ @mensapolimifanclub
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @mensapolimifanclub
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @mensapolimifanclub
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @mensapolimifanclub
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @mensapolimifanclub
+polimi-unrec-036,mensapolimifanclub,MENSA POLIMI FAN CLUB,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @studenti.indipendenti.polimi ↔ @mensapolimifanclub
+polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polile_spotted
+polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi.agora ↔ @polile_spotted
+polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polile_spotted
+polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polile_spotted
+polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @polile_spotted
+polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @polile_spotted
+polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @polile_spotted
+polimi-unrec-037,polile_spotted,Spotted PoliMi - Lecco,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @spotted_polimi ↔ @polile_spotted
+polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @polinetwork_ ↔ @polimiturkishsociety
+polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi.agora ↔ @polimiturkishsociety
+polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @polimiturkishsociety
+polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polimiturkishsociety
+polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @polimiturkishsociety
+polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @polimiturkishsociety
+polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polinetwork_ ↔ @polimiturkishsociety
+polimi-unrec-038,polimiturkishsociety,PoliMi Turkish Society,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polinetwork_ ↔ @polimiturkishsociety
+polimi-unrec-039,rappresentanti.sport,Rappresentanti dello Sport - Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @sport.polimi ↔ @rappresentanti.sport
+polimi-unrec-039,rappresentanti.sport,Rappresentanti dello Sport - Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @poli_listaperta ↔ @rappresentanti.sport
+polimi-unrec-039,rappresentanti.sport,Rappresentanti dello Sport - Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @sport.polimi ↔ @rappresentanti.sport
+polimi-unrec-039,rappresentanti.sport,Rappresentanti dello Sport - Polimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @sport.polimi ↔ @rappresentanti.sport
+polimi-unrec-039,rappresentanti.sport,Rappresentanti dello Sport - Polimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @rappresentanti.sport
+polimi-unrec-039,rappresentanti.sport,Rappresentanti dello Sport - Polimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @rappresentanti.sport
+polimi-unrec-039,rappresentanti.sport,Rappresentanti dello Sport - Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,3,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @top.polimi ↔ @sport.polimi ↔ @rappresentanti.sport
+polimi-unrec-039,rappresentanti.sport,Rappresentanti dello Sport - Polimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @poli_listaperta ↔ @rappresentanti.sport
+polimi-unrec-040,embspolimi,EMBS Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @embspolimi
+polimi-unrec-040,embspolimi,EMBS Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @beapolimi ↔ @embspolimi
+polimi-unrec-040,embspolimi,EMBS Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @polimi ↔ @embspolimi
+polimi-unrec-040,embspolimi,EMBS Polimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @beapolimi ↔ @embspolimi
+polimi-unrec-040,embspolimi,EMBS Polimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,3,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano ↔ @polimi ↔ @embspolimi
+polimi-unrec-040,embspolimi,EMBS Polimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,3,ORG_GRAPH,@poli_listaperta ↔ @spotted_polimi_cremona ↔ @polimi ↔ @embspolimi
+polimi-unrec-040,embspolimi,EMBS Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimi ↔ @embspolimi
+polimi-unrec-040,embspolimi,EMBS Polimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @beapolimi ↔ @embspolimi
+polimi-unrec-042,infopolimi,Info sul PoliMi - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @polimi.agora ↔ @infopolimi
+polimi-unrec-042,infopolimi,Info sul PoliMi - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi.agora ↔ @infopolimi
+polimi-unrec-042,infopolimi,Info sul PoliMi - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @svoltastudenti ↔ @infopolimi
+polimi-unrec-042,infopolimi,Info sul PoliMi - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @polimi.agora ↔ @infopolimi
+polimi-unrec-042,infopolimi,Info sul PoliMi - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @infopolimi
+polimi-unrec-042,infopolimi,Info sul PoliMi - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @svoltastudenti ↔ @infopolimi
+polimi-unrec-042,infopolimi,Info sul PoliMi - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,3,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @top.polimi ↔ @svoltastudenti ↔ @infopolimi
+polimi-unrec-042,infopolimi,Info sul PoliMi - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @jemp_milano ↔ @svoltastudenti ↔ @infopolimi
+polimi-unrec-043,ipteam_polimi,IPT - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @ipteam_polimi
+polimi-unrec-043,ipteam_polimi,IPT - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi.agora ↔ @ipteam_polimi
+polimi-unrec-043,ipteam_polimi,IPT - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @polimi ↔ @ipteam_polimi
+polimi-unrec-043,ipteam_polimi,IPT - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @polimi.agora ↔ @ipteam_polimi
+polimi-unrec-043,ipteam_polimi,IPT - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,3,ORG_GRAPH,@svoltastudenti ↔ @infopolimi ↔ @polimi.agora ↔ @ipteam_polimi
+polimi-unrec-043,ipteam_polimi,IPT - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,3,ORG_GRAPH,@poli_listaperta ↔ @spotted_polimi_cremona ↔ @polimi ↔ @ipteam_polimi
+polimi-unrec-043,ipteam_polimi,IPT - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimi ↔ @ipteam_polimi
+polimi-unrec-043,ipteam_polimi,IPT - Politecnico di Milano,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polimi ↔ @ipteam_polimi
+polimi-unrec-044,lanterna.polimi,Lanterna 🏮,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,3,ORG_GRAPH,@polimi ↔ @estiemlgmilan ↔ @la_terna_sinistrorsa ↔ @lanterna.polimi
+polimi-unrec-044,lanterna.polimi,Lanterna 🏮,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @la_terna_sinistrorsa ↔ @lanterna.polimi
+polimi-unrec-044,lanterna.polimi,Lanterna 🏮,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,3,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @la_terna_sinistrorsa ↔ @lanterna.polimi
+polimi-unrec-044,lanterna.polimi,Lanterna 🏮,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,3,ORG_GRAPH,@polinetwork_ ↔ @spotted_polimi_cremona ↔ @la_terna_sinistrorsa ↔ @lanterna.polimi
+polimi-unrec-044,lanterna.polimi,Lanterna 🏮,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,3,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano ↔ @la_terna_sinistrorsa ↔ @lanterna.polimi
+polimi-unrec-044,lanterna.polimi,Lanterna 🏮,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,3,ORG_GRAPH,@poli_listaperta ↔ @spotted_polimi_cremona ↔ @la_terna_sinistrorsa ↔ @lanterna.polimi
+polimi-unrec-044,lanterna.polimi,Lanterna 🏮,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @la_terna_sinistrorsa ↔ @lanterna.polimi
+polimi-unrec-044,lanterna.polimi,Lanterna 🏮,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @lanterna.polimi
+polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @lgbtspottedpolimi
+polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @poliedro.polimi ↔ @lgbtspottedpolimi
+polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @lgbtspottedpolimi
+polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @lgbtspottedpolimi
+polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @poliedro.polimi ↔ @lgbtspottedpolimi
+polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @lgbtspottedpolimi
+polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @lgbtspottedpolimi
+polimi-unrec-045,lgbtspottedpolimi,Lgbt spotted Polimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @poliedro.polimi ↔ @lgbtspottedpolimi
+polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @mechvolleypolimi
+polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi ↔ @mechvolleypolimi
+polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @mechvolleypolimi
+polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @sport.polimi ↔ @mechvolleypolimi
+polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @studenti.polimi ↔ @mechvolleypolimi
+polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @studenti.polimi ↔ @mechvolleypolimi
+polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimi ↔ @mechvolleypolimi
+polimi-unrec-047,mechvolleypolimi,MechVolleyPoliMi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polimi ↔ @mechvolleypolimi
+polimi-unrec-048,mindthegap.polimi,GeopoliticalAssociationPolimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,3,ORG_GRAPH,@polimi ↔ @estiemlgmilan ↔ @la_terna_sinistrorsa ↔ @mindthegap.polimi
+polimi-unrec-048,mindthegap.polimi,GeopoliticalAssociationPolimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @la_terna_sinistrorsa ↔ @mindthegap.polimi
+polimi-unrec-048,mindthegap.polimi,GeopoliticalAssociationPolimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,3,ORG_GRAPH,@studenti.polimi ↔ @enactuspolimi ↔ @la_terna_sinistrorsa ↔ @mindthegap.polimi
+polimi-unrec-048,mindthegap.polimi,GeopoliticalAssociationPolimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,3,ORG_GRAPH,@polinetwork_ ↔ @spotted_polimi_cremona ↔ @la_terna_sinistrorsa ↔ @mindthegap.polimi
+polimi-unrec-048,mindthegap.polimi,GeopoliticalAssociationPolimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,3,ORG_GRAPH,@svoltastudenti ↔ @jemp_milano ↔ @la_terna_sinistrorsa ↔ @mindthegap.polimi
+polimi-unrec-048,mindthegap.polimi,GeopoliticalAssociationPolimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,3,ORG_GRAPH,@poli_listaperta ↔ @spotted_polimi_cremona ↔ @la_terna_sinistrorsa ↔ @mindthegap.polimi
+polimi-unrec-048,mindthegap.polimi,GeopoliticalAssociationPolimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @la_terna_sinistrorsa ↔ @mindthegap.polimi
+polimi-unrec-048,mindthegap.polimi,GeopoliticalAssociationPolimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @mindthegap.polimi
+polimi-unrec-049,polimi_memes_cremona,Polimi Memes Cremona,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @aerospazzini ↔ @polimi_memes_cremona
+polimi-unrec-049,polimi_memes_cremona,Polimi Memes Cremona,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polinetwork_ ↔ @polimi_memes_cremona
+polimi-unrec-049,polimi_memes_cremona,Polimi Memes Cremona,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @spotted_polimi ↔ @polimi_memes_cremona
+polimi-unrec-049,polimi_memes_cremona,Polimi Memes Cremona,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polimi_memes_cremona
+polimi-unrec-049,polimi_memes_cremona,Polimi Memes Cremona,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @polimi_memes_cremona
+polimi-unrec-049,polimi_memes_cremona,Polimi Memes Cremona,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @polimi_memes_cremona
+polimi-unrec-049,polimi_memes_cremona,Polimi Memes Cremona,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @polimi_memes_cremona
+polimi-unrec-049,polimi_memes_cremona,Polimi Memes Cremona,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @spotted_polimi ↔ @polimi_memes_cremona
+polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @sorrywhat.polimi
+polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @aeapolimi ↔ @sorrywhat.polimi
+polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @spotted_polimi ↔ @sorrywhat.polimi
+polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @spotted_polimi ↔ @sorrywhat.polimi
+polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @aeapolimi ↔ @sorrywhat.polimi
+polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @aeapolimi ↔ @sorrywhat.polimi
+polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @sorrywhat.polimi
+polimi-unrec-050,sorrywhat.polimi,Dizionario per matricole spaesate,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @spotted_polimi ↔ @sorrywhat.polimi
+polimi-unrec-053,spe_polimi,SPE PoliMi Student Chapter,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @spe_polimi
+polimi-unrec-053,spe_polimi,SPE PoliMi Student Chapter,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi ↔ @spe_polimi
+polimi-unrec-053,spe_polimi,SPE PoliMi Student Chapter,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @spe_polimi
+polimi-unrec-053,spe_polimi,SPE PoliMi Student Chapter,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @spe_polimi
+polimi-unrec-053,spe_polimi,SPE PoliMi Student Chapter,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @spe_polimi
+polimi-unrec-053,spe_polimi,SPE PoliMi Student Chapter,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @spe_polimi
+polimi-unrec-053,spe_polimi,SPE PoliMi Student Chapter,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimi ↔ @spe_polimi
+polimi-unrec-053,spe_polimi,SPE PoliMi Student Chapter,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polimi ↔ @spe_polimi
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @spotted.prof.polimi
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @scacchipolimi ↔ @spotted.prof.polimi
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @spotted_polimi ↔ @spotted.prof.polimi
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @spotted.prof.polimi
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @sfclubpolimi ↔ @spotted.prof.polimi
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @spotted.prof.polimi
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @spotted.prof.polimi
+polimi-unrec-054,spotted.prof.polimi,corsi e professori polimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @asm.polimi ↔ @spotted.prof.polimi
+polimi-unrec-055,spotted_polimi2,Spotted_polimi - Le spottate,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @polimisailingteam ↔ @spotted_polimi2
+polimi-unrec-055,spotted_polimi2,Spotted_polimi - Le spottate,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimisailingteam ↔ @spotted_polimi2
+polimi-unrec-055,spotted_polimi2,Spotted_polimi - Le spottate,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @spotted_polimi ↔ @spotted_polimi2
+polimi-unrec-055,spotted_polimi2,Spotted_polimi - Le spottate,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @spotted_polimi ↔ @spotted_polimi2
+polimi-unrec-055,spotted_polimi2,Spotted_polimi - Le spottate,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polimisailingteam ↔ @spotted_polimi2
+polimi-unrec-055,spotted_polimi2,Spotted_polimi - Le spottate,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,3,ORG_GRAPH,@poli_listaperta ↔ @spotted_polimi_cremona ↔ @spotted_polimi ↔ @spotted_polimi2
+polimi-unrec-055,spotted_polimi2,Spotted_polimi - Le spottate,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @spotted_polimi2
+polimi-unrec-055,spotted_polimi2,Spotted_polimi - Le spottate,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @spotted_polimi ↔ @spotted_polimi2
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @spotted_polimi_cremona
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @la_terna_sinistrorsa ↔ @spotted_polimi_cremona
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @spotted_polimi ↔ @spotted_polimi_cremona
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @spotted_polimi_cremona
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @spotted_polimi_cremona
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @spotted_polimi_cremona
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @spotted_polimi_cremona
+polimi-unrec-056,spotted_polimi_cremona,Spotted PoliMi Cremona,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona
+polimi-unrec-057,spottedesign,Spotted Design Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @spottedesign
+polimi-unrec-057,spottedesign,Spotted Design Polimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi ↔ @spottedesign
+polimi-unrec-057,spottedesign,Spotted Design Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @spotted_polimi ↔ @spottedesign
+polimi-unrec-057,spottedesign,Spotted Design Polimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @spottedesign
+polimi-unrec-057,spottedesign,Spotted Design Polimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @spottedesign
+polimi-unrec-057,spottedesign,Spotted Design Polimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @spottedesign
+polimi-unrec-057,spottedesign,Spotted Design Polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @spottedesign
+polimi-unrec-057,spottedesign,Spotted Design Polimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @spotted_polimi ↔ @spottedesign
+polimi-unrec-058,uffici.polimi,@uffici.polimi,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @uffici.polimi
+polimi-unrec-058,uffici.polimi,@uffici.polimi,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi ↔ @uffici.polimi
+polimi-unrec-058,uffici.polimi,@uffici.polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @uffici.polimi
+polimi-unrec-058,uffici.polimi,@uffici.polimi,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @uffici.polimi
+polimi-unrec-058,uffici.polimi,@uffici.polimi,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @uffici.polimi
+polimi-unrec-058,uffici.polimi,@uffici.polimi,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @uffici.polimi
+polimi-unrec-058,uffici.polimi,@uffici.polimi,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @uffici.polimi
+polimi-unrec-058,uffici.polimi,@uffici.polimi,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @spotted_polimi ↔ @uffici.polimi
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @estiemlgmilan
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @estiemlgmilan
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,1,ORG_GRAPH,@studenti.polimi ↔ @estiemlgmilan
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @estiemlgmilan
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @estiemlgmilan
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @estiemlgmilan
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @spotted_polimi ↔ @estiemlgmilan
+polimi-unrec-059,estiemlgmilan,ESTIEM LG Milan,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @estiemlgmilan
+polimi-unrec-060,cres_cremona,CRES,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @cres_cremona
+polimi-unrec-060,cres_cremona,CRES,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @cres_cremona
+polimi-unrec-060,cres_cremona,CRES,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @sport.polimi ↔ @cres_cremona
+polimi-unrec-060,cres_cremona,CRES,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @cres_cremona
+polimi-unrec-060,cres_cremona,CRES,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @cres_cremona
+polimi-unrec-060,cres_cremona,CRES,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,1,ORG_GRAPH,@poli_listaperta ↔ @cres_cremona
+polimi-unrec-060,cres_cremona,CRES,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,1,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @cres_cremona
+polimi-unrec-060,cres_cremona,CRES,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,1,ORG_GRAPH,@la_terna_sinistrorsa ↔ @cres_cremona
+polimi-unrec-061,cres_piacenza,CRES,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @cres_piacenza
+polimi-unrec-061,cres_piacenza,CRES,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @cres_piacenza
+polimi-unrec-061,cres_piacenza,CRES,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @polimi ↔ @cres_piacenza
+polimi-unrec-061,cres_piacenza,CRES,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @cres_piacenza
+polimi-unrec-061,cres_piacenza,CRES,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,1,ORG_GRAPH,@svoltastudenti ↔ @cres_piacenza
+polimi-unrec-061,cres_piacenza,CRES,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polimiassociazioni ↔ @cres_piacenza
+polimi-unrec-061,cres_piacenza,CRES,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polimiassociazioni ↔ @cres_piacenza
+polimi-unrec-061,cres_piacenza,CRES,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @cres_polimi ↔ @cres_piacenza
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @polifonia_cremona
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,1,ORG_GRAPH,@polimiassociazioni ↔ @polifonia_cremona
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @polifoniapolimi ↔ @polifonia_cremona
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polifonia_cremona
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polifoniapolimi ↔ @polifonia_cremona
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polifoniapolimi ↔ @polifonia_cremona
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliradio ↔ @polifonia_cremona
+polimi-unrec-064,polifonia_cremona,POLIFONIA CREMONA,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polifoniapolimi ↔ @polifonia_cremona
+polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,2,ORG_GRAPH,@polimi ↔ @astrapolimi_ ↔ @polikudos
+polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polimi.agora ↔ @polikudos
+polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @polinetwork_ ↔ @polikudos
+polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,1,ORG_GRAPH,@polinetwork_ ↔ @polikudos
+polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polinetwork_ ↔ @polikudos
+polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polinetwork_ ↔ @polikudos
+polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @polinetwork_ ↔ @polikudos
+polimi-unrec-068,polikudos,Poli Kudos · Student Run Club Milano,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,3,ORG_GRAPH,@la_terna_sinistrorsa ↔ @spotted_polimi_cremona ↔ @polinetwork_ ↔ @polikudos
+polimi-unrec-069,aerospazzini,aerospazzini®,NON_RICONOSCIUTA_O_INFORMALE,polimi,PoliMi Ufficiale,1,ORG_GRAPH,@polimi ↔ @aerospazzini
+polimi-unrec-069,aerospazzini,aerospazzini®,NON_RICONOSCIUTA_O_INFORMALE,polimiassociazioni,Polimi Associazioni,2,ORG_GRAPH,@polimiassociazioni ↔ @polifoniapolimi ↔ @aerospazzini
+polimi-unrec-069,aerospazzini,aerospazzini®,NON_RICONOSCIUTA_O_INFORMALE,studenti.polimi,Studenti PoliMi,2,ORG_GRAPH,@studenti.polimi ↔ @sport.polimi ↔ @aerospazzini
+polimi-unrec-069,aerospazzini,aerospazzini®,NON_RICONOSCIUTA_O_INFORMALE,polinetwork_,PoliNetwork,2,ORG_GRAPH,@polinetwork_ ↔ @polifoniapolimi ↔ @aerospazzini
+polimi-unrec-069,aerospazzini,aerospazzini®,NON_RICONOSCIUTA_O_INFORMALE,svoltastudenti,Svoltastudenti,2,ORG_GRAPH,@svoltastudenti ↔ @polifoniapolimi ↔ @aerospazzini
+polimi-unrec-069,aerospazzini,aerospazzini®,NON_RICONOSCIUTA_O_INFORMALE,poli_listaperta,Lista Aperta,2,ORG_GRAPH,@poli_listaperta ↔ @polifoniapolimi ↔ @aerospazzini
+polimi-unrec-069,aerospazzini,aerospazzini®,NON_RICONOSCIUTA_O_INFORMALE,studenti.indipendenti.polimi,Studenti Indipendenti,2,ORG_GRAPH,@studenti.indipendenti.polimi ↔ @poliedro.polimi ↔ @aerospazzini
+polimi-unrec-069,aerospazzini,aerospazzini®,NON_RICONOSCIUTA_O_INFORMALE,la_terna_sinistrorsa,La Terna Sinistrorsa,2,ORG_GRAPH,@la_terna_sinistrorsa ↔ @polifoniapolimi ↔ @aerospazzini

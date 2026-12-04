@@ -1,17 +1,18 @@
 # Associazioni Studentesche e Liste di Rappresentanza — Università Italiane
 
-🌐 **Sito Web Interattivo:** https://raffaele-ando.github.io/associazioni-universita-italia/
+🌐 **Sito Web Interattivo (31 Atenei):** https://raffaele-ando.github.io/associazioni-universita-italia/
+🕸️ **Focus Pilota Politecnico di Milano (Riconosciute + Non Riconosciute + Gradi BFS):** https://raffaele-ando.github.io/associazioni-universita-italia/polimi.html
 
-Censimento integrale delle associazioni studentesche, team studenteschi, media universitari e liste di rappresentanza di **31 tra i principali atenei italiani** (9 privati e 22 pubblici), estratto dagli albi ufficiali e dai decreti elettorali, con verifica dei siti web e dello stato di attività su Instagram (date esatte degli ultimi 10 post cronologici al 27/11/2026) e audit manuale anti-falsi positivi.
+Censimento integrale delle associazioni studentesche, team studenteschi, media universitari, gruppi informali/non riconosciuti (pilota PoliMi) e liste di rappresentanza di **31 tra i principali atenei italiani** (9 privati e 22 pubblici), con verifica dei siti web, date esatte degli ultimi 10 post Instagram e analisi dei gradi di collegamento.
 
-## Numeri Principali (post-audit di qualità)
+## Numeri Principali (aggiornati al 04/12/2026)
 - **Atenei censiti:** 31 (9 privati, 22 pubblici)
-- **Realtà ufficiali censite:** 1.455 (810 associazioni/team/media/cooperative + 645 liste di rappresentanza)
-- **Profili Instagram verificati:** 589 (`500` attive ≤90g, `13` moderatamente attive 91–180g, `27` poco attive 181–365g, `42` inattive >365g, `5` senza post, `2` private)
-- **Siti web / link esterni rilevati:** 623
+- **Realtà totali censite:** 1.517 (di cui **113** sul Politecnico di Milano: 51 ufficiali + 52 associazioni non riconosciute/gruppi informali + 10 hub)
+- **Profili Instagram verificati:** 659 (`536` attive ≤90g)
+- **Grafo Ecosistema PoliMi:** 1.205 archi diretti Org ↔ Org (278 coppie reciproche `⇄`) con gradi BFS verso gli 8 hub principali
 
-## File Inclusi
-- `index.html` — Dashboard interattiva filtrabile per ateneo, tipologia, categoria e stato attività
-- `data/associazioni_universita_italia_completo.csv` — Dataset tabellare completo (UTF-8 BOM, pronto per Excel)
-- `data/associazioni_universita_italia_completo.json` — Dataset JSON integrale con gli ultimi 10 post per profilo
-- `data/report_completo_associazioni_universita_italia.md` — Report integrale Markdown 1:1
+## File Pubblicati
+- `index.html` — Dashboard interattiva 31 Atenei
+- `polimi.html` — Dashboard 2 tab per Politecnico di Milano (Elenco completo + Tabella collegamenti e gradi BFS)
+- `data/associazioni_universita_italia_completo.csv` / `.json` / `report_completo_associazioni_universita_italia.md`
+- `data/polimi_orgs_completo.csv` / `polimi_collegamenti_gradi.csv` / `polimi_gradi_verso_hub.csv` / `polimi_social_graph.json` / `report_ecosistema_polimi.md`
